@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plataforma de Inteligência e Automação Fiscal · Nuctramix</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Montserrat',system-ui,sans-serif;color:#282828;background:#F4F4F5;font-size:13.5px;line-height:1.5;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}h1,h2,h3,h4,p,dl,dd{margin:0}button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed}:focus-visible{outline:2px solid #4C97E8;outline-offset:2px}
+.app{display:flex;flex-wrap:wrap;min-height:960px}.side{flex:0 0 252px;background:#fff;border-right:1px solid #E9E9EC;padding:20px 14px 32px}.main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 32px;background:#fff;border-bottom:1px solid #E4E4E6}.demo{background:#FFF6EA;border-bottom:1px solid #F3DDBB;padding:8px 32px;font-size:12px;color:#6B4A12;display:flex;align-items:center;gap:16px;flex-wrap:wrap}.demo .btn.alt{background:transparent;border-color:#E9CFA6;color:#6B4A12}.demo .btn.alt:hover{background:#fff;border-color:#6B4A12}
+.pg{padding:28px 32px 72px;display:flex;flex-direction:column;gap:24px}.card{background:#fff;border:1px solid #E9E9EC;border-radius:12px;padding:22px 24px;min-width:0;box-shadow:0 1px 2px rgba(16,24,40,.04)}.card.col{gap:14px}.ai{background:#FFF6EA;border:1px solid #F3DDBB;border-radius:10px;padding:14px 18px}
+.h1{font-size:22px;font-weight:700;letter-spacing:-.01em}.h2{font-size:15.5px;font-weight:700;letter-spacing:-.005em}.h3{font-size:13.5px;font-weight:700}.mut{color:#5F5F66}.sm{font-size:12px}.xs{font-size:11.5px}.b{font-weight:700}.sr{position:absolute;left:-9999px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.col{display:flex;flex-direction:column;gap:12px;min-width:0}.sp{flex:1}.g{display:grid;gap:20px}.g2{grid-template-columns:repeat(auto-fit,minmax(400px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(310px,1fr))}.gk{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.gp{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));align-items:start}
+.ng{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#7A7A82;font-weight:700;padding:22px 12px 8px}.plat{display:flex;gap:8px;align-items:center;padding:4px 12px 6px;font-weight:700;font-size:12.5px}.by{padding:28px 12px 0;line-height:1.6;font-size:11px;color:#5F5F66}
+.ni{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;border-radius:8px;padding:9px 12px;margin:1px 0;text-align:left;font-size:13.5px;color:#383838}.ni:hover{background:#F4F4F5}.ni.on{background:#FDECEC;color:#A8171D;font-weight:700}.ni svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.nb{background:#D92D32;color:#fff;border-radius:99px;font-size:10.5px;padding:1px 7px;font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #D92D32;background:#D92D32;color:#fff;border-radius:6px;padding:9px 16px;font-weight:700;font-size:13px}.btn:hover{background:#E5575B;border-color:#E5575B}.btn:disabled{background:#F6C9CA;border-color:#F6C9CA}.btn.alt{background:#fff;color:#282828;border-color:#D0D0D0}.btn.alt:hover{border-color:#282828}.btn.alt:disabled{color:#A5A5A9;border-color:#E4E4E6}.sb{padding:6px 12px;font-size:12.5px}.lnk{background:none;border:0;padding:0;color:#1F5FA8;font-weight:600;text-decoration:underline;text-align:left;font-size:inherit}
+.tw{overflow-x:auto}.tbl{width:100%;border-collapse:collapse}.tbl th{text-align:left;font-size:10px;letter-spacing:.03em;text-transform:uppercase;color:#5F5F66;padding:10px 8px;border-bottom:1px solid #E1E1E4;vertical-align:bottom}.tbl td{padding:13px 8px;border-bottom:1px solid #F0F0F2;vertical-align:middle}.tbl tr:last-child td{border-bottom:0}.tbl tr:hover td{background:#FAFAFB}.tbl tr.on td{background:#FFF6EA}.r{text-align:right;font-variant-numeric:tabular-nums}
+.bdg{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:3px 10px;font-size:11.5px;font-weight:600;white-space:nowrap}.bdg i{width:7px;height:7px;border-radius:50%;background:currentColor}.bg-g{background:#E1F3E8;color:#17653A}.bg-y{background:#FFEFC2;color:#7A4F00}.bg-r{background:#FDE4E3;color:#A8201A}.bg-b{background:#E3F0FD;color:#1F5FA8}.bg-n{background:#ECECEE;color:#444}
+.in{border:1px solid #D6D6DA;border-radius:6px;padding:8px 11px;background:#fff;min-width:0}.in:focus{border-color:#7BB9FA}textarea.in{width:100%;resize:vertical}.fl{display:flex;flex-direction:column;gap:6px;font-size:11.5px;color:#5F5F66;font-weight:600}
+.tabs{display:flex;gap:28px;border-bottom:1px solid #E4E4E6;flex-wrap:wrap}.tab{background:none;border:0;border-bottom:2px solid transparent;padding:10px 2px;color:#5F5F66;font-weight:600}.tab.on{color:#282828;font-weight:700;border-bottom-color:#7BB9FA}
+.kpi{text-align:left;background:#fff;border:1px solid #E9E9EC;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 2px rgba(16,24,40,.04)}.kpi:hover{border-color:#7BB9FA;box-shadow:0 0 0 3px #E3F0FD}.kpi b{font-size:24px;font-weight:700;letter-spacing:-.015em;line-height:1.15}.kpi>span{font-size:12px;color:#5F5F66}.kpi>span:first-child{font-weight:600;color:#45454C}.gk.strip{gap:0;background:#fff;border:1px solid #E9E9EC;border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgba(16,24,40,.04)}.gk.strip .kpi{border:0;border-radius:0;box-shadow:1px 0 0 #EFEFF1,0 1px 0 #EFEFF1;padding:20px 22px}.gk.strip .kpi:hover{background:#F6FAFE;box-shadow:1px 0 0 #EFEFF1,0 1px 0 #EFEFF1}.sec{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7A82;font-weight:700;margin-bottom:-12px}.tbl td.r{white-space:nowrap}.tbl th.r,.tbl td.r{text-align:right}.tbl .lnk{white-space:nowrap}
+.hb{display:grid;grid-template-columns:104px 1fr 62px;gap:12px;align-items:center;font-size:12.5px}.trk{height:8px;background:#F0F0F2;border-radius:4px;overflow:hidden}.fil{height:100%;border-radius:5px}.hb b{text-align:right}.seg{display:flex;height:16px;border-radius:4px;overflow:hidden;gap:2px}.lbls{display:flex;justify-content:space-between;font-size:11px;color:#5F5F66}
+.vc{display:flex;align-items:flex-end;gap:10px;height:130px}.vcol{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;height:100%;font-size:11px}.vbar{width:100%;max-width:40px;border-radius:3px 3px 0 0}
+.kv{display:grid;grid-template-columns:160px 1fr;gap:9px 16px;font-size:13px}.kv dt{color:#5F5F66}.kv dd{margin:0;font-weight:500;min-width:0;overflow-wrap:anywhere}.kv .bdg{white-space:normal}.auto{gap:16px}.gp.auto{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)}.auto .tbl{font-size:11.5px}.tbl td .bdg{white-space:normal;line-height:1.3}.auto>.card{padding:20px 20px}.auto .kv{grid-template-columns:118px 1fr;gap:8px 12px;font-size:12.5px}.auto .tbl th,.auto .tbl td{padding-left:8px;padding-right:8px}.auto .tbl{font-size:12px}.auto .tbl th,.auto .tbl td{padding:9px 4px}.auto .tbl th{letter-spacing:.02em}.auto .tbl td:first-child{white-space:normal}.opt{flex-wrap:wrap}.opt>.sp{min-width:140px}
+.scrim{position:fixed;inset:0;background:rgba(40,40,40,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:20px}.dlg{background:#fff;border-radius:14px;max-width:700px;width:100%;max-height:92vh;overflow:auto;padding:30px 32px;display:flex;flex-direction:column;gap:18px;box-shadow:0 20px 48px rgba(0,0,0,.18)}.toast{position:fixed;right:24px;bottom:24px;background:#282828;color:#fff;padding:12px 18px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:60;max-width:420px}.drw{position:fixed;right:0;top:0;bottom:0;width:360px;background:#fff;border-left:1px solid #E4E4E6;z-index:40;padding:22px 20px;overflow:auto;box-shadow:-8px 0 24px rgba(0,0,0,.08)}
+.stp{display:flex;gap:12px;align-items:center;padding:6px 0}.dot{width:22px;height:22px;border-radius:50%;border:2px solid #D0D0D0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex:none}.dot.ok{background:#1E7A45;border-color:#1E7A45;color:#fff}.dot.run{border-color:#4C97E8;border-top-color:transparent;animation:sp .8s linear infinite}.dot.er{background:#B3261E;border-color:#B3261E;color:#fff}@keyframes sp{to{transform:rotate(360deg)}}
+.opt{display:flex;align-items:center;gap:10px;border:1px solid #DCDCE0;border-radius:8px;padding:12px 14px;background:#fff;text-align:left;width:100%}.opt:hover{border-color:#7BB9FA}.opt.on{border-color:#4C97E8;background:#EEF6FE}.rad{width:16px;height:16px;border-radius:50%;border:2px solid #7BB9FA;display:flex;align-items:center;justify-content:center;flex:none}.rad.on::after{content:'';width:8px;height:8px;border-radius:50%;background:#2F7BD8}
+.tl{position:relative;padding-left:16px;border-left:2px solid #E9E9EC;display:flex;flex-direction:column;gap:14px}.tl>div{position:relative}.tl>div::before{content:'';position:absolute;left:-22px;top:5px;width:8px;height:8px;border-radius:50%;background:#7BB9FA}
+.xml{background:#282828;color:#E8E8EA;border-radius:6px;padding:10px 12px;font-size:11px;line-height:1.5;overflow:auto;white-space:pre;max-height:240px;margin:0;font-family:ui-monospace,Menlo,monospace}.hat{background:repeating-linear-gradient(135deg,#F4F4F5,#F4F4F5 6px,#EDEDEF 6px,#EDEDEF 12px);color:#5F5F66;padding:1px 6px;border-radius:3px}
+.chat{display:flex;flex-direction:column;gap:14px}.msg{max-width:78%;padding:12px 16px;border-radius:12px;font-size:13.5px}.msg.u{align-self:flex-end;background:#282828;color:#fff}.msg.a{align-self:flex-start;background:#fff;border:1px solid #E4E4E6}.paper{background:#fff;border:1px solid #D0D0D0;border-radius:4px;padding:40px 44px;display:flex;flex-direction:column;gap:22px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+</style>
+</helmet>
+<div class="app">
+<nav class="side" aria-label="Menu principal">
+<div style="padding:4px 8px 12px"><img src="./logo-nuctramix.jpg" alt="Nuctramix, soluções em nutrição" style="width:156px;height:auto;display:block"></div>
+<div class="plat"><span>Plataforma Fiscal</span><span class="bdg bg-b">V1</span></div>
+<sc-for list="{{ navGroups }}" as="g" hint-placeholder-count="5">
+<div class="ng">{{ g.title }}</div>
+<sc-for list="{{ g.items }}" as="it" hint-placeholder-count="3">
+<button class="ni {{ it.cls }}" onClick="{{ it.go }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ it.ic }}"/></svg><span class="sp">{{ it.label }}</span><sc-if value="{{ it.badge }}" hint-placeholder-val="{{ false }}"><span class="nb">{{ it.badge }}</span></sc-if></button>
+</sc-for>
+</sc-for>
+<div class="by">Sistema proprietário Nuctramix<br>Desenvolvido pela W7</div>
+</nav>
+<div class="main">
+<header class="top">
+<div class="col" style="gap:0;min-width:190px"><span class="xs mut">{{ crumb }}</span><h1 class="h1">{{ pageTitle }}</h1></div>
+<div class="sp"></div>
+<label class="fl"><span class="sr">Buscar nota fiscal</span><input class="in" style="width:240px" placeholder="Buscar NF ou fornecedor" value="{{ dq }}" onChange="{{ onSearch }}"></label>
+<span class="bdg bg-g"><i></i>Tempo real simulado · {{ clock }}</span>
+<label class="row" style="gap:6px"><span class="xs mut">Perfil</span><select class="in" value="{{ persona }}" onChange="{{ onPersona }}"><option value="angelica">Angélica · Liderança fiscal</option><option value="mariana">Mariana Costa · Analista</option><option value="recon">Especialista · Recon</option><option value="diretoria">Diretoria</option></select></label>
+</header>
+<div class="demo"><span class="sp" style="min-width:320px">Protótipo navegável de alta fidelidade. Dados, regras, códigos, alíquotas e valores fictícios, sem validade tributária. Integrações simuladas. Viabilidade a validar no diagnóstico da W7.</span><button class="btn alt sb" onClick="{{ toggleTour }}">Roteiro da demonstração</button><button class="btn alt sb" onClick="{{ resetDemo }}">Reiniciar demonstração</button></div>
+
+<!-- ============ DASHBOARD ============ -->
+<sc-if value="{{ pg.dashboard }}" hint-placeholder-val="{{ true }}">
+<section class="pg">
+<div class="row"><div class="col" style="gap:2px"><h2 class="h2">Operação fiscal · visão de {{ persName }}</h2><p class="sm mut">Dezembro de 2026 · consolidado de todas as unidades · atualizado às {{ clock }}</p></div></div>
+<div class="card"><div class="row" style="align-items:flex-end">
+<label class="fl">Período<select class="in" value="{{ f.period }}" onChange="{{ setF.period }}"><option value="m">Mês atual</option><option value="w">Últimos 7 dias</option><option value="d">Hoje</option></select></label>
+<label class="fl">Filial<select class="in" value="{{ f.filial }}" onChange="{{ setF.filial }}"><option value="all">Todas</option><option>Matriz</option><option>Filial 01</option><option>Filial 02</option><option>Filial 03</option></select></label>
+<label class="fl">Analista<select class="in" value="{{ f.analyst }}" onChange="{{ setF.analyst }}"><option value="all">Todos</option><option value="mariana">Mariana Costa</option><option value="rafael">Rafael Mendes</option><option value="camila">Camila Rocha</option><option value="juliana">Juliana Martins</option><option value="andre">André Oliveira</option></select></label>
+<label class="fl">Fornecedor<select class="in" value="{{ f.supplier }}" onChange="{{ setF.supplier }}"><option value="all">Todos</option><option>AgroSul Insumos</option><option>BioMix Nutrição</option><option>Higieniza Industrial</option><option>TransVale Logística</option><option>MetalTech Industrial</option><option>NutriBase Insumos</option></select></label>
+<label class="fl">Categoria da operação<select class="in" value="{{ f.cat }}" onChange="{{ setF.cat }}"><option value="all">Todas</option><option>Matéria-prima</option><option>Material de higienização</option><option>Manutenção</option><option>Embalagem</option><option>Serviços</option></select></label>
+<label class="fl">Status<select class="in" value="{{ f.status }}" onChange="{{ setF.status }}"><option value="all">Todos</option><option value="ok">Lançado com sucesso</option><option value="ap">Aguardando aprovação</option><option value="ex">Em tratamento de exceção</option><option value="fa">Falha de integração</option></select></label>
+<button class="btn alt sb" onClick="{{ clearF }}">Limpar filtros</button>
+</div>
+<p class="xs mut" style="margin-top:8px">{{ filterNote }}</p></div>
+
+<div class="sec">Fluxo operacional do mês</div>
+<div class="g gk strip"><sc-for list="{{ kpisA }}" as="k" hint-placeholder-count="7"><button class="kpi" onClick="{{ k.go }}"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></button></sc-for></div>
+<div class="sec">Resultado e eficiência</div>
+<div class="g gk strip"><sc-for list="{{ kpisB }}" as="k" hint-placeholder-count="7"><button class="kpi" onClick="{{ k.go }}"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></button></sc-for></div>
+
+<div class="g g3">
+<div class="card col"><h3 class="h2">Evolução do volume de documentos processados</h3><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:110px" role="img" aria-label="{{ ch1.aria }}"><path d="{{ ch1.area }}" fill="#FDECEC"/><path d="{{ ch1.line }}" fill="none" stroke="#D92D32" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><div class="lbls"><sc-for list="{{ ch1.lbl }}" as="l"><span>{{ l }}</span></sc-for></div><p class="xs mut">{{ ch1.note }}</p></div>
+<div class="card col"><h3 class="h2">Lançamentos automáticos por filial</h3><div class="col" style="gap:8px"><sc-for list="{{ ch2 }}" as="b"><div class="hb"><span>{{ b.l }}</span><div class="trk"><div class="fil" style="width:{{ b.w }}%;background:#D92D32"></div></div><b>{{ b.v }}</b></div></sc-for></div><p class="xs mut">Soma do mês: {{ ch2sum }} lançamentos concluídos.</p></div>
+<div class="card col"><h3 class="h2">Tempo médio de aprovação (segundos)</h3><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:110px" role="img" aria-label="{{ ch3.aria }}"><path d="{{ ch3.line }}" fill="none" stroke="#2F7BD8" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><div class="lbls"><sc-for list="{{ ch3.lbl }}" as="l"><span>{{ l }}</span></sc-for></div><p class="xs mut">{{ ch3.note }}</p></div>
+<div class="card col"><h3 class="h2">Distribuição dos níveis de atenção</h3><div class="seg" role="img" aria-label="{{ ch4aria }}"><sc-for list="{{ ch4 }}" as="s"><div style="flex:{{ s.n }};background:{{ s.c }}"></div></sc-for></div><div class="col" style="gap:6px"><sc-for list="{{ ch4 }}" as="s"><div class="row" style="gap:8px"><span class="bdg {{ s.cls }}"><i></i>{{ s.l }}</span><span class="sp xs mut">{{ s.d }}</span><b>{{ s.v }}</b></div></sc-for></div></div>
+<div class="card col"><h3 class="h2">Evolução da qualidade fiscal (% sem retrabalho)</h3><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:110px" role="img" aria-label="{{ ch5.aria }}"><path d="{{ ch5.line }}" fill="none" stroke="#1E7A45" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><div class="lbls"><sc-for list="{{ ch5.lbl }}" as="l"><span>{{ l }}</span></sc-for></div><p class="xs mut">{{ ch5.note }}</p></div>
+<div class="card col"><h3 class="h2">Economia tributária acumulada (realizada)</h3><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:110px" role="img" aria-label="{{ ch6.aria }}"><path d="{{ ch6.area }}" fill="#E3F0FD"/><path d="{{ ch6.line }}" fill="none" stroke="#2F7BD8" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><div class="lbls"><sc-for list="{{ ch6.lbl }}" as="l"><span>{{ l }}</span></sc-for></div><p class="xs mut">{{ ch6.note }}</p></div>
+<div class="card col"><h3 class="h2">Desempenho por analista (lançamentos concluídos)</h3><div class="col" style="gap:8px"><sc-for list="{{ ch7 }}" as="b"><div class="hb"><button class="lnk" onClick="{{ b.go }}">{{ b.l }}</button><div class="trk"><div class="fil" style="width:{{ b.w }}%;background:#282828"></div></div><b>{{ b.v }}</b></div></sc-for></div><p class="xs mut">Tempo médio de revisão entre 41s e 56s. Ver produtividade ponderada em Gestão.</p></div>
+<div class="card col"><h3 class="h2">Capacidade operacional liberada (horas por semana)</h3><div class="vc"><sc-for list="{{ ch8 }}" as="c"><div class="vcol"><b>{{ c.v }}</b><div class="vbar" style="height:{{ c.h }}%;background:#7BB9FA"></div><span class="mut">{{ c.l }}</span></div></sc-for></div><p class="xs mut">Total do mês: {{ ch8sum }} h estimadas. Capacidade liberada não é redução de despesa.</p></div>
+<div class="card col"><h3 class="h2">Principais motivos de exceção</h3><div class="col" style="gap:8px"><sc-for list="{{ ch9 }}" as="b"><div class="hb" style="grid-template-columns:150px 1fr 30px"><span>{{ b.l }}</span><div class="trk"><div class="fil" style="width:{{ b.w }}%;background:#E5A100"></div></div><b>{{ b.v }}</b></div></sc-for></div></div>
+</div>
+
+<div class="card col"><div class="row"><h3 class="h2">Central de ocorrências prioritárias</h3><span class="sp"></span><button class="btn alt sb" onClick="{{ goExc }}">Abrir gestão de exceções</button></div>
+<div class="tw"><table class="tbl"><thead><tr><th>Ocorrência</th><th>Motivo</th><th>Documento</th><th>Prioridade</th><th>Status</th><th>Responsável</th><th></th></tr></thead><tbody>
+<sc-for list="{{ dashOc }}" as="o"><tr><td class="b">{{ o.id }}</td><td>{{ o.motivo }}</td><td>NF {{ o.nf }}</td><td><span class="bdg {{ o.prCls }}"><i></i>{{ o.prio }}</span></td><td>{{ o.status }}</td><td>{{ o.owner }}</td><td><button class="btn alt sb" onClick="{{ o.open }}">Abrir</button></td></tr></sc-for>
+</tbody></table></div></div>
+</section>
+</sc-if>
+
+<!-- ============ CENTRAL DE DOCUMENTOS ============ -->
+<sc-if value="{{ pg.docs }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="row"><div class="col" style="gap:2px"><h2 class="h2">Documentos fiscais de entrada</h2><p class="sm mut">Importe XML individualmente ou em lote, acompanhe o processamento e abra a análise do agente fiscal.</p></div><span class="sp"></span>
+<button class="btn alt" onClick="{{ importOne }}" disabled="{{ imp.on }}">Importar XML</button><button class="btn alt" onClick="{{ importBatch }}" disabled="{{ imp.on }}">Importar lote de XML</button>
+<button class="btn" onClick="{{ startBatch }}" disabled="{{ noSel }}">{{ batchLbl }}</button></div>
+<sc-if value="{{ imp.on }}" hint-placeholder-val="{{ false }}"><div class="ai"><div class="row"><b class="sm">{{ imp.label }}</b><span class="sp"></span><span class="sm">{{ imp.pct }}%</span></div><div class="trk" style="margin-top:6px"><div class="fil" style="width:{{ imp.pct }}%;background:#D92D32"></div></div></div></sc-if>
+<div class="card col"><div class="row" style="align-items:flex-end">
+<label class="fl">Busca<input class="in" style="width:220px" placeholder="NF, fornecedor ou descrição" value="{{ dq }}" onChange="{{ onSearch }}"></label>
+<label class="fl">Status<select class="in" value="{{ dStatus }}" onChange="{{ setDStatus }}"><option value="all">Todos</option><sc-for list="{{ statusList }}" as="s"><option>{{ s }}</option></sc-for></select></label>
+<label class="fl">Filial<select class="in" value="{{ dUnit }}" onChange="{{ setDUnit }}"><option value="all">Todas</option><option>Matriz</option><option>Filial 01</option><option>Filial 02</option><option>Filial 03</option></select></label>
+<label class="fl">Nível de atenção<select class="in" value="{{ dLv }}" onChange="{{ setDLv }}"><option value="all">Todos</option><option value="g">Verde</option><option value="y">Amarelo</option><option value="r">Vermelho</option></select></label>
+<button class="btn alt sb" onClick="{{ clearD }}">Limpar</button><span class="sp"></span>
+<span class="bdg bg-g"><i></i>Verde: recomendação disponível</span><span class="bdg bg-y"><i></i>Amarelo: informação complementar</span><span class="bdg bg-r"><i></i>Vermelho: revisão especializada</span></div>
+<div class="tw"><table class="tbl"><thead><tr><th><span class="sr">Selecionar</span></th><th>NF</th><th>Fornecedor</th><th>Filial</th><th>Emissão</th><th class="r">Valor total</th><th>Categoria</th><th>Analista</th><th>Status</th><th>Atenção</th><th>Ações</th></tr></thead><tbody>
+<sc-for list="{{ docRows }}" as="r" hint-placeholder-count="8"><tr><td><input type="checkbox" checked="{{ r.chk }}" onChange="{{ r.toggle }}" aria-label="Selecionar NF {{ r.nf }}"></td><td class="b">{{ r.nf }}</td><td>{{ r.sup }}<div class="xs mut">{{ r.desc }}</div></td><td>{{ r.unit }}</td><td>{{ r.date }}</td><td class="r">{{ r.valFmt }}</td><td>{{ r.cat }}</td><td>{{ r.anName }}</td><td><span class="bdg {{ r.stCls }}">{{ r.st }}</span></td><td><span class="bdg {{ r.lvCls }}"><i></i>{{ r.lvLbl }}</span></td><td><button class="btn alt sb" onClick="{{ r.open }}">Analisar</button></td></tr></sc-for>
+</tbody></table></div>
+<p class="xs mut">{{ docCount }}</p></div>
+</section>
+</sc-if>
+
+<!-- ============ AUTOMAÇÃO DE LANÇAMENTOS ============ -->
+<sc-if value="{{ pg.auto }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="row"><label class="fl">Documento em análise<select class="in" style="min-width:330px" value="{{ selDoc }}" onChange="{{ onSelDoc }}"><sc-for list="{{ docOptions }}" as="o"><option value="{{ o.nf }}">{{ o.label }}</option></sc-for></select></label>
+<span class="bdg {{ au.lvCls }}"><i></i>{{ au.lvLbl }}</span><span class="bdg {{ au.stCls }}">{{ au.st }}</span><span class="sm mut">Analista responsável: <b>{{ au.anName }}</b></span><span class="sp"></span>
+<span class="bdg bg-b">Interpretar → Recomendar → Aprovar → Executar</span></div>
+
+<div class="g gp auto">
+<!-- Área 1 -->
+<div class="card col">
+<div class="row"><h3 class="h2">1. Documento original</h3><span class="sp"></span><button class="btn alt sb" onClick="{{ toggleXml }}">{{ xmlBtn }}</button></div>
+<dl class="kv"><dt>Nota fiscal</dt><dd class="b">NF-e {{ au.nf }} · série 1</dd><dt>Emissão</dt><dd>{{ au.date }}</dd><dt>Chave de acesso</dt><dd class="xs">{{ au.key }}</dd><dt>Fornecedor</dt><dd>{{ au.sup }}<br><span class="xs mut">{{ au.cnpj }} (fictício)</span></dd><dt>Destinatário</dt><dd>Nuctramix · {{ au.unit }}</dd><dt>Valor total</dt><dd class="b">{{ au.valFmt }}</dd></dl>
+<div class="tw"><table class="tbl"><thead><tr><th>Produto</th><th class="r">Qtd.</th><th>Un.</th><th class="r">Vl. unit.</th><th class="r">Total</th></tr></thead><tbody><sc-for list="{{ au.items }}" as="i"><tr><td>{{ i.p }}</td><td class="r">{{ i.q }}</td><td>{{ i.u }}</td><td class="r">{{ i.pu }}</td><td class="r">{{ i.t }}</td></tr></sc-for></tbody></table></div>
+<dl class="kv"><dt>NCM informado</dt><dd>{{ au.ncm }}</dd><dt>CFOP do fornecedor</dt><dd>{{ au.cfopF }}</dd><dt>Tributos no XML</dt><dd>{{ au.taxXml }}</dd><dt>Interpretação do XML</dt><dd><span class="bdg bg-g"><i></i>Concluída · 9 campos extraídos</span></dd></dl>
+<sc-if value="{{ xmlOpen }}" hint-placeholder-val="{{ false }}"><pre class="xml">{{ au.xml }}</pre></sc-if>
+</div>
+
+<!-- Área 2 -->
+<div class="card col">
+<div class="row"><h3 class="h2">2. Recomendação do agente fiscal</h3><span class="sp"></span><span class="bdg bg-n">Dados demonstrativos</span></div>
+<sc-if value="{{ au.hasQ }}" hint-placeholder-val="{{ false }}">
+<div class="ai col"><div class="row"><b class="sm">O agente precisa de uma informação</b><span class="sp"></span><sc-if value="{{ au.answered }}"><button class="lnk sm" onClick="{{ resetAnswer }}">Alterar resposta</button></sc-if></div>
+<h4 class="h3" style="font-size:14px">{{ au.qTitle }}</h4>
+<div class="col" style="gap:6px"><sc-for list="{{ au.qOpts }}" as="o"><button class="opt {{ o.cls }}" onClick="{{ o.pick }}" disabled="{{ au.locked }}"><span class="rad {{ o.cls }}"></span><span class="sp">{{ o.label }}</span><sc-if value="{{ o.sugg }}"><span class="bdg bg-b">Sugestão pelo histórico</span></sc-if></button></sc-for></div>
+<p class="xs mut">{{ au.qHint }}</p></div>
+</sc-if>
+<dl class="kv"><sc-for list="{{ au.fields }}" as="f"><dt>{{ f.k }}</dt><dd><span class="{{ f.cls }}">{{ f.v }}</span></dd></sc-for></dl>
+<div class="tw"><table class="tbl"><thead><tr><th>Tributo (demo)</th><th class="r">Base de cálculo</th><th class="r">Alíq.</th><th class="r">Valor</th><th class="r">Crédito potencial</th></tr></thead><tbody><sc-for list="{{ au.taxes }}" as="t"><tr><td>{{ t.n }}</td><td class="r">{{ t.b }}</td><td class="r">{{ t.a }}</td><td class="r">{{ t.v }}</td><td class="r">{{ t.c }}</td></tr></sc-for></tbody></table></div>
+<div class="row"><b class="sm">Créditos potencialmente aplicáveis:</b><b>{{ au.credTotal }}</b><span class="sp"></span><button class="lnk sm" onClick="{{ toggleMc }}">{{ mcBtn }}</button></div>
+<sc-if value="{{ mcOpen }}" hint-placeholder-val="{{ false }}"><div class="xml" style="white-space:pre-wrap;font-family:inherit;max-height:none">{{ au.mc }}</div></sc-if>
+<div><h4 class="h3" style="margin-bottom:6px">Campos que serão preenchidos no ERP</h4><dl class="kv" style="grid-template-columns:150px 1fr"><sc-for list="{{ au.erp }}" as="f"><dt>{{ f.k }}</dt><dd><span class="{{ f.cls }}">{{ f.v }}</span></dd></sc-for></dl></div>
+</div>
+
+<!-- Área 3 -->
+<div class="card col">
+<h3 class="h2">3. Fundamentação e aprovação</h3>
+<div class="{{ au.boxCls }} col" style="gap:4px;border-radius:8px;padding:10px 12px"><b class="sm">{{ au.lvTitle }}</b><span class="sm">{{ au.lvText }}</span></div>
+<div><h4 class="h3">Explicação da recomendação</h4><p class="sm" style="margin-top:4px">{{ au.expl }}</p></div>
+<div><h4 class="h3">Regras consultadas</h4><div class="col" style="gap:5px;margin-top:6px"><sc-for list="{{ au.regs }}" as="r"><div class="row" style="gap:8px"><button class="lnk sm" onClick="{{ r.go }}">{{ r.c }}</button><span class="sm sp">{{ r.name }}</span><span class="xs mut">{{ r.ver }}</span><span class="bdg {{ r.cls }}">{{ r.st }}</span></div></sc-for></div></div>
+<div><h4 class="h3">Fontes utilizadas</h4><div class="col" style="gap:6px;margin-top:6px"><sc-for list="{{ au.engines }}" as="e"><div style="border:1px solid #E4E4E6;border-radius:6px;padding:8px 10px"><div class="row" style="gap:6px"><b class="sm">{{ e.n }}</b><span class="sp"></span><span class="bdg bg-g"><i></i>{{ e.st }}</span></div><div class="xs mut">{{ e.ver }} · atualizado em {{ e.upd }}</div><div class="xs">{{ e.used }}</div></div></sc-for></div></div>
+<div><h4 class="h3">Informações consideradas</h4><ul class="sm" style="margin:4px 0 0;padding-left:18px"><sc-for list="{{ au.infoUsed }}" as="t"><li>{{ t }}</li></sc-for></ul></div>
+<div><h4 class="h3">Informações complementares necessárias</h4><ul class="sm" style="margin:4px 0 0;padding-left:18px"><sc-for list="{{ au.infoNeed }}" as="t"><li>{{ t }}</li></sc-for></ul></div>
+<div><h4 class="h3">Possíveis riscos</h4><ul class="sm" style="margin:4px 0 0;padding-left:18px"><sc-for list="{{ au.risks }}" as="t"><li>{{ t }}</li></sc-for></ul><p class="xs mut" style="margin-top:4px">Verde não significa ausência absoluta de risco: todo lançamento exige aprovação humana.</p></div>
+<div><h4 class="h3">Verificações preventivas do fluxo</h4><div class="col" style="gap:8px;margin-top:10px"><sc-for list="{{ au.checks }}" as="c"><div style="display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start"><span class="bdg {{ c.cls }}" style="white-space:nowrap"><i></i>{{ c.s }}</span><span class="sm">{{ c.l }}</span></div></sc-for></div></div>
+<div><h4 class="h3">Histórico da análise</h4><div class="tl" style="margin-top:8px"><sc-for list="{{ au.log }}" as="l"><div><span class="xs mut">{{ l.t }}</span><div class="sm">{{ l.e }}</div></div></sc-for></div></div>
+
+<sc-if value="{{ au.done }}" hint-placeholder-val="{{ false }}"><div class="bg-g col" style="gap:6px;border-radius:8px;padding:10px 12px"><b class="sm">Lançamento realizado: {{ au.recId }}</b><button class="btn alt sb" style="align-self:flex-start" onClick="{{ au.goLedger }}">Ver lançamento e rastreabilidade</button></div></sc-if>
+<sc-if value="{{ au.fwTag }}" hint-placeholder-val="{{ false }}"><span class="bdg bg-b">{{ au.fwTag }}</span></sc-if>
+<sc-if value="{{ adjOpen }}" hint-placeholder-val="{{ false }}"><div class="ai col"><label class="fl">Perfil de lançamento (ajuste manual)<select class="in" value="{{ adjVal }}" onChange="{{ onAdj }}"><sc-for list="{{ perfilList }}" as="p"><option>{{ p }}</option></sc-for></select></label><button class="btn sb" style="align-self:flex-start" onClick="{{ applyAdj }}">Aplicar ajuste</button></div></sc-if>
+<sc-if value="{{ compOpen }}" hint-placeholder-val="{{ false }}"><div class="ai col"><label class="fl">Informação complementar<textarea class="in" rows="2" value="{{ compTxt }}" onChange="{{ onComp }}" placeholder="Descreva o dado solicitado ao analista ou ao fornecedor"></textarea></label><button class="btn sb" style="align-self:flex-start" onClick="{{ sendComp }}">Registrar solicitação</button></div></sc-if>
+
+<div class="col" style="gap:8px;border-top:1px solid #E4E4E6;padding-top:12px">
+<button class="btn" style="justify-content:center;padding:11px" onClick="{{ openConfirm }}" disabled="{{ au.noApprove }}">{{ au.approveLbl }}</button>
+<p class="xs mut">{{ au.approveHint }}</p>
+<div class="row" style="gap:6px"><button class="btn alt sb" onClick="{{ actRev }}" disabled="{{ au.locked }}">Solicitar revisão</button><button class="btn alt sb" onClick="{{ toggleComp }}" disabled="{{ au.locked }}">Complementar informações</button><button class="btn alt sb" onClick="{{ toggleAdj }}" disabled="{{ au.noAdj }}">Ajustar recomendação</button><button class="btn alt sb" onClick="{{ actLead }}" disabled="{{ au.locked }}">Encaminhar à liderança fiscal</button><button class="btn alt sb" onClick="{{ actRecon }}" disabled="{{ au.locked }}">Encaminhar à Recon</button></div></div>
+</div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ CENTRAL DE APROVAÇÕES ============ -->
+<sc-if value="{{ pg.appr }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="ai row"><b class="sm">Modo supervisão:</b><span class="sm">o agente interpretou os documentos e preparou os lançamentos. Você revisa, valida e autoriza; a execução no ERP é automática.</span></div>
+<div class="g gk"><sc-for list="{{ apK }}" as="k"><div class="kpi"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></div></sc-for></div>
+<div class="card col"><div class="row" style="align-items:flex-end"><label class="fl">Ordenar por<select class="in" value="{{ apSort }}" onChange="{{ setApSort }}"><option value="prio">Prioridade</option><option value="date">Data de recebimento</option><option value="unit">Filial</option><option value="an">Analista responsável</option><option value="lv">Nível de atenção</option><option value="cat">Categoria fiscal</option><option value="prazo">Prazo de processamento</option></select></label>
+<label class="fl">Filial<select class="in" value="{{ apUnit }}" onChange="{{ setApUnit }}"><option value="all">Todas</option><option>Matriz</option><option>Filial 01</option><option>Filial 02</option><option>Filial 03</option></select></label><span class="sp"></span><span class="xs mut">Fila de amostra: {{ apCount }} documentos aguardando ação (total do mês: {{ apTotal }})</span></div>
+<div class="tw"><table class="tbl"><thead><tr><th>Prioridade</th><th>NF</th><th>Fornecedor</th><th>Filial</th><th>Analista</th><th>Categoria fiscal</th><th>Recebido</th><th>Prazo</th><th class="r">Valor</th><th>Atenção</th><th></th></tr></thead><tbody>
+<sc-for list="{{ apRows }}" as="r"><tr><td><span class="bdg {{ r.prCls }}">{{ r.prio }}</span></td><td class="b">{{ r.nf }}</td><td>{{ r.sup }}</td><td>{{ r.unit }}</td><td>{{ r.anName }}</td><td>{{ r.cat }}</td><td>{{ r.date }}</td><td>{{ r.prazo }}</td><td class="r">{{ r.valFmt }}</td><td><span class="bdg {{ r.lvCls }}"><i></i>{{ r.lvLbl }}</span></td><td><button class="btn sb" onClick="{{ r.open }}">Revisar</button></td></tr></sc-for>
+</tbody></table></div></div>
+</section>
+</sc-if>
+
+<!-- ============ LANÇAMENTOS REALIZADOS ============ -->
+<sc-if value="{{ pg.done }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="g gk"><sc-for list="{{ ldK }}" as="k"><div class="kpi"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></div></sc-for></div>
+<div class="row" style="align-items:flex-start;gap:16px">
+<div class="card col" style="flex:2.6 1 560px"><div class="row"><h3 class="h2">Lançamentos executados automaticamente</h3><span class="sp"></span><span class="bdg bg-b">Verificações incorporadas ao fluxo</span></div>
+<div class="tw"><table class="tbl"><thead><tr><th>Lançamento</th><th>Documento</th><th class="r">Valor</th><th>Filial</th><th>Aprovado por</th><th>Execução</th><th>ERP</th></tr></thead><tbody>
+<sc-for list="{{ ldRows }}" as="r"><tr class="{{ r.on }}"><td><button class="lnk" style="white-space:normal" onClick="{{ r.open }}">{{ r.id }}</button></td><td>NF&nbsp;{{ r.nf }}<div class="xs mut">{{ r.sup }}</div></td><td class="r">{{ r.valFmt }}</td><td>{{ r.unit }}</td><td>{{ r.anName }}</td><td>{{ r.date }}</td><td><span class="bdg bg-g"><i></i>{{ r.erp }}</span></td></tr></sc-for>
+</tbody></table></div></div>
+<div class="card col" style="flex:1 1 340px"><h3 class="h2">Rastreabilidade: {{ ld.id }}</h3>
+<dl class="kv" style="grid-template-columns:130px 1fr"><dt>Documento fiscal</dt><dd>NF {{ ld.nf }} · {{ ld.sup }}</dd><dt>Valor / Filial</dt><dd>{{ ld.valFmt }} · {{ ld.unit }}</dd><dt>Aprovado por</dt><dd>{{ ld.anName }}</dd><dt>Execução</dt><dd>{{ ld.date }}</dd><dt>Status do ERP</dt><dd>{{ ld.erp }} · protocolo {{ ld.proto }}</dd><dt>Perfil utilizado</dt><dd>{{ ld.perfil }}</dd><dt>Regras e versões</dt><dd><sc-for list="{{ ld.rules }}" as="x"><div>{{ x }}</div></sc-for></dd></dl>
+<div class="col" style="gap:5px"><span class="bdg bg-g"><i></i>Duplicidade: chave de acesso inédita no ERP (OPS-001)</span><span class="bdg bg-g"><i></i>Conferência: dados registrados = lançamento aprovado</span><span class="bdg bg-g"><i></i>Campos obrigatórios validados (OPS-002)</span></div>
+<div><h4 class="h3">Histórico completo da operação</h4><div class="tl" style="margin-top:8px"><sc-for list="{{ ld.tl }}" as="l"><div><span class="xs mut">{{ l.t }}</span><div class="sm">{{ l.e }}</div></div></sc-for></div></div>
+<button class="btn alt sb" style="align-self:flex-start" onClick="{{ ld.goDoc }}">Abrir documento na automação</button></div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ OCORRÊNCIAS E EXCEÇÕES ============ -->
+<sc-if value="{{ pg.exc }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="ai row"><b class="sm">Foco da liderança:</b><span class="sm">a Angélica atua na gestão de exceções e na evolução das regras, sem centralizar as aprovações dos analistas.</span></div>
+<div class="g gk"><sc-for list="{{ exK }}" as="k"><div class="kpi"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></div></sc-for></div>
+<div class="row" style="align-items:flex-start;gap:20px">
+<div class="card col" style="flex:2.6 1 560px"><h3 class="h2">Ocorrências</h3><div class="tw"><table class="tbl"><thead><tr><th>Ocorrência</th><th>Motivo</th><th>Documento</th><th>Prioridade</th><th>Status</th><th>Responsável</th><th>Prazo</th></tr></thead><tbody>
+<sc-for list="{{ exRows }}" as="o"><tr class="{{ o.on }}"><td><button class="lnk" onClick="{{ o.open }}">{{ o.id }}</button></td><td>{{ o.motivo }}</td><td>NF {{ o.nf }}</td><td><span class="bdg {{ o.prCls }}"><i></i>{{ o.prio }}</span></td><td><span class="bdg {{ o.stCls }}">{{ o.status }}</span></td><td>{{ o.owner }}</td><td>{{ o.due }}</td></tr></sc-for>
+</tbody></table></div></div>
+<div class="card col" style="flex:1 1 360px"><div class="row"><h3 class="h2">{{ ex.id }} · {{ ex.motivo }}</h3></div>
+<dl class="kv" style="grid-template-columns:110px 1fr"><dt>Documento</dt><dd>NF {{ ex.nf }} · {{ ex.docLine }}</dd><dt>Prioridade</dt><dd><span class="bdg {{ ex.prCls }}"><i></i>{{ ex.prio }}</span></dd><dt>Status</dt><dd><span class="bdg {{ ex.stCls }}">{{ ex.status }}</span></dd><dt>Contexto</dt><dd>{{ ex.ctx }}</dd></dl>
+<div class="row"><label class="fl">Responsável<select class="in" value="{{ ex.owner }}" onChange="{{ exOwner }}"><sc-for list="{{ ownerList }}" as="p"><option>{{ p }}</option></sc-for></select></label><label class="fl">Prazo<select class="in" value="{{ ex.due }}" onChange="{{ exDue }}"><option>Hoje</option><option>Amanhã</option><option>Em 3 dias</option><option>Em 7 dias</option></select></label></div>
+<label class="fl">Orientação ou esclarecimento<textarea class="in" rows="2" value="{{ exNote }}" onChange="{{ onExNote }}" placeholder="Escreva a orientação, pergunta ou decisão"></textarea></label>
+<div class="row" style="gap:6px"><button class="btn alt sb" onClick="{{ exAddNote }}" disabled="{{ ex.closed }}">Adicionar orientação</button><button class="btn alt sb" onClick="{{ exAsk }}" disabled="{{ ex.closed }}">Solicitar esclarecimento</button><button class="btn alt sb" onClick="{{ exRecon }}" disabled="{{ ex.closed }}">Encaminhar à Recon</button><button class="btn sb" onClick="{{ exResolve }}" disabled="{{ ex.closed }}">Resolver ocorrência</button></div>
+<sc-if value="{{ ex.recorrente }}" hint-placeholder-val="{{ false }}"><div class="ai col"><b class="sm">Situação recorrente detectada ({{ ex.recCount }} ocorrências em 30 dias)</b><span class="sm">A decisão pode ser enviada como proposta de nova regra. Ela não entra em produção sem teste e validação.</span><div class="row" style="gap:6px"><button class="btn alt sb" onClick="{{ exPropose }}" disabled="{{ ex.proposed }}">{{ ex.proposeLbl }}</button><sc-if value="{{ ex.proposed }}"><button class="lnk sm" onClick="{{ goRules }}">Ver no Banco de regras</button></sc-if></div></div></sc-if>
+<div><h4 class="h3">Histórico e orientações</h4><div class="tl" style="margin-top:8px"><sc-for list="{{ ex.notes }}" as="l"><div><span class="xs mut">{{ l.t }}</span><div class="sm">{{ l.e }}</div></div></sc-for></div></div>
+<button class="btn alt sb" style="align-self:flex-start" onClick="{{ ex.openDoc }}">Abrir documento na automação</button></div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ FILIAIS ============ -->
+<sc-if value="{{ pg.branches }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<sc-if value="{{ brList }}" hint-placeholder-val="{{ true }}">
+<div class="card col"><div class="row"><div class="col" style="gap:2px"><h3 class="h2">Desempenho por unidade</h3><p class="sm mut">Unidades genéricas e fictícias. Selecione uma unidade para ver o detalhamento, os profissionais e os documentos.</p></div></div>
+<div class="tw"><table class="tbl"><thead><tr><th>Unidade</th><th class="r">Documentos recebidos</th><th class="r">Lançamentos concluídos</th><th class="r">Aprovação média</th><th class="r">Pendências</th><th class="r">Exceções</th><th class="r">Qualidade</th><th class="r">Economia identificada</th><th class="r">Capacidade liberada</th></tr></thead><tbody>
+<sc-for list="{{ brRows }}" as="r"><tr><td><button class="lnk" onClick="{{ r.open }}">{{ r.u }}</button></td><td class="r">{{ r.rec }}</td><td class="r">{{ r.done }}</td><td class="r">{{ r.avg }}</td><td class="r">{{ r.pend }}</td><td class="r">{{ r.exc }}</td><td class="r">{{ r.q }}</td><td class="r">{{ r.eco }}</td><td class="r">{{ r.cap }}</td></tr></sc-for>
+<tr><td class="b">Total</td><td class="r b">{{ brTot.rec }}</td><td class="r b">{{ brTot.done }}</td><td class="r b">{{ brTot.avg }}</td><td class="r b">{{ brTot.pend }}</td><td class="r b">{{ brTot.exc }}</td><td class="r b">{{ brTot.q }}</td><td class="r b">{{ brTot.eco }}</td><td class="r b">{{ brTot.cap }}</td></tr>
+</tbody></table></div></div>
+<div class="card col"><h3 class="h2">Lançamentos concluídos por unidade (6 meses)</h3><div class="vc" style="height:150px"><sc-for list="{{ brChart }}" as="c"><div class="vcol"><b>{{ c.v }}</b><div class="vbar" style="height:{{ c.h }}%;background:#D92D32;max-width:60px"></div><span class="mut">{{ c.l }}</span></div></sc-for></div></div>
+</sc-if>
+<sc-if value="{{ brDetail }}" hint-placeholder-val="{{ false }}">
+<div class="row"><button class="btn alt sb" onClick="{{ brBack }}">← Visão consolidada</button><h2 class="h2" style="font-size:17px">{{ bd.u }}</h2></div>
+<div class="g gk"><sc-for list="{{ bd.k }}" as="k"><div class="kpi"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></div></sc-for></div>
+<div class="g g2">
+<div class="card col"><h3 class="h2">Profissionais vinculados</h3><div class="tw"><table class="tbl"><thead><tr><th>Analista</th><th class="r">Concluídos</th><th class="r">Revisão média</th><th class="r">Qualidade</th></tr></thead><tbody><sc-for list="{{ bd.an }}" as="a"><tr><td><button class="lnk" onClick="{{ a.open }}">{{ a.n }}</button></td><td class="r">{{ a.done }}</td><td class="r">{{ a.avg }}</td><td class="r">{{ a.q }}</td></tr></sc-for></tbody></table></div></div>
+<div class="card col"><h3 class="h2">Histórico de desempenho (lançamentos concluídos)</h3><div class="vc"><sc-for list="{{ bd.hist }}" as="c"><div class="vcol"><b>{{ c.v }}</b><div class="vbar" style="height:{{ c.h }}%;background:#7BB9FA"></div><span class="mut">{{ c.l }}</span></div></sc-for></div></div>
+</div>
+<div class="card col"><h3 class="h2">Documentos da unidade (amostra)</h3><div class="tw"><table class="tbl"><thead><tr><th>NF</th><th>Fornecedor</th><th class="r">Valor</th><th>Status</th><th>Atenção</th><th></th></tr></thead><tbody><sc-for list="{{ bd.docs }}" as="r"><tr><td class="b">{{ r.nf }}</td><td>{{ r.sup }}</td><td class="r">{{ r.valFmt }}</td><td><span class="bdg {{ r.stCls }}">{{ r.st }}</span></td><td><span class="bdg {{ r.lvCls }}"><i></i>{{ r.lvLbl }}</span></td><td><button class="btn alt sb" onClick="{{ r.open }}">Abrir documento</button></td></tr></sc-for></tbody></table></div></div>
+</sc-if>
+</section>
+</sc-if>
+
+<!-- ============ ANALISTAS ============ -->
+<sc-if value="{{ pg.analysts }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<sc-if value="{{ anList }}" hint-placeholder-val="{{ true }}">
+<div class="card col"><h3 class="h2">Analistas fiscais</h3><p class="sm mut">Profissionais demonstrativos. Não representam a quantidade real de colaboradores da Nuctramix. Produtividade considera complexidade e esforço em exceções, não apenas volume.</p>
+<div class="tw"><table class="tbl"><thead><tr><th>Analista</th><th>Unidade</th><th class="r">Lançamentos concluídos</th><th class="r">Tempo médio de revisão</th><th class="r">Complexidade média</th><th class="r">Índice de qualidade</th></tr></thead><tbody><sc-for list="{{ anRows }}" as="a"><tr><td><button class="lnk" onClick="{{ a.open }}">{{ a.n }}</button></td><td>{{ a.u }}</td><td class="r">{{ a.done }}</td><td class="r">{{ a.avg }}</td><td class="r">{{ a.cx }}</td><td class="r">{{ a.q }}</td></tr></sc-for></tbody></table></div></div>
+</sc-if>
+<sc-if value="{{ anDetail }}" hint-placeholder-val="{{ false }}">
+<div class="row"><button class="btn alt sb" onClick="{{ anBack }}">← Analistas</button><h2 class="h2" style="font-size:17px">{{ ad.n }}</h2><span class="bdg bg-n">{{ ad.u }}</span><button class="lnk sm" onClick="{{ ad.goBr }}">Ver unidade</button></div>
+<div class="g gk"><sc-for list="{{ ad.k }}" as="k"><div class="kpi"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></div></sc-for></div>
+<div class="g g3">
+<div class="card col"><h3 class="h2">Evolução da produtividade</h3><div class="vc"><sc-for list="{{ ad.hist }}" as="c"><div class="vcol"><b>{{ c.v }}</b><div class="vbar" style="height:{{ c.h }}%;background:#282828"></div><span class="mut">{{ c.l }}</span></div></sc-for></div></div>
+<div class="card col"><h3 class="h2">Categorias de operação</h3><div class="col" style="gap:8px"><sc-for list="{{ ad.cats }}" as="b"><div class="hb" style="grid-template-columns:130px 1fr 40px"><span>{{ b.l }}</span><div class="trk"><div class="fil" style="width:{{ b.w }}%;background:#D92D32"></div></div><b>{{ b.v }}</b></div></sc-for></div></div>
+<div class="card col"><h3 class="h2">Necessidades de capacitação</h3><ul class="sm" style="margin:0;padding-left:18px"><sc-for list="{{ ad.tr }}" as="t"><li>{{ t }}</li></sc-for></ul><p class="xs mut">Sugestões geradas a partir dos ajustes e ocorrências do período.</p></div>
+</div>
+<div class="g g2">
+<div class="card col"><h3 class="h2">Histórico de aprovações</h3><div class="tw"><table class="tbl"><thead><tr><th>Lançamento</th><th>Fornecedor</th><th class="r">Valor</th><th>Execução</th></tr></thead><tbody><sc-for list="{{ ad.ap }}" as="r"><tr><td><button class="lnk" onClick="{{ r.open }}">{{ r.id }}</button></td><td>{{ r.sup }}</td><td class="r">{{ r.valFmt }}</td><td>{{ r.date }}</td></tr></sc-for></tbody></table></div></div>
+<div class="card col"><h3 class="h2">Ocorrências e ajustes</h3><dl class="kv" style="grid-template-columns:190px 1fr"><dt>Documentos processados</dt><dd>{{ ad.proc }}</dd><dt>Ocorrências identificadas</dt><dd>{{ ad.oc }}</dd><dt>Recomendações ajustadas</dt><dd>{{ ad.adj }}</dd><dt>Índice de qualidade</dt><dd>{{ ad.q }}</dd><dt>Peso de complexidade</dt><dd>{{ ad.cx }}</dd></dl><button class="btn alt sb" style="align-self:flex-start" onClick="{{ ad.goDocs }}">Ver documentos do analista</button></div>
+</div>
+</sc-if>
+</section>
+</sc-if>
+
+<!-- ============ PRODUTIVIDADE E QUALIDADE ============ -->
+<sc-if value="{{ pg.quality }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="ai"><b class="sm">Produtividade não é apenas volume.</b> <span class="sm">O índice ponderado considera a complexidade das operações e o esforço para resolver exceções. Os valores abaixo são demonstrativos.</span></div>
+<div class="g g2">
+<div class="card col" style="grid-column:1/-1"><h3 class="h2">Produtividade ponderada por analista</h3><div class="tw"><table class="tbl"><thead><tr><th>Analista</th><th class="r">Concluídos</th><th class="r">Complexidade</th><th class="r">Ponderado</th><th class="r">Revisão</th><th class="r">Retrabalho</th><th class="r">Qualidade</th></tr></thead><tbody><sc-for list="{{ qRows }}" as="a"><tr><td><button class="lnk" onClick="{{ a.open }}">{{ a.n }}</button></td><td class="r">{{ a.done }}</td><td class="r">{{ a.cx }}</td><td class="r b">{{ a.pond }}</td><td class="r">{{ a.avg }}</td><td class="r">{{ a.retr }}</td><td class="r">{{ a.q }}</td></tr></sc-for></tbody></table></div></div>
+<div class="card col" style="grid-column:1/-1"><h3 class="h2">Volume bruto x volume ponderado</h3><div class="col" style="gap:8px"><sc-for list="{{ qBars }}" as="b"><div class="col" style="gap:3px"><span class="xs b">{{ b.l }}</span><div class="trk"><div class="fil" style="width:{{ b.w1 }}%;background:#D0D0D0"></div></div><div class="trk"><div class="fil" style="width:{{ b.w2 }}%;background:#D92D32"></div></div></div></sc-for></div><p class="xs mut">Cinza: lançamentos concluídos. Vermelho: lançamentos ponderados por complexidade.</p></div>
+</div>
+<div class="g g2">
+<div class="card col"><h3 class="h2">Qualidade fiscal por unidade</h3><div class="tw"><table class="tbl"><thead><tr><th>Unidade</th><th class="r">Qualidade</th><th class="r">Retrabalho</th><th class="r">Exceções</th><th class="r">Ajustes de recomendação</th></tr></thead><tbody><sc-for list="{{ qBr }}" as="r"><tr><td><button class="lnk" onClick="{{ r.open }}">{{ r.u }}</button></td><td class="r">{{ r.q }}</td><td class="r">{{ r.retr }}</td><td class="r">{{ r.exc }}</td><td class="r">{{ r.adj }}</td></tr></sc-for></tbody></table></div></div>
+<div class="card col"><h3 class="h2">Redução de retrabalho</h3><div class="vc"><sc-for list="{{ qRework }}" as="c"><div class="vcol"><b>{{ c.v }}</b><div class="vbar" style="height:{{ c.h }}%;background:#1E7A45"></div><span class="mut">{{ c.l }}</span></div></sc-for></div><p class="xs mut">Horas de retrabalho por mês (estimativa demonstrativa).</p></div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ SAVING E ROI ============ -->
+<sc-if value="{{ pg.roi }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="ai"><b class="sm">Estimativas ilustrativas, não garantidas.</b> <span class="sm">Capacidade operacional liberada é tempo disponível para outras atividades e não equivale a redução efetiva de despesas.</span></div>
+<div class="g gk"><sc-for list="{{ roiTiers }}" as="k"><div class="kpi" style="cursor:default"><span>{{ k.label }}</span><b>{{ k.val }}</b><span>{{ k.sub }}</span></div></sc-for></div>
+<div class="g g2">
+<div class="card col"><h3 class="h2">Cenário ilustrativo mensal (dados da operação simulada)</h3><dl class="kv" style="grid-template-columns:230px 1fr"><sc-for list="{{ roiScen }}" as="r"><dt>{{ r.k }}</dt><dd class="{{ r.cls }}">{{ r.v }}</dd></sc-for></dl></div>
+<div class="card col"><h3 class="h2">Premissas preliminares da solução</h3><dl class="kv" style="grid-template-columns:260px 1fr"><sc-for list="{{ roiPrem }}" as="r"><dt>{{ r.k }}</dt><dd>{{ r.v }}</dd></sc-for></dl><p class="xs mut">Documentos de saída são referência de contexto e não estão necessariamente contemplados na automação demonstrada.</p></div>
+</div>
+<div class="card col"><div class="row"><h3 class="h2">Simulador interativo</h3><span class="sp"></span><button class="btn alt sb" onClick="{{ roiReset }}">Restaurar premissas</button></div>
+<div class="g g3" style="align-items:start">
+<div class="col">
+<label class="fl">Volume mensal de documentos: <b>{{ rs.volT }}</b><input type="range" min="500" max="8000" step="100" value="{{ rs.vol }}" onChange="{{ setRoi.vol }}"></label>
+<label class="fl">Tempo médio do processo manual: <b>{{ rs.manT }}</b><input type="range" min="1" max="10" step="0.1" value="{{ rs.man }}" onChange="{{ setRoi.man }}"></label>
+<label class="fl">Tempo médio de revisão humana: <b>{{ rs.revT }}</b><input type="range" min="10" max="180" step="1" value="{{ rs.rev }}" onChange="{{ setRoi.rev }}"></label>
+<label class="fl">Documentos elegíveis à automação: <b>{{ rs.eligT }}</b><input type="range" min="10" max="100" step="0.5" value="{{ rs.elig }}" onChange="{{ setRoi.elig }}"></label></div>
+<div class="col">
+<label class="fl">Custo da hora operacional: <b>{{ rs.costT }}</b><input type="range" min="20" max="150" step="1" value="{{ rs.cost }}" onChange="{{ setRoi.cost }}"></label>
+<label class="fl">Perdas tributárias estimadas por mês: <b>{{ rs.lossT }}</b><input type="range" min="0" max="40000" step="500" value="{{ rs.loss }}" onChange="{{ setRoi.loss }}"></label>
+<label class="fl">Investimento mensal hipotético: <b>{{ rs.invT }}</b><input type="range" min="1000" max="30000" step="500" value="{{ rs.inv }}" onChange="{{ setRoi.inv }}"></label></div>
+<div class="col"><sc-for list="{{ roiRes }}" as="r"><div class="row" style="gap:8px;border-bottom:1px solid #EEEEF0;padding:5px 0"><span class="sm sp">{{ r.k }}</span><b class="{{ r.cls }}">{{ r.v }}</b></div></sc-for></div>
+</div>
+<p class="xs mut">{{ roiNote }}</p></div>
+</section>
+</sc-if>
+
+<!-- ============ RELATÓRIOS EXECUTIVOS ============ -->
+<sc-if value="{{ pg.reports }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="row"><div class="tabs"><button class="tab {{ rpTab1 }}" onClick="{{ rpGoPrev }}">Relatório do mês</button><button class="tab {{ rpTab2 }}" onClick="{{ rpGoHist }}">Histórico de relatórios</button></div><span class="sp"></span>
+<button class="btn" onClick="{{ rpGen }}" disabled="{{ rp.running }}">{{ rp.btn }}</button><button class="btn alt" onClick="{{ rpPdf }}" disabled="{{ rp.noPdf }}">Baixar PDF (simulado)</button></div>
+<sc-if value="{{ rp.running }}" hint-placeholder-val="{{ false }}"><div class="ai col"><b class="sm">{{ rp.label }}</b><div class="trk"><div class="fil" style="width:{{ rp.pct }}%;background:#D92D32"></div></div></div></sc-if>
+<sc-if value="{{ rpTab1On }}" hint-placeholder-val="{{ true }}">
+<div class="paper">
+<div class="row" style="border-bottom:3px solid #D92D32;padding-bottom:12px"><img src="./logo-nuctramix.jpg" alt="Nuctramix" style="width:130px;height:auto"><span class="sp"></span><div class="col" style="gap:0;text-align:right"><b>Relatório executivo fiscal · Dezembro de 2026</b><span class="xs mut">{{ rp.status }}</span></div></div>
+<div><h3 class="h2">Resumo executivo</h3><p class="sm" style="margin-top:6px">{{ rp.summary }}</p></div>
+<div class="g gk"><sc-for list="{{ rpK }}" as="k"><div style="border:1px solid #E4E4E6;border-radius:6px;padding:10px 12px"><span class="xs mut">{{ k.label }}</span><div class="b" style="font-size:19px">{{ k.val }}</div><span class="xs mut">{{ k.sub }}</span></div></sc-for></div>
+<div class="g g2"><div class="col"><h3 class="h3">Desempenho por unidade</h3><table class="tbl"><thead><tr><th>Unidade</th><th class="r">Concluídos</th><th class="r">Aprov.</th><th class="r">Qualidade</th></tr></thead><tbody><sc-for list="{{ rpUnits }}" as="r"><tr><td>{{ r.u }}</td><td class="r">{{ r.done }}</td><td class="r">{{ r.avg }}</td><td class="r">{{ r.q }}</td></tr></sc-for></tbody></table></div>
+<div class="col"><h3 class="h3">Desempenho por profissional</h3><table class="tbl"><thead><tr><th>Analista</th><th class="r">Concluídos</th><th class="r">Revisão</th><th class="r">Qualidade</th></tr></thead><tbody><sc-for list="{{ rpAn }}" as="r"><tr><td>{{ r.n }}</td><td class="r">{{ r.done }}</td><td class="r">{{ r.avg }}</td><td class="r">{{ r.q }}</td></tr></sc-for></tbody></table></div></div>
+<div class="g g2"><div class="col"><h3 class="h3">Principais ocorrências</h3><div class="col" style="gap:5px"><sc-for list="{{ rpOc }}" as="b"><div class="hb" style="grid-template-columns:230px 1fr 30px"><span>{{ b.l }}</span><div class="trk"><div class="fil" style="width:{{ b.w }}%;background:#E5A100"></div></div><b>{{ b.v }}</b></div></sc-for></div></div>
+<div class="col"><h3 class="h3">Economia tributária e capacidade</h3><dl class="kv" style="grid-template-columns:200px 1fr"><sc-for list="{{ rpSav }}" as="r"><dt>{{ r.k }}</dt><dd class="b">{{ r.v }}</dd></sc-for></dl></div></div>
+<div><h3 class="h3">Oportunidades de melhoria e potencial de otimização da estrutura</h3><ul class="sm" style="margin:6px 0 0;padding-left:18px"><sc-for list="{{ rpOpp }}" as="t"><li>{{ t }}</li></sc-for></ul></div>
+<p class="xs mut">Valores demonstrativos, sem validade tributária. Estimativas sujeitas a validação no diagnóstico.</p>
+</div>
+</sc-if>
+<sc-if value="{{ rpTab2On }}" hint-placeholder-val="{{ false }}">
+<div class="card col"><h3 class="h2">Relatórios gerados</h3><div class="tw"><table class="tbl"><thead><tr><th>Código</th><th>Período</th><th>Gerado em</th><th>Destinatário</th><th>Status</th></tr></thead><tbody><sc-for list="{{ rpHist }}" as="r"><tr><td class="b">{{ r.id }}</td><td>{{ r.p }}</td><td>{{ r.at }}</td><td>{{ r.to }}</td><td><span class="bdg bg-g"><i></i>{{ r.st }}</span></td></tr></sc-for></tbody></table></div></div>
+</sc-if>
+</section>
+</sc-if>
+
+<!-- ============ ASSISTENTE FISCAL ============ -->
+<sc-if value="{{ pg.assistant }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="row" style="align-items:flex-start;gap:16px">
+<div class="card col" style="flex:2 1 520px;min-height:520px"><div class="row"><h3 class="h2">Assistente fiscal</h3><span class="bdg bg-b">Responde com os dados desta plataforma</span><span class="sp"></span><button class="btn alt sb" onClick="{{ asClear }}">Limpar conversa</button></div>
+<div class="chat" style="flex:1"><sc-for list="{{ chat }}" as="m"><div class="msg {{ m.cls }}"><div style="white-space:pre-line">{{ m.text }}</div><sc-if value="{{ m.hasLinks }}"><div class="row" style="gap:6px;margin-top:8px"><sc-for list="{{ m.links }}" as="l"><button class="btn alt sb" onClick="{{ l.go }}">{{ l.label }}</button></sc-for></div></sc-if></div></sc-for></div>
+<div class="row" style="border-top:1px solid #E4E4E6;padding-top:10px"><label class="fl sp"><span class="sr">Pergunta ao assistente</span><input class="in" placeholder="Pergunte sobre documentos, regras, filiais, economia..." value="{{ asInput }}" onChange="{{ onAsInput }}"></label><button class="btn" onClick="{{ asSend }}">Perguntar</button></div></div>
+<div class="card col" style="flex:1 1 300px"><h3 class="h2">Perguntas sugeridas</h3><div class="col" style="gap:6px"><sc-for list="{{ asChips }}" as="c"><button class="opt" onClick="{{ c.ask }}"><span class="sm">{{ c.label }}</span></button></sc-for></div></div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ BANCO DE REGRAS ============ -->
+<sc-if value="{{ pg.rules }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="ai row"><b class="sm">Governança:</b><span class="sm">uma decisão operacional nunca vira regra de produção automaticamente. Toda regra passa por teste, validação e publicação.</span><span class="sp"></span><button class="btn" onClick="{{ ruNewToggle }}">Nova regra</button></div>
+<sc-if value="{{ ruNewOpen }}" hint-placeholder-val="{{ false }}"><div class="card col"><h3 class="h2">Nova regra (rascunho)</h3><div class="row" style="align-items:flex-end"><label class="fl sp">Título<input class="in" value="{{ nr.t }}" onChange="{{ onNr.t }}" placeholder="Ex.: Tratamento de fretes internos"></label><label class="fl">Categoria<select class="in" value="{{ nr.cat }}" onChange="{{ onNr.cat }}"><option>Empresarial</option><option>Fiscal</option><option>Operacional</option></select></label></div><label class="fl">Condições de aplicação<textarea class="in" rows="2" value="{{ nr.cond }}" onChange="{{ onNr.cond }}" placeholder="Quando a regra deve ser aplicada"></textarea></label><div class="row"><button class="btn" onClick="{{ ruNewSave }}">Criar rascunho</button><button class="btn alt" onClick="{{ ruNewToggle }}">Cancelar</button></div></div></sc-if>
+<div class="row" style="align-items:flex-start;gap:16px">
+<div class="card col" style="flex:2 1 520px"><div class="row"><h3 class="h2">Regras fiscais, empresariais e operacionais</h3><span class="sp"></span><label class="fl"><span class="sr">Filtrar por categoria</span><select class="in" value="{{ ruCat }}" onChange="{{ setRuCat }}"><option value="all">Todas as categorias</option><option>Empresarial</option><option>Fiscal</option><option>Operacional</option></select></label></div>
+<div class="tw"><table class="tbl"><thead><tr><th>Código</th><th>Regra</th><th>Categoria</th><th>Versão</th><th>Status</th></tr></thead><tbody><sc-for list="{{ ruRows }}" as="r"><tr class="{{ r.on }}"><td><button class="lnk" onClick="{{ r.open }}">{{ r.c }}</button></td><td>{{ r.t }}</td><td>{{ r.cat }}</td><td>{{ r.ver }}</td><td><span class="bdg {{ r.stCls }}">{{ r.st }}</span></td></tr></sc-for></tbody></table></div></div>
+<div class="card col" style="flex:1 1 360px"><div class="row"><h3 class="h2">{{ ru.c }} · {{ ru.t }}</h3></div>
+<dl class="kv" style="grid-template-columns:130px 1fr"><dt>Descrição</dt><dd>{{ ru.desc }}</dd><dt>Categoria</dt><dd>{{ ru.cat }}</dd><dt>Condições de aplicação</dt><dd>{{ ru.cond }}</dd><dt>Fonte de conhecimento</dt><dd>{{ ru.fonte }}</dd><dt>Vigência</dt><dd>{{ ru.vig }}</dd><dt>Versão</dt><dd>{{ ru.ver }}</dd><dt>Validação</dt><dd>{{ ru.resp }}</dd><dt>Status</dt><dd><span class="bdg {{ ru.stCls }}">{{ ru.st }}</span></dd></dl>
+<div class="row" style="gap:6px"><button class="btn alt sb" onClick="{{ ruEdit }}">Editar (nova versão)</button><button class="btn alt sb" onClick="{{ ruTest }}" disabled="{{ ru.noTest }}">Testar</button><button class="btn alt sb" onClick="{{ ruSubmit }}" disabled="{{ ru.noSubmit }}">Enviar para validação</button><button class="btn alt sb" onClick="{{ ruApprove }}" disabled="{{ ru.noApprove }}">Aprovar</button><button class="btn sb" onClick="{{ rulePublish }}" disabled="{{ ru.noPublish }}">Publicar</button></div>
+<sc-if value="{{ ru.testRes }}" hint-placeholder-val="{{ false }}"><div class="ai sm">{{ ru.testRes }}</div></sc-if>
+<div><h4 class="h3">Histórico de alterações</h4><div class="tl" style="margin-top:8px"><sc-for list="{{ ru.hist }}" as="l"><div><span class="xs mut">{{ l.t }}</span><div class="sm">{{ l.e }}</div></div></sc-for></div></div></div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ ATUALIZAÇÕES TRIBUTÁRIAS ============ -->
+<sc-if value="{{ pg.updates }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="ai"><span class="sm">Itens demonstrativos. Nenhum dispositivo legal é citado ou apresentado como orientação definitiva. A fundamentação real será levantada com a Recon no diagnóstico.</span></div>
+<div class="row" style="align-items:flex-start;gap:16px">
+<div class="card col" style="flex:2 1 520px"><h3 class="h2">Atualizações monitoradas</h3><div class="tw"><table class="tbl"><thead><tr><th>Código</th><th>Atualização</th><th>Origem</th><th>Status</th></tr></thead><tbody><sc-for list="{{ upRows }}" as="r"><tr class="{{ r.on }}"><td><button class="lnk" onClick="{{ r.open }}">{{ r.id }}</button></td><td>{{ r.t }}</td><td>{{ r.src }}</td><td><span class="bdg {{ r.stCls }}">{{ r.st }}</span></td></tr></sc-for></tbody></table></div></div>
+<div class="card col" style="flex:1 1 360px"><h3 class="h2">{{ up.id }} · {{ up.t }}</h3><p class="sm">{{ up.desc }}</p>
+<sc-if value="{{ up.analyzed }}" hint-placeholder-val="{{ false }}"><div class="ai col"><b class="sm">Análise de impacto (simulada)</b><dl class="kv" style="grid-template-columns:150px 1fr"><dt>Regras impactadas</dt><dd>{{ up.rules }}</dd><dt>Documentos em andamento</dt><dd>{{ up.docs }}</dd><dt>Ação sugerida</dt><dd>{{ up.action }}</dd></dl><button class="btn alt sb" style="align-self:flex-start" onClick="{{ upToRule }}" disabled="{{ up.proposed }}">{{ up.proposeLbl }}</button></div></sc-if>
+<button class="btn" style="align-self:flex-start" onClick="{{ upAnalyze }}" disabled="{{ up.analyzed }}">Analisar impacto</button></div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ ESTRUTURA EMPRESARIAL ============ -->
+<sc-if value="{{ pg.structure }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="row" style="align-items:flex-start;gap:16px">
+<div class="card col" style="flex:1 1 340px"><h3 class="h2">Estrutura (demonstrativa)</h3><div class="col" style="gap:2px"><sc-for list="{{ stTree }}" as="n"><button class="ni {{ n.cls }}" style="padding-left:{{ n.pad }}px" onClick="{{ n.go }}"><span class="sp">{{ n.name }}</span><span class="xs mut">{{ n.type }}</span></button></sc-for></div></div>
+<div class="card col" style="flex:2 1 460px"><h3 class="h2">{{ st.name }}</h3>
+<dl class="kv"><dt>Tipo</dt><dd>{{ st.type }}</dd><dt>Responsável fiscal</dt><dd>{{ st.resp }}</dd><dt>Usuários vinculados</dt><dd>{{ st.users }}</dd><dt>Perfil de lançamento padrão</dt><dd>{{ st.perfil }}</dd><dt>Regras específicas</dt><dd>{{ st.rules }}</dd><dt>Volume mensal</dt><dd>{{ st.vol }}</dd></dl>
+<div><h4 class="h3">Departamentos</h4><div class="row" style="gap:6px;margin-top:6px"><sc-for list="{{ st.depts }}" as="d"><span class="bdg bg-n">{{ d }}</span></sc-for></div></div>
+<div class="row" style="align-items:flex-end"><label class="fl sp">Novo departamento<input class="in" value="{{ stNew }}" onChange="{{ onStNew }}" placeholder="Nome do departamento"></label><button class="btn alt" onClick="{{ stAdd }}">Adicionar</button></div>
+<p class="xs mut">A estrutura real de matriz, filiais e departamentos será mapeada no diagnóstico.</p></div>
+</div>
+</section>
+</sc-if>
+
+<!-- ============ USUÁRIOS E PERMISSÕES ============ -->
+<sc-if value="{{ pg.users }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="tabs"><sc-for list="{{ usTabs }}" as="t"><button class="tab {{ t.cls }}" onClick="{{ t.go }}">{{ t.l }}</button></sc-for></div>
+<sc-if value="{{ usT1 }}" hint-placeholder-val="{{ true }}"><div class="card col"><h3 class="h2">Usuários</h3><div class="tw"><table class="tbl"><thead><tr><th>Nome</th><th>Perfil de acesso</th><th>Unidade</th><th>Responsabilidade</th><th>Status</th></tr></thead><tbody><sc-for list="{{ usRows }}" as="u"><tr><td class="b">{{ u.n }}</td><td>{{ u.p }}</td><td>{{ u.u }}</td><td>{{ u.r }}</td><td><span class="bdg bg-g"><i></i>Ativo</span></td></tr></sc-for></tbody></table></div></div></sc-if>
+<sc-if value="{{ usT2 }}" hint-placeholder-val="{{ false }}"><div class="card col"><h3 class="h2">Perfis e permissões</h3><div class="tw"><table class="tbl"><thead><tr><th>Permissão</th><th>Liderança fiscal</th><th>Analista fiscal</th><th>Recon</th><th>Diretoria</th></tr></thead><tbody><sc-for list="{{ usPerms }}" as="p"><tr><td>{{ p.k }}</td><td>{{ p.a }}</td><td>{{ p.b }}</td><td>{{ p.c }}</td><td>{{ p.d }}</td></tr></sc-for></tbody></table></div></div></sc-if>
+<sc-if value="{{ usT3 }}" hint-placeholder-val="{{ false }}"><div class="card col"><h3 class="h2">Histórico de atividades</h3><div class="tl"><sc-for list="{{ usLog }}" as="l"><div><span class="xs mut">{{ l.t }}</span><div class="sm">{{ l.e }}</div></div></sc-for></div></div></sc-if>
+</section>
+</sc-if>
+
+<!-- ============ INTEGRAÇÕES ============ -->
+<sc-if value="{{ pg.integr }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="ai"><span class="sm">Todas as integrações deste protótipo são simuladas e não exigem credenciais. A identificação do ERP real e as possibilidades de integração serão confirmadas no diagnóstico.</span></div>
+<div class="g g3"><sc-for list="{{ inCards }}" as="c"><div class="card col"><div class="col" style="gap:6px;align-items:flex-start"><h3 class="h2">{{ c.n }}</h3><span class="bdg {{ c.cls }}"><i></i>{{ c.st }}</span></div><p class="sm">{{ c.d }}</p><dl class="kv" style="grid-template-columns:120px 1fr"><dt>Versão</dt><dd>{{ c.ver }}</dd><dt>Atualização</dt><dd>{{ c.upd }}</dd><dt>Modo</dt><dd>{{ c.mode }}</dd><dt>Latência</dt><dd>{{ c.lat }}</dd></dl><div class="row"><button class="btn alt sb" onClick="{{ c.test }}">Testar conexão</button><span class="xs mut">{{ c.res }}</span></div></div></sc-for></div>
+<div class="card col"><h3 class="h2">Controles de simulação do ERP</h3><div class="row"><button class="btn alt" onClick="{{ toggleErp }}">{{ erpBtn }}</button><button class="btn" onClick="{{ reprocess }}" disabled="{{ noReproc }}">{{ reprocLbl }}</button></div><p class="xs mut">{{ erpNote }}</p></div>
+</section>
+</sc-if>
+
+<!-- ============ CONFIGURAÇÕES ============ -->
+<sc-if value="{{ pg.settings }}" hint-placeholder-val="{{ false }}">
+<section class="pg">
+<div class="card col"><h3 class="h2">Parâmetros da plataforma</h3><div class="col" style="gap:0"><sc-for list="{{ cfRows }}" as="r"><label class="row" style="padding:10px 0;border-bottom:1px solid #EEEEF0;gap:12px"><input type="checkbox" checked="{{ r.on }}" disabled="{{ r.locked }}" onChange="{{ r.toggle }}"><span class="col" style="gap:0"><b class="sm">{{ r.k }}</b><span class="xs mut">{{ r.d }}</span></span></label></sc-for></div></div>
+<div class="card col"><h3 class="h2">Demonstração</h3><p class="sm">Reinicia documentos, lançamentos, ocorrências, regras e indicadores ao estado inicial.</p><button class="btn" style="align-self:flex-start" onClick="{{ resetDemo }}">Reiniciar demonstração</button></div>
+</section>
+</sc-if>
+
+</div>
+</div>
+
+<!-- ============ MODAIS, TOAST E ROTEIRO ============ -->
+<sc-if value="{{ mConfirm }}" hint-placeholder-val="{{ false }}"><div class="scrim"><div class="dlg" role="dialog" aria-modal="true" aria-label="Confirmar aprovação"><h2 class="h1">Confirmar aprovação e lançamento no ERP</h2>
+<p class="sm">Você revisou a recomendação do agente fiscal para a NF {{ mc.nf }}. Ao confirmar, a execução no ERP será automática (simulada).</p>
+<dl class="kv"><dt>Documento</dt><dd>NF {{ mc.nf }} · {{ mc.sup }}</dd><dt>Valor</dt><dd>{{ mc.valFmt }}</dd><dt>Filial</dt><dd>{{ mc.unit }}</dd><dt>Perfil de lançamento</dt><dd>{{ mc.perfil }}</dd><dt>CFOP de entrada</dt><dd>{{ mc.cfop }}</dd><dt>Créditos</dt><dd>{{ mc.cred }}</dd><dt>Aprovação em nome de</dt><dd>{{ mc.an }}</dd></dl>
+<p class="xs mut">{{ mc.note }}</p>
+<div class="row"><span class="sp"></span><button class="btn alt" onClick="{{ mClose }}">Cancelar</button><button class="btn" onClick="{{ mStart }}">Confirmar e executar</button></div></div></div></sc-if>
+<sc-if value="{{ mRun }}" hint-placeholder-val="{{ false }}"><div class="scrim"><div class="dlg" role="dialog" aria-modal="true" aria-label="Execução no ERP"><h2 class="h1">Execução automática no ERP (simulada)</h2>
+<div class="col" style="gap:0"><sc-for list="{{ mSteps }}" as="s"><div class="stp"><span class="dot {{ s.cls }}">{{ s.mark }}</span><span class="sm {{ s.tcls }}">{{ s.l }}</span></div></sc-for></div>
+<div class="trk"><div class="fil" style="width:{{ mPct }}%;background:#D92D32"></div></div>
+<sc-if value="{{ mFail }}" hint-placeholder-val="{{ false }}"><div class="bg-r col" style="border-radius:8px;padding:10px 12px;gap:4px"><b class="sm">Falha de integração (simulada)</b><span class="sm">Comunicação indisponível com o ERP. O lançamento NÃO foi duplicado nem registrado. O documento ficou com status Falha de integração e pode ser reenviado.</span></div><div class="row"><span class="sp"></span><button class="btn alt" onClick="{{ mClose }}">Fechar</button><button class="btn" onClick="{{ mRetry }}">Tentar novamente</button></div></sc-if>
+</div></div></sc-if>
+<sc-if value="{{ mDone }}" hint-placeholder-val="{{ false }}"><div class="scrim"><div class="dlg" role="dialog" aria-modal="true" aria-label="Comprovante de lançamento"><div class="row"><span class="bdg bg-g"><i></i>Lançamento realizado com sucesso</span><span class="sp"></span><span class="bdg bg-n">Comprovante simulado</span></div><h2 class="h1">{{ rc.id }}</h2>
+<dl class="kv"><dt>Documento de origem</dt><dd>NF {{ rc.nf }} · {{ rc.sup }}</dd><dt>Valor</dt><dd class="b">{{ rc.valFmt }}</dd><dt>Unidade</dt><dd>{{ rc.unit }}</dd><dt>Aprovado por</dt><dd>{{ rc.anName }}</dd><dt>Data e horário</dt><dd>{{ rc.date }}</dd><dt>Perfil de lançamento</dt><dd>{{ rc.perfil }}</dd><dt>Regras utilizadas</dt><dd><sc-for list="{{ rc.rules }}" as="x"><div>{{ x }}</div></sc-for></dd><dt>Verificações</dt><dd>Duplicidade (OPS-001) e conferência dos dados registrados concluídas</dd><dt>Status</dt><dd>Lançamento realizado com sucesso · protocolo {{ rc.proto }}</dd></dl>
+<p class="xs mut">Indicadores atualizados: aprovados +1, aguardando aprovação -1, lançamentos concluídos +1 (Filial e analista incluídos).</p>
+<div class="row"><span class="sp"></span><button class="btn alt" onClick="{{ mClose }}">Fechar</button><button class="btn alt" onClick="{{ mGoDash }}">Ver dashboard atualizado</button><button class="btn" onClick="{{ mGoLedger }}">Consultar histórico da operação</button></div></div></div></sc-if>
+<sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}"><div class="toast" role="status">{{ toast }}</div></sc-if>
+<sc-if value="{{ tourOpen }}" hint-placeholder-val="{{ false }}"><aside class="drw" aria-label="Roteiro da demonstração"><div class="row"><h2 class="h2 sp">Roteiro da demonstração</h2><button class="btn alt sb" onClick="{{ toggleTour }}">Fechar</button></div><p class="xs mut" style="margin:6px 0 10px">Clique em uma etapa para ir à tela correspondente. Etapas já visitadas ficam marcadas.</p><div class="col" style="gap:4px"><sc-for list="{{ tourSteps }}" as="s"><button class="opt {{ s.cls }}" onClick="{{ s.go }}"><span class="b sm">{{ s.n }}</span><span class="sm sp">{{ s.l }}</span><span class="sm">{{ s.mark }}</span></button></sc-for></div></aside></sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+const R2=v=>'R$ '+Number(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const R0=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+const N0=v=>Math.round(v).toLocaleString('pt-BR');
+const P2=(n,l)=>String(n).padStart(l||2,'0');
+const hms=d=>P2(d.getHours())+':'+P2(d.getMinutes())+':'+P2(d.getSeconds());
+const DAY='04/12/2026';
+const LV={g:'Verde',y:'Amarelo',r:'Vermelho'}, LC={g:'bg-g',y:'bg-y',r:'bg-r'};
+const STC=s=>({'Lançado com sucesso':'bg-g','Aprovado':'bg-g','Aguardando aprovação':'bg-b','Em análise':'bg-n','Recebido':'bg-n','Aguardando informação complementar':'bg-y','Em tratamento de exceção':'bg-r','Falha de integração':'bg-r','Em processamento no ERP':'bg-b'}[s]||'bg-n');
+const PRC={'Alta':'bg-r','Média':'bg-y','Baixa':'bg-n'};
+const STATUSES=['Recebido','Em análise','Aguardando informação complementar','Aguardando aprovação','Aprovado','Em processamento no ERP','Lançado com sucesso','Em tratamento de exceção','Falha de integração'];
+const UNITS=['Matriz','Filial 01','Filial 02','Filial 03'];
+const UAN={'Matriz':'rafael','Filial 01':'juliana','Filial 02':'mariana','Filial 03':'andre'};
+const AN={
+mariana:{n:'Mariana Costa',u:'Filial 02',done:612,avg:56,proc:650,oc:11,adj:14,q:97.6,cx:1.32,retr:2.4,hist:[430,470,520,560,590,612],cats:[['Higienização e consumo',34],['Manutenção',26],['Matéria-prima',22],['Serviços',18]],tr:['Classificação de materiais de consumo (FIS-002)','Identificação da finalidade de aquisição (EMP-001)']},
+rafael:{n:'Rafael Mendes',u:'Matriz',done:620,avg:41,proc:640,oc:6,adj:5,q:98.9,cx:1.10,retr:1.1,hist:[420,470,500,540,590,620],cats:[['Matéria-prima',58],['Embalagem',16],['Manutenção',14],['Serviços',12]],tr:['Tratamento de serviços de transporte (FIS-003)']},
+camila:{n:'Camila Rocha',u:'Matriz',done:520,avg:43,proc:540,oc:8,adj:7,q:98.7,cx:1.18,retr:1.3,hist:[400,435,480,500,510,520],cats:[['Matéria-prima',46],['Serviços',24],['Manutenção',18],['Embalagem',12]],tr:['Verificação de créditos aplicáveis (FIS-004)','Retenções em serviços']},
+juliana:{n:'Juliana Martins',u:'Filial 01',done:750,avg:49,proc:790,oc:9,adj:8,q:98.4,cx:1.05,retr:1.6,hist:[560,610,660,700,730,750],cats:[['Matéria-prima',40],['Embalagem',32],['Serviços',16],['Manutenção',12]],tr:['Aditivos nutricionais e destino da aquisição']},
+andre:{n:'André Oliveira',u:'Filial 03',done:330,avg:47,proc:355,oc:7,adj:9,q:98.2,cx:1.28,retr:1.8,hist:[230,255,280,300,318,330],cats:[['Manutenção',42],['Matéria-prima',32],['Ativo imobilizado',16],['Embalagem',10]],tr:['Perfis de lançamento para ativo imobilizado','Conflitos entre FIS-001 e FIS-002']}
+};
+const BR={
+'Matriz':{rec:1200,done:1140,avg:42,pend:26,exc:7,q:98.9,eco:4820,cap:38,an:['rafael','camila'],hist:[820,905,980,1040,1100,1140]},
+'Filial 01':{rec:800,done:750,avg:49,pend:20,exc:5,q:98.4,eco:3540,cap:28,an:['juliana'],hist:[560,610,660,700,730,750]},
+'Filial 02':{rec:650,done:612,avg:56,pend:14,exc:4,q:97.6,eco:2150,cap:22,an:['mariana'],hist:[430,470,520,560,590,612]},
+'Filial 03':{rec:350,done:330,avg:47,pend:12,exc:2,q:98.2,eco:1940,cap:16,an:['andre'],hist:[230,255,280,300,318,330]}
+};
+const REPROC={'Matriz':2,'Filial 01':1,'Filial 02':1,'Filial 03':2};
+const MONTHS=['Jul','Ago','Set','Out','Nov','Dez'];
+const D=(nf,sup,desc,val,unit,date,cat,an,st,lv,prio,prazo)=>({nf,sup,desc,val,unit,date,cat,an,st,lv,prio,prazo});
+const DOCS=[
+D('45821','AgroSul Insumos','Farelo de soja',48750,'Matriz','02/12/2026','Matéria-prima','rafael','Aguardando aprovação','g','Alta','Hoje 17:00'),
+D('45822','BioMix Nutrição','Aditivos nutricionais',18420,'Filial 01','02/12/2026','Matéria-prima','juliana','Aguardando informação complementar','y','Alta','Hoje 18:00'),
+D('45823','Higieniza Industrial','Detergente industrial',2850,'Filial 02','03/12/2026','Material de higienização','mariana','Aguardando informação complementar','y','Média','Amanhã'),
+D('45824','TransVale Logística','Serviço de transporte',4680,'Matriz','03/12/2026','Serviços','camila','Em tratamento de exceção','r','Média','Amanhã'),
+D('45825','MetalTech Industrial','Peças de manutenção',7950,'Filial 03','03/12/2026','Manutenção','andre','Aguardando aprovação','g','Média','Amanhã'),
+D('45826','EmbalaSul','Embalagens industriais',12300,'Filial 01','03/12/2026','Embalagem','juliana','Aguardando aprovação','g','Média','Amanhã'),
+D('45827','Energia Comércio','Materiais elétricos',3280,'Filial 02','03/12/2026','Manutenção','mariana','Aguardando aprovação','g','Baixa','06/12'),
+D('45828','NutriBase Insumos','Matéria-prima mineral',32400,'Filial 03','03/12/2026','Matéria-prima','andre','Em tratamento de exceção','r','Alta','Hoje 17:00'),
+D('45829','Grãos do Cerrado','Milho em grão',61200,'Matriz','01/12/2026','Matéria-prima','rafael','Lançado com sucesso','g','Baixa','n/a'),
+D('45830','PackPlus Etiquetas','Etiquetas e rótulos',1980,'Filial 01','01/12/2026','Embalagem','juliana','Lançado com sucesso','g','Baixa','n/a'),
+D('45831','LubriMax','Lubrificantes industriais',5120,'Filial 03','02/12/2026','Manutenção','andre','Falha de integração','g','Alta','Hoje 16:00'),
+D('45832','Vet Saúde Animal','Premix vitamínico',27800,'Matriz','02/12/2026','Matéria-prima','camila','Em análise','y','Média','Amanhã'),
+D('45833','Limpa Tudo Distribuidora','Material de limpeza',1460,'Filial 02','03/12/2026','Material de higienização','mariana','Recebido','g','Baixa','06/12'),
+D('45834','FerroNorte','Estruturas metálicas',9340,'Filial 03','04/12/2026','Manutenção','andre','Em tratamento de exceção','r','Alta','Hoje 18:00'),
+D('45835','CargoSul Fretes','Frete rodoviário',3920,'Filial 01','04/12/2026','Serviços','juliana','Aprovado','g','Baixa','n/a'),
+D('45836','AgroSul Insumos','Farelo de soja',48750,'Matriz','04/12/2026','Matéria-prima','rafael','Em tratamento de exceção','r','Alta','Hoje 17:00')
+];
+const NEWDOCS=[['45837','Grãos do Cerrado','Milho em grão',55400,'Matriz','Matéria-prima'],['45838','PackPlus Etiquetas','Etiquetas e rótulos',2260,'Filial 01','Embalagem'],['45839','Limpa Tudo Distribuidora','Material de limpeza',1780,'Filial 02','Material de higienização'],['45840','EmbalaSul','Embalagens industriais',9800,'Filial 03','Embalagem'],['45841','MetalTech Industrial','Peças de manutenção',4120,'Filial 03','Manutenção']];
+const INF={
+'45821':{ncm:'2304.00.10',cf:'6.102',it:['Farelo de soja','kg',25000,1.95]},
+'45822':{ncm:'2309.90.90',cf:'6.102',it:['Aditivos nutricionais','kg',400,46.05]},
+'45823':{ncm:'3402.90.00',cf:'5.102',it:['Detergente industrial','un',30,95]},
+'45824':{ncm:'n/a (serviço)',cf:'6.352',it:['Serviço de transporte','serv.',1,4680]},
+'45825':{ncm:'8483.30.00',cf:'5.102',it:['Peças de manutenção','un',50,159]},
+'45826':{ncm:'3923.10.90',cf:'5.101',it:['Embalagens industriais','un',3000,4.1]},
+'45827':{ncm:'8536.69.90',cf:'5.102',it:['Materiais elétricos','un',80,41]},
+'45828':{ncm:'2530.90.90',cf:'6.101',it:['Matéria-prima mineral','t',18,1800]},
+'45834':{ncm:'7308.90.90',cf:'5.101',it:['Estruturas metálicas','un',6,1556.67]},
+'45836':{ncm:'2304.00.10',cf:'6.102',it:['Farelo de soja','kg',25000,1.95]}
+};
+const RULES0=[
+{c:'EMP-001',t:'Identificação da finalidade de aquisição',cat:'Empresarial',st:'Ativa',ver:'v2.0',fonte:'Motor 3 · Base empresarial',vig:'Desde 01/03/2026',resp:'Angélica (liderança fiscal)',cond:'Produtos cuja finalidade altera o tratamento fiscal (materiais de higienização, lubrificantes, aditivos).',desc:'Solicita ao analista a finalidade da aquisição quando o item admite mais de um tratamento.',hist:[{t:'01/03/2026',e:'Versão v2.0 publicada após validação da liderança fiscal.'},{t:'12/01/2026',e:'Versão v1.0 criada a partir do levantamento com as filiais.'}]},
+{c:'EMP-002',t:'Perfil de lançamento por unidade',cat:'Empresarial',st:'Ativa',ver:'v2.1',fonte:'Motor 3 · Base empresarial',vig:'Desde 01/03/2026',resp:'Angélica (liderança fiscal)',cond:'Todo documento de entrada, conforme unidade destinatária e categoria da operação.',desc:'Aplica o perfil de lançamento padrão da unidade e da categoria da operação.',hist:[{t:'20/09/2026',e:'Inclusão de perfis da Filial 03 (v2.1).'},{t:'01/03/2026',e:'Versão v2.0 publicada.'}]},
+{c:'FIS-001',t:'Tratamento de insumos industriais',cat:'Fiscal',st:'Validada',ver:'v3.0',fonte:'Motor 2 · Base fiscal e contábil',vig:'Desde 15/06/2026',resp:'Recon e liderança fiscal',cond:'Itens destinados ao processo produtivo, conforme classificação do produto.',desc:'Define o tratamento demonstrativo de insumos industriais, bases e créditos.',hist:[{t:'15/06/2026',e:'Validada pela Recon (v3.0). Conteúdo demonstrativo.'},{t:'10/04/2026',e:'Revisão de condições de aplicação (v2.2).'}]},
+{c:'FIS-002',t:'Classificação de materiais de consumo',cat:'Fiscal',st:'Validada',ver:'v2.4',fonte:'Motor 2 · Base fiscal e contábil',vig:'Desde 02/05/2026',resp:'Recon e liderança fiscal',cond:'Materiais de uso e consumo, manutenção e higienização sem vínculo direto com o produto.',desc:'Define a classificação demonstrativa de materiais de consumo e limites de crédito.',hist:[{t:'02/05/2026',e:'Validada pela Recon (v2.4).'}]},
+{c:'FIS-003',t:'Tratamento de serviços de transporte',cat:'Fiscal',st:'Em revisão',ver:'v1.1',fonte:'Motor 2 · Base fiscal e contábil',vig:'Em revisão',resp:'Recon (em validação)',cond:'Serviços de transporte tomados pelas unidades, retenções e créditos.',desc:'Tratamento de serviços de transporte. Aguarda orientação validada.',hist:[{t:'28/11/2026',e:'Enviada à Recon para revisão das retenções.'}]},
+{c:'FIS-004',t:'Verificação de créditos aplicáveis',cat:'Fiscal',st:'Validada',ver:'v1.4',fonte:'Motor 2 · Base fiscal e contábil',vig:'Desde 15/06/2026',resp:'Recon e liderança fiscal',cond:'Todo lançamento com tributos destacados no XML.',desc:'Identifica créditos potencialmente aplicáveis e seus percentuais demonstrativos.',hist:[{t:'15/06/2026',e:'Versão v1.4 validada.'}]},
+{c:'OPS-001',t:'Prevenção de lançamento duplicado',cat:'Operacional',st:'Ativa',ver:'v1.2',fonte:'Plataforma · fluxo de lançamento',vig:'Desde 01/03/2026',resp:'Angélica (liderança fiscal)',cond:'Toda execução no ERP, por chave de acesso, fornecedor, número e valor.',desc:'Bloqueia a execução quando há indício de documento já lançado.',hist:[{t:'01/03/2026',e:'Versão v1.2 publicada.'}]},
+{c:'OPS-002',t:'Validação dos campos obrigatórios',cat:'Operacional',st:'Ativa',ver:'v1.1',fonte:'Plataforma · fluxo de lançamento',vig:'Desde 01/03/2026',resp:'Angélica (liderança fiscal)',cond:'Toda preparação de lançamento antes da execução.',desc:'Confere os campos exigidos pelo ERP e a coerência entre XML, cálculo e lançamento.',hist:[{t:'01/03/2026',e:'Versão v1.1 publicada.'}]}
+];
+const REG_NAME={};RULES0.forEach(r=>REG_NAME[r.c]=r.t);
+const mkV=o=>Object.assign({a1:12,a2:8,regs:['EMP-001','EMP-002','FIS-004','OPS-001','OPS-002'],lv:'g',risks:[],eco:0},o);
+const VARS={
+'45823':{q:'Qual será a finalidade deste produto na Nuctramix?',sugg:'hig',hint:'A finalidade altera o perfil, o CFOP e os créditos. O agente sugere a opção mais provável pelo histórico validado (NF 45812, mesmo fornecedor e produto), mas só segue após a resposta do analista.',pregs:['EMP-001','EMP-002','OPS-001'],
+opts:[['ind','Utilização no processo industrial'],['hig','Higienização de áreas produtivas'],['adm','Uso e consumo administrativo'],['rev','Revenda'],['out','Outra finalidade']],
+v:{
+ind:mkV({nat:'Aquisição de insumo para o processo industrial',perfil:'ENT-INS-IND',cfop:'1.101 (demo)',cls:'Insumo industrial',trat:'Tratamento FIS-001 (demo)',cred:1,conta:'1.1.04.020 Insumos de produção (demo)',eco:570,regs:['EMP-001','EMP-002','FIS-001','FIS-004','OPS-001','OPS-002'],expl:'Com a finalidade informada (processo industrial), o agente aplicou o tratamento de insumos industriais (FIS-001) e a verificação de créditos (FIS-004). O perfil ENT-INS-IND vem da regra EMP-002 para a Filial 02. Todos os valores são demonstrativos.',risks:['Crédito depende da vinculação do produto ao processo produtivo.','Confirmar a classificação do item no cadastro.']}),
+hig:mkV({nat:'Aquisição de material de higienização de áreas produtivas',perfil:'ENT-HIG-PRD',cfop:'1.126 (demo)',cls:'Material de higienização produtiva',trat:'FIS-001 e FIS-002 combinadas (demo)',cred:1,conta:'3.1.02.015 Materiais de higienização (demo)',eco:570,regs:['EMP-001','EMP-002','FIS-001','FIS-002','FIS-004','OPS-001','OPS-002'],expl:'A finalidade informada é a higienização de áreas produtivas. O agente consultou FIS-001 e FIS-002 e, pelo histórico validado da NF 45812 (mesmo fornecedor e produto, lançada em 12/11/2026 com esta finalidade), recomendou o perfil ENT-HIG-PRD. Os créditos potenciais ficam condicionados à validação do uso. Tratamento demonstrativo, sem validade tributária.',risks:['Crédito condicionado à comprovação do uso em área produtiva (FIS-004).','A fronteira entre FIS-001 e FIS-002 depende da conferência do uso real.']}),
+adm:mkV({nat:'Aquisição de material de uso e consumo administrativo',perfil:'ENT-CON-ADM',cfop:'1.556 (demo)',cls:'Material de uso e consumo',trat:'Tratamento FIS-002 (demo)',cred:0,conta:'3.3.01.007 Material de uso e consumo (demo)',eco:0,regs:['EMP-001','EMP-002','FIS-002','FIS-004','OPS-001','OPS-002'],expl:'Uso e consumo administrativo segue FIS-002. Neste cenário demonstrativo não há crédito aplicável. Perfil ENT-CON-ADM definido por EMP-002.',risks:['Se o uso for produtivo, o tratamento e os créditos mudam.']}),
+rev:mkV({nat:'Aquisição de mercadoria para revenda',perfil:'ENT-REV',cfop:'1.102 (demo)',cls:'Mercadoria para revenda',trat:'Tratamento de revenda (demo)',cred:1,conta:'1.1.05.001 Mercadorias para revenda (demo)',eco:570,regs:['EMP-001','EMP-002','FIS-004','OPS-001','OPS-002'],expl:'Para revenda, o agente aplicou o perfil ENT-REV e a verificação de créditos (FIS-004). Exige conferência do destino em estoque.',risks:['Confirmar o cadastro do item como mercadoria para revenda.']}),
+out:mkV({lv:'r',cred:null,regs:['EMP-001','EMP-002','OPS-001'],expl:'A finalidade informada não possui regra validada. O agente não consegue fundamentar uma recomendação e bloqueia a execução até a revisão especializada.',risks:['Ausência de orientação validada para a finalidade.','Execução bloqueada.']})
+}},
+'45822':{q:'Qual será o destino do aditivo nutricional?',sugg:'rac',hint:'O destino define o perfil e o tratamento do aditivo. Sugestão baseada nas aquisições anteriores validadas da Filial 01.',pregs:['EMP-001','EMP-002','OPS-001'],
+opts:[['rac','Produção de ração própria'],['rev','Revenda'],['ped','Pesquisa e desenvolvimento']],
+v:{
+rac:mkV({nat:'Aquisição de aditivo para produção de ração',perfil:'ENT-ADT-PRD',cfop:'1.101 (demo)',cls:'Insumo industrial · aditivo',trat:'Tratamento FIS-001 (demo)',cred:1,conta:'1.1.04.021 Aditivos (demo)',eco:420,regs:['EMP-001','EMP-002','FIS-001','FIS-004','OPS-001','OPS-002'],expl:'Destino na produção de ração própria: aplicado FIS-001 e FIS-004. Perfil ENT-ADT-PRD da Filial 01.',risks:['Conferir o lote e a validade do aditivo no recebimento.']}),
+rev:mkV({nat:'Aquisição de aditivo para revenda',perfil:'ENT-REV',cfop:'1.102 (demo)',cls:'Mercadoria para revenda',trat:'Tratamento de revenda (demo)',cred:1,conta:'1.1.05.001 Mercadorias para revenda (demo)',eco:420,regs:['EMP-001','EMP-002','FIS-004','OPS-001','OPS-002'],expl:'Destino de revenda: perfil ENT-REV e verificação de créditos (FIS-004).',risks:['Confirmar o cadastro como mercadoria para revenda.']}),
+ped:mkV({lv:'r',cred:null,regs:['EMP-001','EMP-002','OPS-001'],expl:'Pesquisa e desenvolvimento não possui regra validada. Revisão especializada necessária antes da execução.',risks:['Ausência de orientação validada.','Execução bloqueada.']})
+}}
+};
+const REC={
+'45821':mkV({nat:'Aquisição de matéria-prima para produção',perfil:'ENT-MPR-01',cfop:'1.101 (demo)',cls:'Insumo industrial · matéria-prima',trat:'Tratamento FIS-001 (demo)',cred:1,conta:'1.1.04.001 Estoque de matérias-primas (demo)',eco:310,regs:['EMP-002','FIS-001','FIS-004','OPS-001','OPS-002'],expl:'Matéria-prima recorrente da Matriz. O agente aplicou FIS-001 e FIS-004 com o perfil ENT-MPR-01 (EMP-002). Nenhum conflito de regras.',risks:['Conferir peso e preço unitário no recebimento.']}),
+'45825':mkV({nat:'Aquisição de peças para manutenção',perfil:'ENT-MNT-01',cfop:'1.406 (demo)',cls:'Material de manutenção',trat:'Tratamento FIS-002 (demo)',cred:0.5,conta:'3.2.01.004 Manutenção industrial (demo)',eco:140,regs:['EMP-002','FIS-002','FIS-004','OPS-001','OPS-002'],expl:'Peças de manutenção seguem FIS-002 com crédito parcial demonstrativo (FIS-004) e perfil ENT-MNT-01 da Filial 03.',risks:['Crédito parcial sujeito à validação periódica de FIS-004.']}),
+'45826':mkV({nat:'Aquisição de embalagens industriais',perfil:'ENT-EMB-01',cfop:'1.101 (demo)',cls:'Material de embalagem',trat:'Tratamento FIS-001 (demo)',cred:1,conta:'1.1.04.012 Embalagens (demo)',eco:95,regs:['EMP-002','FIS-001','FIS-004','OPS-001','OPS-002'],expl:'Embalagens integram o produto final. Aplicados FIS-001 e FIS-004 com o perfil ENT-EMB-01.',risks:['Conferir quantidade no recebimento.']}),
+'45827':mkV({nat:'Aquisição de materiais elétricos para manutenção',perfil:'ENT-MNT-01',cfop:'1.406 (demo)',cls:'Material de manutenção',trat:'Tratamento FIS-002 (demo)',cred:0.5,conta:'3.2.01.004 Manutenção industrial (demo)',eco:60,regs:['EMP-002','FIS-002','FIS-004','OPS-001','OPS-002'],expl:'Materiais elétricos seguem FIS-002 com o perfil de manutenção da Filial 02.',risks:['Sem conflito de regras.']}),
+'45824':mkV({nat:'Serviço de transporte',perfil:'ENT-SRV-01',cfop:'1.352 (demo)',cls:'Serviço de transporte',trat:'Pendente da revisão de FIS-003',cred:0.5,conta:'3.2.02.010 Fretes e transportes (demo)',eco:0,lv:'r',regs:['EMP-002','FIS-003','FIS-004','OPS-001','OPS-002'],why:'FIS-003 está Em revisão pela Recon. Não há orientação validada sobre retenção e crédito para este serviço.',expl:'Após a orientação validada, o agente aplica FIS-003 e FIS-004 com o perfil ENT-SRV-01.',risks:['Retenção não definida.','Execução bloqueada até a orientação da Recon.']}),
+'45828':mkV({nat:'Aquisição de matéria-prima mineral',perfil:'ENT-MPR-01',cfop:'1.101 (demo)',cls:'Insumo industrial (a confirmar)',trat:'A definir após resolução do conflito',cred:1,conta:'1.1.04.001 Estoque de matérias-primas (demo)',eco:0,lv:'r',regs:['EMP-002','FIS-001','FIS-002','FIS-004','OPS-001','OPS-002'],why:'FIS-001 indica insumo industrial e FIS-002 indica material de consumo para a matéria-prima mineral. Não há orientação validada para o conflito.',expl:'Após a orientação da liderança fiscal e da Recon, o agente aplica o tratamento definido com o perfil ENT-MPR-01.',risks:['Conflito entre FIS-001 e FIS-002.','Execução bloqueada até a resolução.']}),
+'45834':mkV({nat:'Aquisição de estruturas metálicas',perfil:'ENT-IMB-01',cfop:'1.551 (demo)',cls:'Ativo imobilizado (a confirmar)',trat:'Tratamento de imobilizado (demo)',cred:0.5,conta:'1.2.03.001 Imobilizado em andamento (demo)',eco:0,lv:'r',regs:['EMP-002','FIS-004','OPS-001','OPS-002'],why:'Não há perfil de lançamento cadastrado para estruturas metálicas na Filial 03 (EMP-002).',expl:'Após o cadastro do perfil ENT-IMB-01 pela liderança fiscal, a recomendação fica disponível.',risks:['Perfil inexistente.','Execução bloqueada.']}),
+'45836':mkV({nat:'Aquisição de matéria-prima para produção',perfil:'ENT-MPR-01',cfop:'1.101 (demo)',cls:'Insumo industrial · matéria-prima',trat:'Tratamento FIS-001 (demo)',cred:1,conta:'1.1.04.001 Estoque de matérias-primas (demo)',eco:0,lv:'r',regs:['EMP-002','FIS-001','OPS-001','OPS-002'],why:'Fornecedor, itens e valor idênticos aos da NF 45821, com chave de acesso distinta. Possível documento duplicado (OPS-001).',expl:'A prevenção de duplicidade bloqueou a execução até a conferência.',risks:['Risco de lançamento em duplicidade.','Execução bloqueada.']}),
+'45832':mkV({nat:'Aquisição de premix vitamínico',perfil:'ENT-MPR-01',cfop:'1.101 (demo)',cls:'Insumo industrial · aditivo',trat:'Tratamento FIS-001 (demo)',cred:1,conta:'1.1.04.021 Aditivos (demo)',eco:0,lv:'y',regs:['EMP-002','FIS-001','FIS-004','OPS-001'],why:'O XML não informa lote e validade do premix. O agente aguarda a informação complementar do fornecedor.',need:['Lote e validade informados pelo fornecedor'],expl:'Recomendação preliminar baseada em FIS-001. Depende do dado do fornecedor para concluir.',risks:['Rastreabilidade de lote incompleta.']})
+};
+const DEF=mkV({nat:'Aquisição de bens e materiais',perfil:'ENT-GER-01',cfop:'1.102 (demo)',cls:'Material geral',trat:'Tratamento padrão do perfil (demo)',cred:0.5,conta:'1.1.04.099 Estoques diversos (demo)',eco:0,regs:['EMP-002','FIS-004','OPS-001','OPS-002'],expl:'Operação padronizada: o agente aplicou o perfil da unidade (EMP-002), verificou créditos (FIS-004) e confirmou que a chave de acesso é inédita (OPS-001).',risks:['Sem conflito de regras. Conferir a classificação do item.']});
+const PERFIS=['ENT-INS-IND','ENT-HIG-PRD','ENT-CON-ADM','ENT-REV','ENT-MPR-01','ENT-MNT-01','ENT-EMB-01','ENT-ADT-PRD'];
+const LEDG0=[
+{nf:'45829',sup:'Grãos do Cerrado',val:61200,unit:'Matriz',an:'rafael',date:'03/12/2026 16:42:11',perfil:'ENT-MPR-01',regs:['EMP-002','FIS-001','FIS-004','OPS-001','OPS-002'],erp:'Confirmado'},
+{nf:'45830',sup:'PackPlus Etiquetas',val:1980,unit:'Filial 01',an:'juliana',date:'03/12/2026 15:20:47',perfil:'ENT-EMB-01',regs:['EMP-002','FIS-001','FIS-004','OPS-001','OPS-002'],erp:'Confirmado'},
+{nf:'45819',sup:'Energia Comércio',val:2940,unit:'Filial 02',an:'mariana',date:'03/12/2026 11:05:32',perfil:'ENT-MNT-01',regs:['EMP-002','FIS-002','FIS-004','OPS-001','OPS-002'],erp:'Confirmado'},
+{nf:'45818',sup:'BioMix Nutrição',val:21800,unit:'Matriz',an:'camila',date:'03/12/2026 10:18:09',perfil:'ENT-ADT-PRD',regs:['EMP-001','EMP-002','FIS-001','FIS-004','OPS-001','OPS-002'],erp:'Confirmado',ans:true},
+{nf:'45815',sup:'MetalTech Industrial',val:6420,unit:'Filial 03',an:'andre',date:'02/12/2026 17:36:50',perfil:'ENT-MNT-01',regs:['EMP-002','FIS-002','FIS-004','OPS-001','OPS-002'],erp:'Confirmado'},
+{nf:'45812',sup:'Higieniza Industrial',val:2850,unit:'Filial 02',an:'mariana',date:'12/11/2026 14:27:03',perfil:'ENT-HIG-PRD',regs:['EMP-001','EMP-002','FIS-001','FIS-002','FIS-004','OPS-001','OPS-002'],erp:'Confirmado',ans:true}
+].map(e=>Object.assign({id:'LAN-2026-00'+e.nf,proto:'SIM-'+e.nf+'-'+e.date.slice(-5).replace(':',''),eco:0},e));
+const OC0=[
+{id:'OC-001',motivo:'Finalidade de aquisição não identificada',prio:'Média',nf:'45823',status:'Aberta',owner:'Mariana Costa',due:'Hoje',rec:3,eff:null,code:'EMP-003',ctx:'O detergente industrial admite mais de um tratamento conforme a finalidade. O agente aguarda a resposta da Mariana na tela de automação.',notes:[{t:'04/12 09:12',e:'Ocorrência aberta automaticamente pelo agente fiscal (EMP-001).'}]},
+{id:'OC-002',motivo:'Conflito entre regras fiscais',prio:'Alta',nf:'45828',status:'Aberta',owner:'Não atribuído',due:'Hoje',rec:4,eff:'release',code:'FIS-005',ctx:'FIS-001 indica insumo industrial e FIS-002 indica material de consumo para a matéria-prima mineral. Sem orientação validada. Execução bloqueada.',notes:[{t:'03/12 17:40',e:'Conflito detectado entre FIS-001 e FIS-002. Documento encaminhado para revisão especializada.'}]},
+{id:'OC-003',motivo:'Perfil de lançamento não cadastrado',prio:'Alta',nf:'45834',status:'Aberta',owner:'Não atribuído',due:'Amanhã',rec:3,eff:'release',code:'EMP-004',ctx:'Não existe perfil de lançamento para estruturas metálicas na Filial 03. É a terceira ocorrência semelhante em 30 dias.',notes:[{t:'04/12 08:55',e:'Perfil não encontrado em EMP-002 para a categoria da operação.'}]},
+{id:'OC-004',motivo:'Comunicação indisponível com ERP',prio:'Alta',nf:'45831',status:'Aberta',owner:'Não atribuído',due:'Hoje',rec:0,eff:null,code:'',ctx:'Falha de comunicação simulada. Os lançamentos ficam em fila e podem ser reprocessados na área de Integrações.',notes:[{t:'04/12 07:30',e:'Seis lançamentos aprovados aguardam reenvio ao ERP.'}]},
+{id:'OC-005',motivo:'Possível documento duplicado',prio:'Alta',nf:'45836',status:'Aberta',owner:'Camila Rocha',due:'Hoje',rec:0,eff:null,code:'',ctx:'A NF 45836 repete fornecedor, itens e valor da NF 45821, com outra chave de acesso. A execução está bloqueada por OPS-001.',notes:[{t:'04/12 09:03',e:'Bloqueio automático por indício de duplicidade.'}]},
+{id:'OC-006',motivo:'Informação complementar do fornecedor',prio:'Média',nf:'45832',status:'Aberta',owner:'Camila Rocha',due:'Amanhã',rec:2,eff:'release',code:'EMP-005',ctx:'O XML não informa lote e validade do premix. Solicitar o dado ao fornecedor.',notes:[{t:'03/12 16:10',e:'Dado ausente no XML. Aguardando o fornecedor.'}]}
+];
+const UPD=[
+{id:'ATU-01',t:'Nova versão do motor oficial de cálculo (demonstrativa)',src:'Motor 1 · Receita Federal',st:'Nova',desc:'Nova versão do motor de cálculo disponível para teste. Deve ser avaliada em ambiente controlado antes de qualquer uso na produção.',rules:'FIS-001, FIS-004',docs:'214 documentos em andamento (demo)',action:'Testar a nova versão em ambiente controlado e validar com a Recon'},
+{id:'ATU-02',t:'Revisão da tabela de CFOPs internos',src:'Motor 2 · Base fiscal e contábil',st:'Em análise',desc:'Revisão de correspondência entre CFOP do fornecedor e CFOP de entrada recomendado.',rules:'FIS-002, EMP-002',docs:'96 documentos em andamento (demo)',action:'Revisar as correspondências e publicar nova versão das regras'},
+{id:'ATU-03',t:'Parametrização de retenções em serviços de transporte',src:'Motor 2 · Base fiscal e contábil',st:'Em análise',desc:'Orientação pendente da Recon para retenções em serviços de transporte.',rules:'FIS-003 (em revisão)',docs:'31 documentos em andamento (demo)',action:'Concluir a revisão de FIS-003 com a Recon'},
+{id:'ATU-04',t:'Novos perfis de lançamento solicitados pelas filiais',src:'Motor 3 · Base empresarial',st:'Nova',desc:'Solicitações de perfis para ativo imobilizado e materiais de higienização.',rules:'EMP-002',docs:'12 documentos em andamento (demo)',action:'Cadastrar os perfis e submeter à validação'},
+{id:'ATU-05',t:'Atualização de vigência das regras de insumos',src:'Motor 2 · Base fiscal e contábil',st:'Aplicada',desc:'Vigências revisadas e publicadas após validação.',rules:'FIS-001',docs:'Nenhum documento impactado',action:'Nenhuma ação pendente'}
+];
+const PERS={
+angelica:{n:'Angélica',r:'Liderança fiscal corporativa',pages:'*'},
+mariana:{n:'Mariana Costa',r:'Analista fiscal',pages:['dashboard','docs','auto','appr','done','exc','assistant','rules']},
+recon:{n:'Especialista Recon',r:'Recon',pages:['dashboard','docs','auto','exc','rules','updates','assistant']},
+diretoria:{n:'Diretoria',r:'Diretoria',pages:['dashboard','branches','quality','roi','reports']}
+};
+const NAV=[['Visão geral',[['dashboard','Dashboard','M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z']]],
+['Operação fiscal',[['docs','Central de documentos','M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6'],['auto','Automação de lançamentos','M13 2L4 14h7l-1 8 9-12h-7z'],['appr','Central de aprovações','M22 11.1V12a10 10 0 1 1-5.9-9.1M22 4L12 14l-3-3'],['done','Lançamentos realizados','M3 4h18v4H3zM5 8v12h14V8M10 12h4'],['exc','Ocorrências e exceções','M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01']]],
+['Gestão',[['branches','Filiais','M4 21V5l8-3 8 3v16M9 21v-4h6v4M9 9h.01M15 9h.01M9 13h.01M15 13h.01'],['analysts','Analistas fiscais','M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8'],['quality','Produtividade e qualidade','M22 12h-4l-3 9L9 3l-3 9H2'],['roi','Saving e ROI','M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'],['reports','Relatórios executivos','M3 3v18h18M7 14l4-4 3 3 5-6']]],
+['Inteligência',[['assistant','Assistente fiscal','M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z'],['rules','Banco de regras','M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'],['updates','Atualizações tributárias','M23 4v6h-6M1 20v-6h6M3.5 9a9 9 0 0 1 15-3.4L23 10M1 14l4.5 4.4A9 9 0 0 0 20.5 15']]],
+['Administração',[['structure','Estrutura empresarial','M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4'],['users','Usuários e permissões','M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'],['integr','Integrações','M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4'],['settings','Configurações','M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1']]]];
+const TITLES={dashboard:'Dashboard executivo',docs:'Central de documentos',auto:'Automação de lançamentos',appr:'Central de aprovações',done:'Lançamentos realizados',exc:'Ocorrências e exceções',branches:'Filiais',analysts:'Analistas fiscais',quality:'Produtividade e qualidade',roi:'Saving e ROI',reports:'Relatórios executivos',assistant:'Assistente fiscal',rules:'Banco de regras',updates:'Atualizações tributárias',structure:'Estrutura empresarial',users:'Usuários e permissões',integr:'Integrações',settings:'Configurações'};
+const OWNERS=['Não atribuído','Angélica','Mariana Costa','Rafael Mendes','Camila Rocha','Juliana Martins','André Oliveira','Recon'];
+const ruCls=s=>({'Ativa':'bg-g','Validada':'bg-g','Publicada':'bg-g','Em revisão':'bg-y','Em validação':'bg-y','Rascunho':'bg-b','Proposta':'bg-b','Em teste':'bg-b'}[s]||'bg-n');
+const ocCls=s=>({'Aberta':'bg-y','Em tratamento':'bg-b','Aguardando esclarecimento':'bg-y','Aguardando Recon':'bg-b','Resolvida':'bg-g'}[s]||'bg-n');
+const SUP={'AgroSul Insumos':.31,'BioMix Nutrição':.17,'Higieniza Industrial':.06,'TransVale Logística':.09,'MetalTech Industrial':.12,'NutriBase Insumos':.14};
+const CATF={'Matéria-prima':.52,'Material de higienização':.07,'Manutenção':.18,'Embalagem':.13,'Serviços':.10};
+const STF={ok:.944,ap:.024,ex:.006,fa:.002};
+function tlAt(date,off){const p=date.split(' ');const t=p[1].split(':').map(Number);let tot=t[0]*3600+t[1]*60+t[2]+off;if(tot<0)tot=0;return p[0].slice(0,5)+' '+P2(Math.floor(tot/3600))+':'+P2(Math.floor(tot%3600/60))+':'+P2(tot%60);}
+function mkTl(e){const A=AN[e.an].n;const a=[[-2700,'XML importado e armazenado no repositório de documentos'],[-2690,'Interpretação do XML: itens, NCM, CFOP e tributos extraídos'],[-2680,'Consulta aos Motores 1, 2 e 3 e geração da recomendação']];if(e.ans)a.push([-420,'Informação complementar registrada pelo analista']);a.push([-60,'Aprovação humana registrada: '+A],[-50,'Validação dos campos obrigatórios (OPS-002)'],[-48,'Prevenção de duplicidade: chave de acesso inédita no ERP (OPS-001)'],[-45,'Comunicação com o ERP e execução do lançamento'],[-43,'Confirmação do registro e conferência com o lançamento aprovado'],[-40,'Indicadores gerenciais atualizados']);return a.map(x=>({t:tlAt(e.date,x[0]),e:x[1]}));}
+function line(vals,zero){const mn=zero?0:Math.min.apply(null,vals)*0.97,mx=Math.max.apply(null,vals)*1.03;const rg=(mx-mn)||1;const pts=vals.map((v,i)=>[i*(300/(vals.length-1)),92-((v-mn)/rg)*84]);const l='M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L');return{line:l,area:l+' L300 100 L0 100 Z'};}
+class Component extends DCLogic {
+constructor(...a){super(...a);this.state=this.init();}
+init(){return{page:'dashboard',persona:'angelica',selDoc:'45823',answers:{},adj:{},fw:{},logs:{},docs:DOCS.map(d=>Object.assign({},d)),launched:{},ledger:LEDG0.map(e=>Object.assign({},e)),
+mode:'',mNf:'',mStep:0,mFail:false,mcOn:false,rc:null,xmlOpen:false,mcOpen:false,adjOpen:false,adjVal:'ENT-HIG-PRD',compOpen:false,compTxt:'',
+f:{period:'m',filial:'all',analyst:'all',supplier:'all',cat:'all',status:'all'},dq:'',dStatus:'all',dUnit:'all',dLv:'all',sel:{},imp:{on:false,label:'',pct:0},extra:0,
+apSort:'prio',apUnit:'all',ldSel:'',ocs:OC0.map(o=>Object.assign({},o,{notes:o.notes.slice()})),ocSel:'OC-002',exNote:'',brSel:'',anSel:'',
+roi:{vol:3000,man:3.0,rev:48,elig:94.4,cost:60,loss:10000,inv:8000},rp:{tab:1,running:false,pct:0,label:'',gen:false,at:'',n:0},
+chat:[{from:'a',text:'Olá, Angélica. Sou o assistente fiscal da Nuctramix. Respondo com os dados desta plataforma e indico os registros relacionados. Escolha uma pergunta sugerida ou escreva a sua.',links:[]}],asInput:'',
+rules:RULES0.map(r=>Object.assign({},r,{hist:r.hist.slice()})),ruSel:'EMP-001',ruCat:'all',ruNew:false,nr:{t:'',cat:'Fiscal',cond:''},ruTests:{},
+upSel:'ATU-01',upAn:{},upProp:{},stSel:'Matriz',stDepts:{'Matriz':['Fiscal corporativo','Contábil','Suprimentos'],'Filial 01':['Fiscal','Recebimento'],'Filial 02':['Fiscal','Recebimento'],'Filial 03':['Fiscal','Recebimento']},stNew:'',
+usTab:1,integ:{},erpDown:false,reproc:false,cf:{n3:true,n4:false},toast:'',tour:false,visited:{dashboard:true},clock:hms(new Date())};}
+componentDidMount(){this._clk=setInterval(()=>this.setState({clock:hms(new Date())}),5000);}
+componentWillUnmount(){clearInterval(this._clk);clearTimeout(this._rt);clearTimeout(this._tt);clearTimeout(this._gt);}
+tn(){const d=new Date();return '04/12 '+P2(d.getHours())+':'+P2(d.getMinutes());}
+toast(m){this.setState({toast:m});clearTimeout(this._tt);this._tt=setTimeout(()=>this.setState({toast:''}),3800);}
+goTo(p,patch){const s=this.state;const pr=PERS[s.persona];if(pr.pages!=='*'&&pr.pages.indexOf(p)<0){this.toast('O perfil '+pr.n+' não tem acesso a esta área.');return;}this.setState(Object.assign({page:p,visited:Object.assign({},s.visited,{[p]:true})},patch||{}));}
+go(p,patch){return()=>this.goTo(p,patch);}
+openDoc(nf){this.goTo('auto',{selDoc:nf,xmlOpen:false,mcOpen:false,adjOpen:false,compOpen:false});}
+upDocs(nf,patch){return this.state.docs.map(d=>d.nf===nf?Object.assign({},d,patch):d);}
+addLog(nf,e){const l=Object.assign({},this.state.logs);l[nf]=(l[nf]||[]).concat([{t:this.tn(),e:e}]);return l;}
+launches(){return Object.keys(this.state.launched).map(k=>this.state.launched[k]);}
+unitDone(u){return BR[u].done+(this.state.reproc?REPROC[u]:0)+this.launches().filter(e=>e.unit===u).length;}
+anDone(a){const rp={rafael:2,juliana:1,mariana:1,andre:2,camila:0};return AN[a].done+(this.state.reproc?rp[a]:0)+this.launches().filter(e=>e.an===a).length;}
+ocSt(o){const s=this.state;if(o.id==='OC-001'&&s.answers['45823']&&VARS['45823'].v[s.answers['45823']].lv==='g'&&o.status==='Aberta')return 'Resolvida';if(o.id==='OC-004'&&s.reproc)return 'Resolvida';return o.status;}
+vb(arr,labels,fmt){const mx=Math.max.apply(null,arr)||1;return arr.map((x,i)=>({v:fmt?fmt(x):N0(x),h:Math.max(4,Math.round(x/mx*100)),l:labels[i]}));}
+rowOf(d){const nf=d.nf;return{nf:nf,sup:d.sup,desc:d.desc,unit:d.unit,date:d.date,valFmt:R2(d.val),cat:d.cat,anName:AN[d.an].n,st:d.st,stCls:STC(d.st),lvCls:LC[d.lv],lvLbl:LV[d.lv],prio:d.prio,prCls:PRC[d.prio],prazo:d.prazo,open:()=>this.openDoc(nf)};}
+getRec(d){const s=this.state;const V=VARS[d.nf];let r;if(V){const a=s.answers[d.nf];if(!a)return{pending:true,V:V,regs:V.pregs,lv:'y',risks:[],eco:0};r=Object.assign({},V.v[a]);}else r=Object.assign({},REC[d.nf]||DEF);if(s.adj[d.nf])r.perfil=s.adj[d.nf];r.V=V;return r;}
+canApprove(d){const ok=d.st!=='Lançado com sucesso'&&d.lv==='g'&&['Aguardando aprovação','Aprovado','Falha de integração'].indexOf(d.st)>=0;return ok&&(this.state.persona==='angelica'||this.state.persona==='mariana');}
+
+/* ---------- ações ---------- */
+pickAns(nf,k){const s=this.state;const V=VARS[nf];const v=V.v[k];const lab=V.opts.filter(o=>o[0]===k)[0][1];this.setState({answers:Object.assign({},s.answers,{[nf]:k}),docs:this.upDocs(nf,{lv:v.lv,st:v.lv==='g'?'Aguardando aprovação':'Em tratamento de exceção'}),logs:this.addLog(nf,'Analista informou: '+lab+'. Recomendação recalculada (nível '+LV[v.lv].toLowerCase()+').'),adjVal:v.perfil||s.adjVal});this.toast(v.lv==='g'?'Recomendação atualizada. Pronta para revisão e aprovação.':'Sem regra validada para esta opção. Execução bloqueada.');}
+resetAnswer(){const s=this.state;const nf=s.selDoc;const a=Object.assign({},s.answers);delete a[nf];this.setState({answers:a,docs:this.upDocs(nf,{lv:'y',st:'Aguardando informação complementar'}),logs:this.addLog(nf,'Resposta removida pelo analista. Recomendação em espera.')});}
+act(nf,txt,fwTag){const s=this.state;const patch={logs:this.addLog(nf,txt)};if(fwTag)patch.fw=Object.assign({},s.fw,{[nf]:fwTag});this.setState(patch);this.toast(txt);}
+startRun(){this.setState({mode:'run',mStep:0,mFail:false});this.tick();}
+tick(){clearTimeout(this._rt);const s=this.state;if(s.mode!=='run')return;const nf=s.mNf;if(s.mStep>=7){this.finish();return;}if(s.mStep===3&&s.erpDown){this.setState({mFail:true,docs:this.upDocs(nf,{st:'Falha de integração'}),logs:this.addLog(nf,'Falha de comunicação com o ERP (simulada). Nenhum registro criado. Duplicidade impedida.')});return;}this._rt=setTimeout(()=>{if(this.state.mode!=='run')return;this.setState({mStep:this.state.mStep+1});this.tick();},700);}
+finish(){const s=this.state;const nf=s.mNf;if(s.launched[nf]){this.setState({mode:'done'});return;}const d=s.docs.filter(x=>x.nf===nf)[0];const R=this.getRec(d);const t=new Date();const date=DAY+' '+hms(t);
+const e={id:'LAN-2026-00'+nf,nf:nf,sup:d.sup,val:d.val,unit:d.unit,an:d.an,date:date,perfil:R.perfil,regs:R.regs,erp:'Confirmado',proto:'SIM-'+nf+'-'+P2(t.getMinutes())+P2(t.getSeconds()),eco:R.eco||0,ans:!!s.answers[nf]};
+const L=Object.assign({},s.launched,{[nf]:e});
+this.setState({launched:L,ledger:[e].concat(s.ledger),docs:this.upDocs(nf,{st:'Lançado com sucesso',lv:'g'}),logs:this.addLog(nf,'Lançamento '+e.id+' executado e confirmado no ERP (simulado). Dados registrados conferidos com o aprovado.'),mode:'done',rc:e,ldSel:e.id});}
+rulesOf(e){return e.regs.map(c=>c+' '+(this.rv(c)));}
+rv(c){const r=this.state.rules.filter(x=>x.c===c)[0];return r?r.ver:'v1.0';}
+nextCode(pre){const n=this.state.rules.filter(r=>r.c.indexOf(pre)===0).length+1;return pre+'-'+P2(n,3);}
+addRule(r){this.setState({rules:this.state.rules.concat([r]),ruSel:r.c});}
+setRule(c,patch,h){this.setState({rules:this.state.rules.map(r=>r.c===c?Object.assign({},r,patch,{hist:[{t:DAY,e:h}].concat(r.hist)}):r)});}
+ask(q){const s=this.state;const a=this.answer(q);this.setState({chat:s.chat.concat([{from:'u',text:q.text,links:[]},{from:'a',text:a.text,links:a.links}]),asInput:''});}
+answer(q){const s=this.state;const n=this.launches().length;const d=s.docs.filter(x=>x.nf===s.selDoc)[0];const eco=this.launches().reduce((a,e)=>a+e.eco,0);
+if(q.id===1){const ap=s.docs.filter(x=>x.st==='Aguardando aprovação');return{text:'Há '+N0(72-n)+' documentos aguardando aprovação no mês. Na amostra da fila: '+ap.map(x=>'NF '+x.nf+' ('+x.sup+', '+R2(x.val)+')').join('; ')+'.',links:[{label:'Abrir Central de aprovações',p:'appr'}]};}
+if(q.id===2){const R=this.getRec(d);return{text:d.lv==='y'?'A NF '+d.nf+' ('+d.sup+') está amarela porque '+(VARS[d.nf]?'o agente precisa da finalidade da aquisição: ela altera perfil, CFOP e créditos.':(R.why||'falta uma informação complementar.')):'A NF '+d.nf+' não está amarela agora (nível '+LV[d.lv].toLowerCase()+'). A classificação amarela indica dúvida operacional ou informação complementar necessária.',links:[{label:'Abrir NF '+d.nf,p:'auto',patch:{selDoc:d.nf}}]};}
+if(q.id===3){const R=this.getRec(d);return{text:'Regras consultadas para a NF '+d.nf+': '+(R.regs||[]).map(c=>c+' '+this.rv(c)+' ('+REG_NAME[c]+')').join('; ')+'.',links:[{label:'Abrir Banco de regras',p:'rules'},{label:'Abrir NF '+d.nf,p:'auto',patch:{selDoc:d.nf}}]};}
+if(q.id===4)return{text:'A Matriz concentra mais exceções: 7 de 18 no mês, seguida pela Filial 01 (5) e pela Filial 02 (4). Em volume relativo, a Filial 02 tem o maior tempo médio de aprovação (56s).',links:[{label:'Abrir Filiais',p:'branches'},{label:'Abrir Ocorrências',p:'exc'}]};
+if(q.id===5)return{text:'No mês, a economia tributária identificada é '+R0(12450+eco)+', a validada é '+R0(10820+eco)+' e a efetivamente realizada é '+R0(9640+eco)+'. Valores demonstrativos e não garantidos.',links:[{label:'Abrir Saving e ROI',p:'roi'}]};
+if(q.id===6)return{text:'A capacidade operacional liberada estimada é de 104 horas no mês, equivalente a '+R0(6240)+' ao custo hipotético de R$ 60 por hora. É tempo disponível, e não redução de despesa.',links:[{label:'Abrir Saving e ROI',p:'roi'}]};
+if(q.id===7)return{text:'Maior recorrência de exceções entre fornecedores: NutriBase Insumos (4, conflito entre regras), AgroSul Insumos (3, possível duplicidade), FerroNorte (3, perfil não cadastrado), Vet Saúde Animal (2, informação complementar) e Higieniza Industrial (2, finalidade de aquisição).',links:[{label:'Abrir Ocorrências',p:'exc'}]};
+if(q.id===8){const r=s.docs.filter(x=>x.lv==='r'&&x.st!=='Lançado com sucesso');return{text:r.length?'Precisam de revisão especializada: '+r.map(x=>'NF '+x.nf+' ('+x.sup+')').join('; ')+'. A execução permanece bloqueada até a resolução.':'Nenhum documento da amostra está em revisão especializada.',links:[{label:'Abrir Ocorrências',p:'exc'}]};}
+if(q.id===9){const f=s.reproc?0:6;return{text:f?'Há 6 lançamentos aprovados com falha de integração pendente, entre eles a NF 45831 (LubriMax, '+R2(5120)+'). Podem ser reprocessados na área de Integrações.':'Não há falhas de integração pendentes. Os 6 lançamentos foram reprocessados.',links:[{label:'Abrir Integrações',p:'integr'}]};}
+return{text:'Não encontrei esse tema nos dados desta demonstração. Tente uma das perguntas sugeridas: documentos pendentes, classificação amarela, regras utilizadas, ocorrências por filial, economia, capacidade liberada, fornecedores e falhas de integração.',links:[]};}
+asks(){return[{id:1,text:'Quais documentos estão aguardando minha aprovação?'},{id:2,text:'Por que este lançamento recebeu uma classificação amarela?'},{id:3,text:'Quais regras foram utilizadas nesta recomendação?'},{id:4,text:'Qual filial possui mais ocorrências?'},{id:5,text:'Qual foi a economia tributária identificada neste mês?'},{id:6,text:'Quanto tempo operacional foi liberado?'},{id:7,text:'Quais fornecedores apresentam maior recorrência de exceções?'},{id:8,text:'Quais documentos precisam de revisão especializada?'},{id:9,text:'Quais lançamentos falharam na integração com o ERP?'}];}
+clearAll(){clearTimeout(this._rt);clearTimeout(this._bt);clearTimeout(this._it);clearTimeout(this._pt);}
+doImport(count){const s=this.state;if(s.imp.on)return;const av=NEWDOCS.slice(s.extra,s.extra+count);if(!av.length){this.toast('Não há mais XML de exemplo para importar.');return;}let p=0;this.setState({imp:{on:true,label:'Lendo '+av.length+' arquivo(s) XML',pct:0}});const stp=()=>{p+=20;if(p<100){this.setState({imp:{on:true,label:p<60?'Validando estrutura e chave de acesso':'Identificando fornecedor e filial destinatária',pct:p}});this._it=setTimeout(stp,380);}else{const nd=av.map(a=>D(a[0],a[1],a[2],a[3],a[4],DAY,a[5],UAN[a[4]],'Recebido','g','Média','Amanhã'));this.setState({docs:this.state.docs.concat(nd),extra:this.state.extra+av.length,imp:{on:false,label:'',pct:0}});this.toast(av.length+' documento(s) importado(s) com status Recebido.');}};this._it=setTimeout(stp,380);}
+ocUpd(id,patch,note,extra){const o={ocs:this.state.ocs.map(x=>x.id===id?Object.assign({},x,patch,{notes:x.notes.concat([{t:this.tn(),e:note}])}):x)};this.setState(Object.assign(o,extra||{}));}
+
+renderVals(){const s=this.state;const pr=PERS[s.persona];const pg={};Object.keys(TITLES).forEach(k=>{pg[k]=s.page===k;});
+const n=this.launches().length;const nOpen=s.ocs.filter(o=>this.ocSt(o)!=='Resolvida').length;
+const navGroups=NAV.map(g=>({title:g[0],items:g[1].filter(i=>pr.pages==='*'||pr.pages.indexOf(i[0])>=0).map(i=>({label:i[1],ic:i[2],cls:s.page===i[0]?'on':'',go:this.go(i[0]),badge:i[0]==='appr'?String(72-n):(i[0]==='exc'&&nOpen?String(nOpen):'')}))})).filter(g=>g.items.length);
+const grp=NAV.filter(g=>g[1].some(i=>i[0]===s.page))[0];
+const v={pg:pg,navGroups:navGroups,crumb:grp?grp[0]:'',pageTitle:TITLES[s.page],dq:s.dq,onSearch:e=>this.goTo('docs',{dq:e.target.value}),clock:s.clock,toggleTour:()=>this.setState({tour:!this.state.tour}),
+resetDemo:()=>{this.clearAll();this.setState(this.init());this.toast('Demonstração reiniciada ao estado inicial.');},persona:s.persona,persName:pr.n,
+onPersona:e=>{const p=e.target.value;const ok=PERS[p].pages==='*'||PERS[p].pages.indexOf(this.state.page)>=0;this.setState({persona:p,page:ok?this.state.page:'dashboard'});},toast:s.toast,tourOpen:s.tour};
+const B={dashboard:'vDash',docs:'vDocs',auto:'vAuto',appr:'vAppr',done:'vLedger',exc:'vExc',branches:'vBranches',analysts:'vAnalysts',quality:'vQuality',roi:'vRoi',reports:'vReports',assistant:'vAssistant',rules:'vRules',updates:'vUpdates',structure:'vStructure',users:'vUsers',integr:'vInteg',settings:'vSettings'};
+Object.assign(v,this[B[s.page]](),this.vModals(),this.vTour());return v;}
+
+vDash(){const s=this.state,f=s.f;const L=this.launches().filter(e=>(f.analyst==='all'||e.an===f.analyst)&&(f.filial==='all'||e.unit===f.filial));const n=L.length;const eco=L.reduce((a,e)=>a+e.eco,0);
+const oth=({m:1,w:0.24,d:0.04}[f.period])*(SUP[f.supplier]||1)*(CATF[f.cat]||1)*(STF[f.status]||1);let own=1;if(f.analyst!=='all')own=AN[f.analyst].done/2832;else if(f.filial!=='all')own=BR[f.filial].rec/3000;
+const sh=own*oth;const rp=s.reproc;const nAct=Object.keys(f).filter(k=>f[k]!=='all'&&!(k==='period'&&f[k]==='m')).length;const cc=(b,a)=>N0(b*sh+(a||0));
+const gd=st=>this.go('docs',{dStatus:st,dq:'',dUnit:f.filial==='all'?'all':f.filial,dLv:'all'});
+const kpisA=[{label:'Documentos de entrada recebidos',val:cc(3000),sub:'no mês',go:gd('all')},{label:'Documentos analisados',val:cc(2940),sub:'98,0% dos recebidos',go:gd('all')},{label:'Aguardando análise',val:cc(60),sub:'fila do agente fiscal',go:gd('Em análise')},{label:'Documentos aprovados',val:cc(2850,n),sub:'aprovação humana registrada',go:gd('Aprovado')},{label:'Aguardando aprovação',val:N0(Math.max(0,72*sh-n)),sub:'na Central de aprovações',go:this.go('appr')},{label:'Em tratamento de exceção',val:cc(18),sub:'antes da aprovação',go:this.go('exc')},{label:'Lançamentos automáticos concluídos',val:cc(2832,n+(rp?6*sh:0)),sub:'executados e confirmados no ERP',go:this.go('done')}];
+const avg=f.analyst!=='all'?AN[f.analyst].avg:(f.filial!=='all'?BR[f.filial].avg:48);
+const kpisB=[{label:'Aprovados aguardando execução',val:cc(12),sub:'fila de execução no ERP',go:gd('Aprovado')},{label:'Falhas de integração pendentes',val:rp?'0':cc(6),sub:rp?'reprocessadas com sucesso':'exigem reprocessamento',go:this.go('integr')},{label:'Tempo médio de revisão humana',val:avg+' s',sub:'por documento',go:this.go('appr')},{label:'Economia tributária identificada',val:R0(12450*sh+eco),sub:'potencial do mês',go:this.go('roi')},{label:'Economia tributária validada',val:R0(10820*sh+eco),sub:'validada pela liderança',go:this.go('roi')},{label:'Economia tributária realizada',val:R0(9640*sh+eco),sub:'efetivada nos lançamentos',go:this.go('roi')},{label:'Capacidade operacional liberada',val:N0(104*sh)+' horas',sub:'estimativa do mês',go:this.go('roi')}];
+const vols=[2330,2540,2720,2840,2950,3000].map(x=>x*sh);const l1=line(vols,true);
+const ch1={line:l1.line,area:l1.area,lbl:MONTHS,note:'Dez: '+N0(vols[5])+' documentos recebidos. Crescimento de 29% desde julho.',aria:'Volume mensal de documentos de julho a dezembro, de '+N0(vols[0])+' a '+N0(vols[5])};
+const ob=UNITS.map(u=>{const on=(f.filial==='all'||f.filial===u)&&(f.analyst==='all'||AN[f.analyst].u===u);return{l:u,x:on?(f.analyst!=='all'?this.anDone(f.analyst):this.unitDone(u))*oth:0};});const mx2=Math.max.apply(null,ob.map(b=>b.x))||1;
+const ch2=ob.map(b=>({l:b.l,w:Math.round(b.x/mx2*100),v:N0(b.x)}));const ch2sum=N0(ob.reduce((a,b)=>a+b.x,0));
+const l3=line([64,58,54,51,49,48],false);const ch3={line:l3.line,lbl:['S1','S2','S3','S4','S5','S6'],note:'Redução de 25% desde a primeira semana. Semana atual: '+avg+'s.',aria:'Tempo médio de aprovação por semana, de 64 a 48 segundos'};
+const lv=[['Verde',2610,'#1E7A45','bg-g','Recomendação disponível'],['Amarelo',270,'#E5A100','bg-y','Informação complementar'],['Vermelho',120,'#B3261E','bg-r','Revisão especializada']];
+const ch4=lv.map(x=>({l:x[0],n:Math.max(0.0001,x[1]*sh),c:x[2],cls:x[3],d:x[4],v:N0(x[1]*sh)}));const ch4aria='Níveis de atenção: verde '+ch4[0].v+', amarelo '+ch4[1].v+', vermelho '+ch4[2].v;
+const l5=line([94.2,95.4,96.5,97.3,97.9,98.4],false);const ch5={line:l5.line,lbl:MONTHS,note:'Dez: 98,4% dos lançamentos sem retrabalho.',aria:'Qualidade fiscal de 94,2% em julho a 98,4% em dezembro'};
+const mon=[3100,4800,6300,7900,8700,9640];let cum=0;const cumv=mon.map((x,i)=>{cum+=x*sh+(i===5?eco:0);return cum;});const l6=line(cumv,true);const ch6={line:l6.line,area:l6.area,lbl:MONTHS,note:'Acumulado em seis meses: '+R0(cumv[5])+' (evolução demonstrativa).',aria:'Economia tributária realizada acumulada até '+R0(cumv[5])};
+const ak=Object.keys(AN).filter(k=>(f.analyst==='all'||f.analyst===k)&&(f.filial==='all'||AN[k].u===f.filial));const mx7=Math.max.apply(null,ak.map(k=>this.anDone(k)))||1;
+const ch7=ak.map(k=>({l:AN[k].n,w:Math.round(this.anDone(k)/mx7*100),v:N0(this.anDone(k)*oth),go:()=>this.goTo('analysts',{anSel:k})}));
+const wk=[21,25,27,31].map(x=>x*sh);const ch8=this.vb(wk,['S1','S2','S3','S4'],x=>N0(x));const ch8sum=N0(wk.reduce((a,b)=>a+b,0));
+const rs=[['Finalidade de aquisição não identificada',6],['Conflito entre regras fiscais',4],['Perfil de lançamento não cadastrado',3],['Possível documento duplicado',2],['Informação do fornecedor',2],['Falha de comunicação com ERP',1]];const ch9=rs.map(x=>({l:x[0],w:Math.round(x[1]/6*100),v:N0(x[1]*sh)}));
+const po={'Alta':0,'Média':1,'Baixa':2};const dashOc=s.ocs.filter(o=>this.ocSt(o)!=='Resolvida').sort((a,b)=>po[a.prio]-po[b.prio]).slice(0,4).map(o=>({id:o.id,motivo:o.motivo,nf:o.nf,prCls:PRC[o.prio],prio:o.prio,status:this.ocSt(o),owner:o.owner,open:()=>this.goTo('exc',{ocSel:o.id,exNote:''})}));
+const setF={};['period','filial','analyst','supplier','cat','status'].forEach(k=>{setF[k]=e=>this.setState({f:Object.assign({},this.state.f,{[k]:e.target.value})});});
+return{f:f,setF:setF,clearF:()=>this.setState({f:{period:'m',filial:'all',analyst:'all',supplier:'all',cat:'all',status:'all'}}),filterNote:nAct?nAct+' filtro(s) ativo(s). Indicadores e gráficos recalculados proporcionalmente (simulação). O filtro de analista prevalece sobre o de filial.':'Sem filtros: visão consolidada de todas as unidades, atualizada às '+s.clock+'.',kpisA:kpisA,kpisB:kpisB,ch1:ch1,ch2:ch2,ch2sum:ch2sum,ch3:ch3,ch4:ch4,ch4aria:ch4aria,ch5:ch5,ch6:ch6,ch7:ch7,ch8:ch8,ch8sum:ch8sum,ch9:ch9,dashOc:dashOc,goExc:this.go('exc')};}
+
+vDocs(){const s=this.state;const q=s.dq.trim().toLowerCase();const rows=s.docs.filter(d=>(!q||(d.nf+' '+d.sup+' '+d.desc+' '+AN[d.an].n).toLowerCase().indexOf(q)>=0)&&(s.dStatus==='all'||d.st===s.dStatus)&&(s.dUnit==='all'||d.unit===s.dUnit)&&(s.dLv==='all'||d.lv===s.dLv)).sort((a,b)=>a.nf<b.nf?1:-1);
+const nSel=Object.keys(s.sel).filter(k=>s.sel[k]).length;
+return{docRows:rows.map(d=>Object.assign(this.rowOf(d),{chk:!!s.sel[d.nf],toggle:()=>this.setState({sel:Object.assign({},this.state.sel,{[d.nf]:!this.state.sel[d.nf]})})})),nSel:nSel,batchLbl:'Iniciar processamento ('+nSel+')',noSel:nSel===0,statusList:STATUSES,dStatus:s.dStatus,dUnit:s.dUnit,dLv:s.dLv,imp:s.imp,
+setDStatus:e=>this.setState({dStatus:e.target.value}),setDUnit:e=>this.setState({dUnit:e.target.value}),setDLv:e=>this.setState({dLv:e.target.value}),clearD:()=>this.setState({dStatus:'all',dUnit:'all',dLv:'all',dq:''}),
+importOne:()=>this.doImport(1),importBatch:()=>this.doImport(3),
+startBatch:()=>{const st=this.state;const ids=Object.keys(st.sel).filter(k=>st.sel[k]);const el=ids.filter(id=>{const d=st.docs.filter(x=>x.nf===id)[0];return d&&(d.st==='Recebido'||d.st==='Em análise');});if(!el.length){this.toast('Selecione documentos com status Recebido ou Em análise.');return;}
+this.setState({docs:st.docs.map(d=>el.indexOf(d.nf)>=0?Object.assign({},d,{st:'Em análise'}):d),sel:{}});this.toast('Processamento iniciado para '+el.length+' documento(s).');clearTimeout(this._bt);
+this._bt=setTimeout(()=>{this.setState({docs:this.state.docs.map(d=>el.indexOf(d.nf)>=0?Object.assign({},d,{st:'Aguardando aprovação',lv:'g'}):d)});this.toast('Agente concluiu a análise: '+el.length+' recomendação(ões) pronta(s) para aprovação.');},1800);},
+docCount:'Exibindo '+rows.length+' de '+s.docs.length+' documentos da amostra demonstrativa (3.000 documentos de entrada no mês).'};}
+
+vAuto(){const s=this.state;const d=s.docs.filter(x=>x.nf===s.selDoc)[0]||s.docs[0];const nf=d.nf;const V=VARS[nf];const ans=s.answers[nf];const R=this.getRec(d);const pr=PERS[s.persona];
+const inf=INF[nf]||{ncm:'0000.00.00 (demo)',cf:'5.102',it:[d.desc,'lote',1,d.val]};const done=d.st==='Lançado com sucesso';const led=s.ledger.filter(e=>e.nf===nf)[0];
+const pending=!!R.pending;const blocked=d.lv==='r'&&!done;const H=pending||blocked;const sc=[...d.sup].reduce((a,c)=>a+c.charCodeAt(0),0);
+const key=('3526120012345600010155001'+P2(nf,9)+'1000000000').slice(0,44).replace(/(.{4})/g,'$1 ').trim();const a1=R.a1||12,a2=R.a2||8,v1=d.val*a1/100,v2=d.val*a2/100,cr=R.cred==null?0:R.cred;
+const xml='<NFe>\n <infNFe versao="4.00">\n  <ide><nNF>'+nf+'</nNF><serie>1</serie><dhEmi>'+d.date+'</dhEmi></ide>\n  <emit><xNome>'+d.sup+'</xNome></emit>\n  <dest><xNome>Nuctramix - '+d.unit+'</xNome></dest>\n  <det nItem="1"><prod><xProd>'+inf.it[0]+'</xProd><NCM>'+inf.ncm+'</NCM><CFOP>'+inf.cf+'</CFOP>\n   <uCom>'+inf.it[1]+'</uCom><qCom>'+inf.it[2]+'</qCom><vUnCom>'+inf.it[3]+'</vUnCom><vProd>'+d.val.toFixed(2)+'</vProd></prod>\n   <imposto><ICMS><pICMS>'+a1+'</pICMS><vICMS>'+v1.toFixed(2)+'</vICMS></ICMS></imposto></det>\n  <total><vNF>'+d.val.toFixed(2)+'</vNF></total>\n </infNFe>\n</NFe>\n(arquivo fictício para demonstração)';
+const t=pending?'Aguardando resposta do analista':'Bloqueado até a revisão especializada';const F=(k,val)=>({k:k,v:H?t:val,cls:H?'hat':''});
+const fields=[F('Natureza da operação',R.nat),F('Perfil de lançamento recomendado',R.perfil+(s.adj[nf]?' (ajustado manualmente)':'')),F('CFOP de entrada recomendado',R.cfop),F('Classificação fiscal',R.cls),F('Tratamento tributário',R.trat),F('Classificação contábil',R.conta)];
+const taxes=H?[['ICMS (demo)',a1],['PIS/COFINS (demo)',a2]].map(x=>({n:x[0],b:R2(d.val),a:x[1]+'%',v:'Aguardando',c:'Aguardando'})):[{n:'ICMS (demo)',b:R2(d.val),a:a1+'%',v:R2(v1),c:R2(v1*cr)},{n:'PIS/COFINS (demo)',b:R2(d.val),a:a2+'%',v:R2(v2),c:R2(v2*cr)}];
+const credTotal=H?'Não calculado':R2((v1+v2)*cr);const uc={'Matriz':'MTZ','Filial 01':'F01','Filial 02':'F02','Filial 03':'F03'}[d.unit];
+const E=(k,val,hat)=>({k:k,v:hat?(pending?'Aguardando finalidade':'Bloqueado'):val,cls:hat?'hat':''});
+const erp=[E('Filial',d.unit),E('Fornecedor',d.sup),E('Documento','NF-e '+nf),E('Data de entrada',DAY),E('Perfil de lançamento',R.perfil,H),E('CFOP de entrada',R.cfop,H),E('Conta contábil',R.conta,H),E('Centro de custo','CC-'+uc+'-FISCAL (demo)'),E('Valor total',R2(d.val)),E('Base e valor de ICMS',R2(d.val)+' · '+R2(v1),H),E('Base e valor de PIS/COFINS',R2(d.val)+' · '+R2(v2),H),E('Créditos a escriturar',credTotal,H),E('Condição de pagamento','28 dias (demo)')];
+const mc=H?'A memória de cálculo é gerada após a resposta do analista ou a resolução do bloqueio.':'Base de cálculo = valor dos produtos = '+R2(d.val)+'\nICMS (demo) '+a1+'% sobre a base = '+R2(v1)+'\nPIS/COFINS (demo) '+a2+'% sobre a base = '+R2(v2)+'\nCrédito = valor do tributo x percentual de crédito do perfil (FIS-004, demo) = '+R2((v1+v2)*cr)+'\nMemória MC-'+nf+'-01 gerada pelo Motor 1 (v2026.12.0, demo). Valores fictícios, sem validade tributária.';
+let lvT,lvX,box;if(done){lvT='Lançamento concluído';lvX='O lançamento foi executado e confirmado no ERP (simulado).';box='bg-g';}else if(d.lv==='g'){lvT='Verde · Recomendação disponível';lvX='Informações disponíveis e regras demonstrativas consistentes. Apto à revisão e à aprovação humana.';box='bg-g';}else if(d.lv==='y'){lvT='Amarelo · Informação complementar';lvX=V?'O agente precisa da finalidade da aquisição para concluir a recomendação.':(R.why||'Informação complementar necessária.');box='bg-y';}else{lvT='Vermelho · Revisão especializada';lvX=(R.why||R.expl)+' Execução bloqueada até a resolução.';box='bg-r';}
+const expl=pending?'O agente leu o XML e consultou EMP-001 e EMP-002. Como a finalidade altera perfil, CFOP, tributos e créditos, aguarda a resposta do analista antes de calcular a recomendação.':(blocked?(R.why||'')+' '+(R.expl||''):R.expl);
+const ansLab=ans?V.opts.filter(o=>o[0]===ans)[0][1]:'';
+const infoUsed=['Dados extraídos do XML: itens, NCM, CFOP e tributos destacados','Perfil de lançamento da unidade destinatária (EMP-002)'].concat(ans?['Finalidade informada pelo analista: '+ansLab]:[]).concat(nf==='45823'?['Histórico validado: NF 45812 (mesmo fornecedor e produto), lançada em 12/11/2026 com finalidade de higienização']:[]);
+const infoNeed=pending?['Finalidade da aquisição do produto']:(R.need&&d.lv==='y'?R.need:(blocked?['Orientação validada para resolver o bloqueio']:['Nenhuma informação adicional necessária']));
+const risks=pending?['O tratamento tributário depende da finalidade informada.']:((R.risks&&R.risks.length)?R.risks:['Sem riscos específicos identificados.']);
+const dup=nf==='45836';const yel=pending||d.lv==='y';
+const checks=[{cls:dup?'bg-r':'bg-g',s:dup?'Alerta':'OK',l:dup?'Duplicidade (OPS-001): possível repetição da NF 45821':'Duplicidade (OPS-001): chave de acesso inédita'},{cls:yel?'bg-y':(blocked?'bg-r':'bg-g'),s:yel?'Pendente':(blocked?'Bloqueado':'OK'),l:'Campos obrigatórios do ERP (OPS-002)'},{cls:'bg-g',s:'OK',l:'Coerência entre XML, cálculo e lançamento preparado'},{cls:s.erpDown?'bg-r':'bg-g',s:s.erpDown?'Indisponível':'Disponível',l:'Comunicação com o ERP (simulada)'},{cls:'bg-n',s:'Após execução',l:'Conferência: registro no ERP igual ao aprovado'}];
+const dd=d.date.slice(0,5);const stE=pending?'Dúvida identificada: finalidade da aquisição. Aguardando o analista.':(blocked?'Bloqueio identificado: '+R.why:(d.lv==='y'?R.why:'Recomendação gerada (nível verde). Aguardando aprovação humana.'));
+const log=[{t:dd+' 08:14',e:'XML recebido e armazenado'},{t:dd+' 08:14',e:'Interpretação do XML concluída'},{t:dd+' 08:15',e:'Consulta aos Motores 1, 2 e 3'},{t:dd+' 08:15',e:stE}].concat(s.logs[nf]||[]);
+const rids=pending?V.pregs:R.regs;const regs=rids.map(c=>{const r=s.rules.filter(x=>x.c===c)[0];return{c:c,name:REG_NAME[c],ver:r?r.ver:'',st:r?r.st:'',cls:r?ruCls(r.st):'bg-n',go:()=>this.goTo('rules',{ruSel:c})};});
+const eng=[{n:'Motor 1 · Receita Federal',st:'Disponível',ver:'Versão v2026.12.0 (demo)',upd:'01/12/2026',used:'Memória de cálculo MC-'+nf+'-01 e classificação tributária consultada'},{n:'Motor 2 · Base fiscal e contábil',st:'Disponível',ver:'Versão v4.8 (demo)',upd:'28/11/2026',used:'Regras aplicadas: '+rids.filter(c=>c.indexOf('FIS')===0).join(', ')+(rids.some(c=>c.indexOf('FIS')===0)?'':'nenhuma até a finalidade ser informada')},{n:'Motor 3 · Base empresarial',st:'Disponível',ver:'Versão v1.9 (demo)',upd:'30/11/2026',used:'Perfil da unidade, finalidade informada e histórico de decisões validadas'}];
+const canP=s.persona==='angelica'||s.persona==='mariana';const ok=this.canApprove(d);
+let lbl='Aprovar e lançar no ERP';if(done)lbl='Lançamento já realizado';else if(d.lv==='r')lbl='Execução bloqueada';else if(d.lv==='y')lbl=V?'Responda à pergunta para aprovar':'Complemente as informações para aprovar';else if(d.st==='Falha de integração')lbl='Reprocessar e lançar no ERP';else if(!ok&&canP)lbl='Aguardando análise do agente';
+let hint='O botão é liberado quando o nível de atenção estiver verde.';if(done)hint='Registro '+(led?led.id:'')+' confirmado. Reenvio impedido pela prevenção de duplicidade.';else if(!canP)hint='O perfil '+pr.n+' não pode aprovar lançamentos.';else if(ok)hint='A execução no ERP é automática após a aprovação. Aprovação em nome de '+AN[d.an].n+' (analista responsável).';
+return{selDoc:nf,onSelDoc:e=>this.setState({selDoc:e.target.value,xmlOpen:false,mcOpen:false,adjOpen:false,compOpen:false}),docOptions:s.docs.map(x=>({nf:x.nf,label:'NF '+x.nf+' · '+x.sup+' · '+LV[x.lv]})),
+au:{lvCls:LC[d.lv],lvLbl:LV[d.lv],stCls:STC(d.st),st:d.st,anName:AN[d.an].n,nf:nf,date:d.date,key:key,sup:d.sup,cnpj:P2(sc%90+10)+'.'+(sc*7%900+100)+'.'+(sc*13%900+100)+'/0001-'+P2(sc%97),unit:d.unit,valFmt:R2(d.val),items:[{p:inf.it[0],q:N0(inf.it[2]),u:inf.it[1],pu:R2(inf.it[3]),t:R2(d.val)}],ncm:inf.ncm+' (demo)',cfopF:inf.cf,taxXml:'ICMS destacado '+a1+'% = '+R2(v1)+' (demo)',xml:xml,
+hasQ:!!V,answered:!!ans,qTitle:V?V.q:'',qOpts:V?V.opts.map(o=>({label:o[1],cls:ans===o[0]?'on':'',sugg:V.sugg===o[0]&&!ans,pick:()=>this.pickAns(nf,o[0])})):[],locked:done,qHint:V?V.hint:'',
+fields:fields,taxes:taxes,credTotal:credTotal,mc:mc,erp:erp,boxCls:box,lvTitle:lvT,lvText:lvX,expl:expl,regs:regs,engines:eng,infoUsed:infoUsed,infoNeed:infoNeed,risks:risks,checks:checks,log:log,done:done,recId:led?led.id:'',goLedger:this.go('done',{ldSel:led?led.id:'LAN-2026-00'+nf}),fwTag:s.fw[nf]||'',
+noApprove:!ok,approveLbl:lbl,approveHint:hint,noAdj:s.persona!=='angelica'||done||H},
+xmlOpen:s.xmlOpen,xmlBtn:s.xmlOpen?'Ocultar XML original':'Ver XML original',toggleXml:()=>this.setState({xmlOpen:!this.state.xmlOpen}),mcOpen:s.mcOpen,mcBtn:s.mcOpen?'Ocultar memória de cálculo':'Ver memória de cálculo',toggleMc:()=>this.setState({mcOpen:!this.state.mcOpen}),
+resetAnswer:()=>this.resetAnswer(),adjOpen:s.adjOpen,adjVal:s.adjVal,perfilList:PERFIS,onAdj:e=>this.setState({adjVal:e.target.value}),toggleAdj:()=>this.setState({adjOpen:!this.state.adjOpen,compOpen:false}),
+applyAdj:()=>{const st=this.state;this.setState({adj:Object.assign({},st.adj,{[nf]:st.adjVal}),adjOpen:false,logs:this.addLog(nf,'Recomendação ajustada por '+pr.n+': perfil de lançamento '+st.adjVal+'.')});this.toast('Ajuste registrado e rastreado.');},
+compOpen:s.compOpen,compTxt:s.compTxt,onComp:e=>this.setState({compTxt:e.target.value}),toggleComp:()=>this.setState({compOpen:!this.state.compOpen,adjOpen:false}),
+sendComp:()=>{const t2=this.state.compTxt.trim();this.setState({compOpen:false,compTxt:''});this.act(nf,'Informação complementar solicitada'+(t2?': '+t2:'.'),'Complemento solicitado');},
+actRev:()=>this.act(nf,'Revisão solicitada ao analista responsável ('+AN[d.an].n+').','Revisão solicitada'),actLead:()=>this.act(nf,'Documento encaminhado à liderança fiscal.','Encaminhado à liderança fiscal'),actRecon:()=>this.act(nf,'Documento encaminhado à Recon para orientação especializada.','Encaminhado à Recon'),
+openConfirm:()=>{if(!this.canApprove(this.state.docs.filter(x=>x.nf===nf)[0])){this.toast('Aprovação indisponível para este documento ou perfil.');return;}this.setState({mode:'confirm',mNf:nf});}};}
+
+vAppr(){const s=this.state;const n=this.launches().length;const ST=['Aguardando aprovação','Aguardando informação complementar','Aprovado','Falha de integração'];const po={'Alta':0,'Média':1,'Baixa':2},lo={r:0,y:1,g:2};
+const key={prio:d=>po[d.prio]+d.nf,date:d=>d.date.split('/').reverse().join('')+d.nf,unit:d=>d.unit+d.nf,an:d=>AN[d.an].n+d.nf,lv:d=>lo[d.lv]+d.nf,cat:d=>d.cat+d.nf,prazo:d=>d.prazo+d.nf}[s.apSort];
+const rows=s.docs.filter(d=>ST.indexOf(d.st)>=0&&(s.apUnit==='all'||d.unit===s.apUnit)).sort((a,b)=>key(a)<key(b)?-1:1);const gcount=rows.filter(d=>d.lv==='g').length;
+return{apK:[{label:'Aguardando aprovação',val:N0(72-n),sub:'no mês, todas as unidades'},{label:'Tempo médio de aprovação',val:'48 s',sub:'por documento revisado'},{label:'Volume processado',val:N0(2832+n+(s.reproc?6:0)),sub:'lançamentos automáticos no mês'},{label:'Prontos para revisão (verde)',val:String(gcount),sub:'na fila de amostra'}],
+apSort:s.apSort,setApSort:e=>this.setState({apSort:e.target.value}),apUnit:s.apUnit,setApUnit:e=>this.setState({apUnit:e.target.value}),apCount:rows.length,apTotal:N0(72-n),apRows:rows.map(d=>this.rowOf(d))};}
+
+vLedger(){const s=this.state;const n=this.launches().length;const e=s.ledger.filter(x=>x.id===s.ldSel)[0]||s.ledger[0];
+return{ldK:[{label:'Lançamentos executados no mês',val:N0(2832+n+(s.reproc?6:0)),sub:'executados e confirmados'},{label:'Conferência dos registros',val:'100%',sub:'registro no ERP igual ao aprovado'},{label:'Duplicidades evitadas',val:'3',sub:'bloqueios por OPS-001 (demo)'},{label:'Falhas de integração pendentes',val:s.reproc?'0':'6',sub:s.reproc?'reprocessadas':'reprocessar em Integrações'}],
+ldRows:s.ledger.map(x=>({on:x.id===e.id?'on':'',open:()=>this.setState({ldSel:x.id}),id:x.id,nf:x.nf,sup:x.sup,valFmt:R2(x.val),unit:x.unit,anName:AN[x.an].n,date:x.date,erp:x.erp})),
+ld:{id:e.id,nf:e.nf,sup:e.sup,valFmt:R2(e.val),unit:e.unit,anName:AN[e.an].n,date:e.date,erp:e.erp,proto:e.proto,perfil:e.perfil,rules:this.rulesOf(e),tl:mkTl(e),goDoc:()=>this.openDoc(e.nf)}};}
+
+vExc(){const s=this.state;const pr=PERS[s.persona];const o=s.ocs.filter(x=>x.id===s.ocSel)[0]||s.ocs[0];const st=this.ocSt(o);const closed=st==='Resolvida';const d=s.docs.filter(x=>x.nf===o.nf)[0];const id=o.id;
+const open=s.ocs.filter(x=>this.ocSt(x)!=='Resolvida');const txt=()=>this.state.exNote.trim();const clr={exNote:''};
+return{exK:[{label:'Ocorrências abertas',val:String(open.length),sub:'aguardando tratamento'},{label:'Prioridade alta',val:String(open.filter(x=>x.prio==='Alta').length),sub:'exigem ação hoje'},{label:'Resolvidas',val:String(s.ocs.length-open.length),sub:'nesta demonstração'},{label:'Recorrentes',val:String(s.ocs.filter(x=>x.rec>=2).length),sub:'candidatas a nova regra'}],
+exRows:s.ocs.map(x=>({on:x.id===id?'on':'',open:()=>this.setState({ocSel:x.id,exNote:''}),id:x.id,motivo:x.motivo,nf:x.nf,prCls:PRC[x.prio],prio:x.prio,stCls:ocCls(this.ocSt(x)),status:this.ocSt(x),owner:x.owner,due:x.due})),
+ex:{id:id,motivo:o.motivo,nf:o.nf,docLine:d?d.sup+' · '+d.desc+' · '+R2(d.val):'',prCls:PRC[o.prio],prio:o.prio,stCls:ocCls(st),status:st,ctx:o.ctx,owner:o.owner,due:o.due,closed:closed,recorrente:o.rec>=2&&!!o.code,recCount:o.rec,proposed:!!o.proposed,proposeLbl:o.proposed?'Proposta enviada para validação':'Propor nova regra',notes:o.notes,openDoc:()=>this.openDoc(o.nf)},
+ownerList:OWNERS,exNote:s.exNote,onExNote:e=>this.setState({exNote:e.target.value}),goRules:this.go('rules'),
+exOwner:e=>{const v=e.target.value;this.ocUpd(id,{owner:v,status:o.status==='Aberta'&&v!=='Não atribuído'?'Em tratamento':o.status},'Responsável definido: '+v+' (por '+pr.n+').');},
+exDue:e=>this.ocUpd(id,{due:e.target.value},'Prazo definido: '+e.target.value+'.'),
+exAddNote:()=>{if(!txt()){this.toast('Escreva a orientação antes de adicionar.');return;}this.ocUpd(id,{},pr.n+' registrou orientação: '+txt(),clr);},
+exAsk:()=>{this.ocUpd(id,{status:'Aguardando esclarecimento'},'Esclarecimento solicitado a '+(o.owner!=='Não atribuído'?o.owner:'responsável pela unidade')+(txt()?': '+txt():'.'),clr);this.toast('Esclarecimento solicitado.');},
+exRecon:()=>{this.ocUpd(id,{status:'Aguardando Recon',owner:'Recon'},'Encaminhada à Recon para análise especializada'+(txt()?': '+txt():'.'),clr);this.toast('Ocorrência encaminhada à Recon.');},
+exResolve:()=>{const ex2=Object.assign({},clr);if(o.eff==='release'&&d){ex2.docs=this.upDocs(o.nf,{lv:'g',st:'Aguardando aprovação'});ex2.logs=this.addLog(o.nf,'Ocorrência '+id+' resolvida. Documento liberado para revisão e aprovação.');}this.ocUpd(id,{status:'Resolvida'},'Ocorrência resolvida por '+pr.n+(txt()?': '+txt():'.'),ex2);this.toast(o.eff==='release'?'Ocorrência resolvida. Documento liberado para aprovação.':'Ocorrência resolvida.');},
+exPropose:()=>{const pre=o.code.split('-')[0];const c=this.nextCode(pre);const r={c:c,t:'Proposta a partir de '+id+': '+o.motivo,cat:pre==='EMP'?'Empresarial':'Fiscal',st:'Proposta',ver:'v0.1',fonte:'Decisão operacional da liderança fiscal',vig:'A definir',resp:'Pendente de validação',cond:'Situações semelhantes a '+id+' ('+o.motivo+').',desc:'Proposta derivada de decisão recorrente. Não está em produção e depende de teste e validação.',hist:[{t:DAY,e:'Proposta criada a partir da ocorrência '+id+' por '+pr.n+'.'}],pl:true};
+this.setState({rules:this.state.rules.concat([r]),ruSel:c,ocs:this.state.ocs.map(x=>x.id===id?Object.assign({},x,{proposed:true,notes:x.notes.concat([{t:this.tn(),e:'Decisão encaminhada como proposta de nova regra '+c+' para validação.'}])}):x)});this.toast('Proposta '+c+' criada. Não entra em produção sem validação.');}};}
+PC(q){return q.toFixed(1).replace('.',',')+'%';}
+ecoOf(u){return this.launches().filter(e=>!u||e.unit===u).reduce((a,e)=>a+e.eco,0);}
+
+vBranches(){const s=this.state;const n=this.launches().length;const PC=q=>this.PC(q);
+const rows=UNITS.map(u=>{const b=BR[u];return{u:u,rec:N0(b.rec),done:N0(this.unitDone(u)),avg:b.avg+'s',pend:N0(b.pend-this.launches().filter(e=>e.unit===u).length),exc:b.exc,q:PC(b.q),eco:R0(b.eco+this.ecoOf(u)),cap:b.cap+' h',open:()=>this.setState({brSel:u})};});
+const tot={rec:'3.000',done:N0(UNITS.reduce((a,u)=>a+this.unitDone(u),0)),avg:'aprox. 48s',pend:N0(72-n),exc:18,q:'98,4%',eco:R0(12450+this.ecoOf()),cap:'104 h'};
+const out={brList:!s.brSel,brDetail:!!s.brSel,brRows:rows,brTot:tot,brChart:this.vb(UNITS.map(u=>this.unitDone(u)),UNITS),brBack:()=>this.setState({brSel:''})};
+if(s.brSel){const u=s.brSel;const b=BR[u];const dn=this.unitDone(u);const pend=b.pend-this.launches().filter(e=>e.unit===u).length;
+out.bd={u:u,k:[{label:'Documentos recebidos',val:N0(b.rec),sub:'no mês'},{label:'Lançamentos concluídos',val:N0(dn),sub:PC(dn/b.rec*100)+' dos recebidos'},{label:'Aprovação média',val:b.avg+' s',sub:'por documento'},{label:'Pendências',val:String(pend),sub:'aguardando aprovação'},{label:'Exceções',val:String(b.exc),sub:'em tratamento'},{label:'Qualidade',val:PC(b.q),sub:'lançamentos sem retrabalho'},{label:'Economia identificada',val:R0(b.eco+this.ecoOf(u)),sub:'no mês'},{label:'Capacidade liberada',val:b.cap+' horas',sub:'estimativa do mês'}],
+an:b.an.map(k=>({n:AN[k].n,done:N0(this.anDone(k)),avg:AN[k].avg+'s',q:PC(AN[k].q),open:()=>this.goTo('analysts',{anSel:k})})),hist:this.vb(b.hist.slice(0,5).concat([dn]),MONTHS),docs:s.docs.filter(d=>d.unit===u).map(d=>this.rowOf(d))};}
+else out.bd={u:'',k:[],an:[],hist:[],docs:[]};return out;}
+
+vAnalysts(){const s=this.state;const PC=q=>this.PC(q);const keys=Object.keys(AN);
+const out={anList:!s.anSel,anDetail:!!s.anSel,anRows:keys.map(k=>({n:AN[k].n,u:AN[k].u,done:N0(this.anDone(k)),avg:AN[k].avg+'s',cx:String(AN[k].cx).replace('.',','),q:PC(AN[k].q),open:()=>this.setState({anSel:k})})),anBack:()=>this.setState({anSel:''})};
+if(s.anSel){const k=s.anSel;const a=AN[k];const dn=this.anDone(k);
+out.ad={n:a.n,u:a.u,goBr:()=>this.goTo('branches',{brSel:a.u}),k:[{label:'Lançamentos concluídos',val:N0(dn),sub:'no mês'},{label:'Tempo médio de revisão',val:a.avg+' s',sub:'por documento'},{label:'Índice de qualidade',val:PC(a.q),sub:'sem retrabalho'},{label:'Documentos processados',val:N0(a.proc),sub:'no mês'},{label:'Ocorrências identificadas',val:String(a.oc),sub:'no mês'},{label:'Recomendações ajustadas',val:String(a.adj),sub:'após revisão humana'}],
+hist:this.vb(a.hist.slice(0,5).concat([dn]),MONTHS),cats:a.cats.map(c=>({l:c[0],w:Math.round(c[1]/60*100),v:c[1]+'%'})),tr:a.tr,
+ap:s.ledger.filter(e=>e.an===k).slice(0,6).map(e=>({id:e.id,sup:e.sup,valFmt:R2(e.val),date:e.date,open:()=>this.goTo('done',{ldSel:e.id})})),proc:N0(a.proc),oc:String(a.oc),adj:String(a.adj),q:PC(a.q),cx:String(a.cx).replace('.',','),goDocs:()=>this.goTo('docs',{dq:a.n,dStatus:'all',dUnit:'all',dLv:'all'})};}
+else out.ad={n:'',u:'',k:[],hist:[],cats:[],tr:[],ap:[],proc:'',oc:'',adj:'',q:'',cx:''};return out;}
+
+vQuality(){const s=this.state;const PC=q=>this.PC(q);const keys=Object.keys(AN);const pond=k=>Math.round(this.anDone(k)*AN[k].cx);const mxd=Math.max.apply(null,keys.map(pond));
+return{qRows:keys.map(k=>({n:AN[k].n,done:N0(this.anDone(k)),cx:String(AN[k].cx).replace('.',','),pond:N0(pond(k)),avg:AN[k].avg+'s',retr:String(AN[k].retr).replace('.',',')+'%',q:PC(AN[k].q),open:()=>this.setState({page:'analysts',anSel:k})})),
+qBars:keys.map(k=>({l:AN[k].n,w1:Math.round(this.anDone(k)/mxd*100),w2:Math.round(pond(k)/mxd*100)})),
+qBr:UNITS.map(u=>{const b=BR[u];const r=b.an.reduce((a,k)=>a+AN[k].retr,0)/b.an.length;const aj=b.an.reduce((a,k)=>a+AN[k].adj,0);return{u:u,q:PC(b.q),retr:String(r.toFixed(1)).replace('.',',')+'%',exc:b.exc,adj:aj,open:()=>this.setState({page:'branches',brSel:u})};}),
+qRework:this.vb([38,31,26,22,19,16],MONTHS,x=>x+' h')};}
+
+vRoi(){const s=this.state;const x=s.roi;const eco=this.ecoOf();const el=x.elig/100;const docsA=x.vol*el;const hrs=docsA*(x.man*60-x.rev)/3600;const cap=hrs*x.cost;const tax=x.loss*el;const comb=tax+cap;const net=comb-x.inv;const roi=net/x.inv*100;const F1=v=>Number(v).toFixed(1).replace('.',',');
+const setRoi={};['vol','man','rev','elig','cost','loss','inv'].forEach(k=>{setRoi[k]=e=>this.setState({roi:Object.assign({},this.state.roi,{[k]:parseFloat(e.target.value)})});});
+return{roiTiers:[{label:'Economia tributária identificada',val:R0(12450+eco),sub:'potencial do mês (demo)'},{label:'Economia tributária validada',val:R0(10820+eco),sub:'validada pela liderança'},{label:'Economia efetivamente realizada',val:R0(9640+eco),sub:'registrada nos lançamentos'},{label:'Capacidade operacional liberada',val:'104 horas',sub:R0(6240)+' ao custo hipotético'},{label:'Redução de retrabalho',val:'18 horas',sub:'estimativa mensal (demo)'},{label:'Potencial de otimização da estrutura',val:'0,65',sub:'posição integral equivalente, a validar'},{label:'Retorno sobre investimento',val:Math.round(roi)+'%',sub:'simulador, ilustrativo'}],
+roiScen:[{k:'Economia tributária realizada',v:R0(9640+eco)},{k:'Capacidade operacional liberada',v:'104 horas'},{k:'Valor estimado da capacidade liberada',v:R0(6240)},{k:'Potencial combinado demonstrativo',v:R0(9640+eco+6240),cls:'b'}],
+roiPrem:[{k:'Documentos de entrada por mês',v:'3.000'},{k:'Documentos de saída por mês',v:'3.500'},{k:'Volume total mensal',v:'6.500'},{k:'Volume anual estimado',v:'78.000'},{k:'Perdas tributárias mensais estimadas',v:'R$ 10.000'},{k:'Potencial anual de economia tributária',v:'R$ 120.000'},{k:'Capacidade potencialmente liberada',v:'100 horas por mês'},{k:'Custo operacional hipotético',v:'R$ 60 por hora'},{k:'Valor anual da capacidade liberada',v:'R$ 72.000'},{k:'Potencial combinado anual',v:'R$ 192.000'}],
+rs:{vol:x.vol,man:x.man,rev:x.rev,elig:x.elig,cost:x.cost,loss:x.loss,inv:x.inv,volT:N0(x.vol)+' docs',manT:F1(x.man)+' min',revT:x.rev+' s',eligT:F1(x.elig)+'%',costT:R0(x.cost)+'/h',lossT:R0(x.loss),invT:R0(x.inv)},setRoi:setRoi,roiReset:()=>this.setState({roi:{vol:3000,man:3.0,rev:48,elig:94.4,cost:60,loss:10000,inv:8000}}),
+roiRes:[{k:'Documentos elegíveis à automação por mês',v:N0(docsA)},{k:'Horas de capacidade liberada por mês',v:F1(hrs)+' h'},{k:'Valor hipotético da capacidade liberada',v:R0(cap)},{k:'Potencial de economia tributária (perdas x elegíveis)',v:R0(tax)},{k:'Potencial combinado mensal',v:R0(comb),cls:'b'},{k:'Potencial combinado anual',v:R0(comb*12)},{k:'Investimento mensal hipotético',v:R0(x.inv)},{k:'Resultado líquido mensal ilustrativo',v:R0(net),cls:'b'},{k:'Retorno sobre investimento ilustrativo',v:Math.round(roi)+'%',cls:'b'},{k:'Equivalente em posições de 160 h (capacidade)',v:(hrs/160).toFixed(2).replace('.',',')}],
+roiNote:'Capacidade liberada é tempo disponível e não equivale a redução de despesa. Redução efetiva da estrutura depende de decisão da Nuctramix e de linha de base medida no diagnóstico. Premissas hipotéticas, sem garantia de resultado.'};}
+
+vReports(){const s=this.state;const rp=s.rp;const n=this.launches().length;const eco=this.ecoOf();const concl=2832+n+(s.reproc?6:0);
+const hist=(rp.gen?[{id:'RE-2026-12 (v'+rp.n+')',p:'Dezembro de 2026',at:rp.at,to:'Diretoria',st:'Gerado'}]:[]).concat([{id:'RE-2026-11',p:'Novembro de 2026',at:'01/12/2026 08:30',to:'Diretoria',st:'Enviado'},{id:'RE-2026-10',p:'Outubro de 2026',at:'03/11/2026 09:10',to:'Diretoria',st:'Enviado'}]);
+return{rpTab1:rp.tab===1?'on':'',rpTab2:rp.tab===2?'on':'',rpTab1On:rp.tab===1,rpTab2On:rp.tab===2,rpGoPrev:()=>this.setState({rp:Object.assign({},this.state.rp,{tab:1})}),rpGoHist:()=>this.setState({rp:Object.assign({},this.state.rp,{tab:2})}),
+rp:{running:rp.running,btn:rp.running?'Gerando relatório':(rp.gen?'Gerar novamente':'Gerar relatório executivo'),noPdf:!rp.gen||rp.running,label:rp.label,pct:rp.pct,status:rp.gen?'Gerado em '+rp.at:'Pré-visualização, ainda não gerado',summary:'Em dezembro, a operação fiscal recebeu 3.000 documentos de entrada e concluiu '+N0(concl)+' lançamentos automáticos ('+this.PC(concl/3000*100)+'), com tempo médio de revisão humana de 48 segundos e qualidade fiscal de 98,4%. A economia tributária realizada foi de '+R0(9640+eco)+' e a capacidade operacional liberada estimada, de 104 horas. A liderança fiscal concentrou-se em 18 exceções. Valores demonstrativos.'},
+rpK:[{label:'Documentos recebidos',val:'3.000',sub:'entrada no mês'},{label:'Taxa de conclusão',val:this.PC(concl/3000*100),sub:N0(concl)+' lançamentos concluídos'},{label:'Qualidade fiscal',val:'98,4%',sub:'sem retrabalho'},{label:'Revisão humana',val:'48 s',sub:'tempo médio por documento'},{label:'Economia realizada',val:R0(9640+eco),sub:'identificada: '+R0(12450+eco)},{label:'Capacidade liberada',val:'104 h',sub:R0(6240)+' ao custo hipotético'}],
+rpOc:[['Finalidade de aquisição não identificada',6],['Conflito entre regras fiscais',4],['Perfil de lançamento não cadastrado',3],['Possível documento duplicado',2],['Informação do fornecedor',2],['Falha de comunicação com ERP',1]].map(x=>({l:x[0],w:Math.round(x[1]/6*100),v:String(x[1])})),rpUnits:UNITS.map(u=>({u:u,done:N0(this.unitDone(u)),avg:BR[u].avg+'s',q:this.PC(BR[u].q)})),rpAn:Object.keys(AN).map(k=>({n:AN[k].n,done:N0(this.anDone(k)),avg:AN[k].avg+'s',q:this.PC(AN[k].q)})),
+rpSav:[{k:'Economia tributária identificada',v:R0(12450+eco)},{k:'Economia tributária validada',v:R0(10820+eco)},{k:'Economia tributária realizada',v:R0(9640+eco)},{k:'Capacidade operacional liberada',v:'104 horas'},{k:'Valor estimado da capacidade',v:R0(6240)}],
+rpOpp:['Cadastrar os perfis de lançamento que geram ocorrências recorrentes, como estruturas metálicas na Filial 03.','Concluir a revisão da regra FIS-003 com a Recon para liberar serviços de transporte.','Padronizar a informação de lote e validade solicitada a fornecedores de premix.','Capacidade liberada de 104 horas equivale a 0,65 posição integral. A destinação é decisão da Nuctramix e depende do diagnóstico.'],rpHist:hist,
+rpGen:()=>{if(this.state.rp.running)return;const st=['Consolidando dados das unidades','Calculando indicadores de qualidade e produtividade','Compondo o relatório executivo'];let i=0;const run=()=>{if(i<3){this.setState({rp:Object.assign({},this.state.rp,{running:true,pct:Math.round((i+0.5)/3*100),label:st[i],tab:1})});i++;this._pt=setTimeout(run,1000);}else{this.setState({rp:Object.assign({},this.state.rp,{running:false,pct:100,gen:true,n:this.state.rp.n+1,at:DAY+' '+hms(new Date())})});this.toast('Relatório executivo gerado.');}};run();},
+rpPdf:()=>this.toast('Download simulado: o PDF não é gerado neste protótipo.')};}
+
+vAssistant(){const s=this.state;return{chat:s.chat.map(m=>({cls:m.from==='u'?'u':'a',text:m.text,hasLinks:m.links.length>0,links:m.links.map(l=>({label:l.label,go:()=>this.goTo(l.p,l.patch)}))})),asInput:s.asInput,onAsInput:e=>this.setState({asInput:e.target.value}),asClear:()=>this.setState({chat:this.init().chat}),
+asChips:this.asks().map(q=>({label:q.text,ask:()=>this.ask(q)})),
+asSend:()=>{const text=this.state.asInput.trim();if(!text){this.toast('Escreva uma pergunta.');return;}const t=text.toLowerCase();let id=0;[[1,/aprova/],[2,/amarel/],[3,/regra/],[4,/filial|ocorr/],[5,/economia|tribut/],[6,/liberad|horas|tempo/],[7,/fornecedor/],[8,/especializ|revis/],[9,/falh|integra/]].forEach(m=>{if(!id&&m[1].test(t))id=m[0];});this.ask({id:id,text:text});}};}
+
+vRules(){const s=this.state;const pr=PERS[s.persona];const r=s.rules.filter(x=>x.c===s.ruSel)[0]||s.rules[0];const c=r.c;const canVal=s.persona==='angelica'||s.persona==='recon';const need=()=>{if(!canVal){this.toast('Ação restrita à liderança fiscal e à Recon.');return false;}return true;};
+const verOf=x=>x.ver+(x.draft?' (rascunho '+x.draft+')':'');
+return{ruCat:s.ruCat,setRuCat:e=>this.setState({ruCat:e.target.value}),ruNewOpen:s.ruNew,ruNewToggle:()=>this.setState({ruNew:!this.state.ruNew}),nr:s.nr,onNr:{t:e=>this.setState({nr:Object.assign({},this.state.nr,{t:e.target.value})}),cat:e=>this.setState({nr:Object.assign({},this.state.nr,{cat:e.target.value})}),cond:e=>this.setState({nr:Object.assign({},this.state.nr,{cond:e.target.value})})},
+ruNewSave:()=>{const nr=this.state.nr;if(!nr.t.trim()){this.toast('Informe o título da regra.');return;}const pre={Empresarial:'EMP',Fiscal:'FIS',Operacional:'OPS'}[nr.cat];const code=this.nextCode(pre);this.setState({rules:this.state.rules.concat([{c:code,t:nr.t.trim(),cat:nr.cat,st:'Rascunho',ver:'v0.1',fonte:'Rascunho da liderança fiscal',vig:'A definir',resp:'Pendente de validação',cond:nr.cond||'A definir',desc:'Rascunho criado por '+pr.n+'. Não está em produção.',hist:[{t:DAY,e:'Rascunho criado por '+pr.n+'.'}],pl:true}]),ruSel:code,ruNew:false,nr:{t:'',cat:'Fiscal',cond:''}});this.toast('Rascunho '+code+' criado.');},
+ruRows:s.rules.filter(x=>s.ruCat==='all'||x.cat===s.ruCat).map(x=>({on:x.c===c?'on':'',open:()=>this.setState({ruSel:x.c}),c:x.c,t:x.t,cat:x.cat,ver:verOf(x),stCls:ruCls(x.st),st:x.st})),
+ru:{c:c,t:r.t,desc:r.desc,cat:r.cat,cond:r.cond,fonte:r.fonte,vig:r.vig,ver:verOf(r),resp:r.resp,stCls:ruCls(r.st),st:r.st,noTest:['Rascunho','Proposta','Em teste'].indexOf(r.st)<0,noSubmit:r.st!=='Em teste',noApprove:r.st!=='Em validação',noPublish:!(r.pl&&r.st==='Validada'),testRes:s.ruTests[c]||'',hist:r.hist},
+ruEdit:()=>{if(!need())return;const p=(r.draft||r.ver).slice(1).split('.');const bump='v'+p[0]+'.'+(parseInt(p[1]||'0',10)+1);this.setRule(c,{st:'Rascunho',draft:bump,pl:true},'Nova versão '+bump+' criada em rascunho por '+pr.n+(r.draft?'.':'. A versão '+r.ver+' segue em produção.'));this.toast('Versão '+bump+' em rascunho.');},
+ruTest:()=>{this.setRule(c,{st:'Em teste'},'Teste simulado executado por '+pr.n+'.');this.setState({ruTests:Object.assign({},this.state.ruTests,{[c]:'Teste simulado: 38 documentos históricos validados avaliados, 38 aderentes à regra, 0 conflitos com regras vigentes, 2 divergências para revisão. Resultado demonstrativo.'})});},
+ruSubmit:()=>{this.setRule(c,{st:'Em validação'},'Enviada para validação da liderança fiscal e da Recon.');this.toast('Regra enviada para validação.');},
+ruApprove:()=>{if(!need())return;this.setRule(c,{st:'Validada',resp:pr.n+' (validação registrada)'},'Regra validada por '+pr.n+'.');this.toast('Regra validada. Ainda não está em produção.');},
+rulePublish:()=>{if(!need())return;const nv=r.draft||r.ver;this.setRule(c,{st:'Publicada',ver:nv,draft:null,pl:false,vig:'Desde '+DAY},'Versão '+nv+' publicada em produção por '+pr.n+'.');this.toast('Regra '+c+' publicada.');}};}
+
+vUpdates(){const s=this.state;const u=UPD.filter(x=>x.id===s.upSel)[0]||UPD[0];const pr=PERS[s.persona];
+return{upRows:UPD.map(x=>({on:x.id===u.id?'on':'',open:()=>this.setState({upSel:x.id}),id:x.id,t:x.t,src:x.src,stCls:x.st==='Aplicada'?'bg-g':(x.st==='Nova'?'bg-b':'bg-y'),st:x.st})),
+up:{id:u.id,t:u.t,desc:u.desc,analyzed:!!s.upAn[u.id],rules:u.rules,docs:u.docs,action:u.action,proposed:!!s.upProp[u.id],proposeLbl:s.upProp[u.id]?'Revisão aberta no Banco de regras':'Abrir revisão de regra'},
+upAnalyze:()=>{this.setState({upAn:Object.assign({},this.state.upAn,{[u.id]:true})});this.toast('Análise de impacto concluída (simulada).');},
+upToRule:()=>{const c=this.nextCode('FIS');this.setState({rules:this.state.rules.concat([{c:c,t:'Revisão decorrente de '+u.id+': '+u.t,cat:'Fiscal',st:'Proposta',ver:'v0.1',fonte:u.src,vig:'A definir',resp:'Pendente de validação',cond:'A definir com a Recon.',desc:'Proposta aberta a partir de atualização monitorada. Não está em produção.',hist:[{t:DAY,e:'Proposta aberta a partir de '+u.id+' por '+pr.n+'.'}],pl:true}]),ruSel:c,upProp:Object.assign({},this.state.upProp,{[u.id]:true})});this.toast('Proposta '+c+' criada no Banco de regras.');}};}
+
+vStructure(){const s=this.state;const sel=s.stSel;const TREE=[['Nuctramix (empresa)','Raiz',10,'Matriz'],['Matriz','Matriz',26,'Matriz'],['Filial 01','Filial',26,'Filial 01'],['Filial 02','Filial',26,'Filial 02'],['Filial 03','Filial',26,'Filial 03']];
+const b=BR[sel]||BR['Matriz'];const names=b.an.map(k=>AN[k].n);if(sel==='Matriz')names.unshift('Angélica');const pf={'Matriz':'ENT-MPR-01','Filial 01':'ENT-EMB-01','Filial 02':'ENT-HIG-PRD','Filial 03':'ENT-MNT-01'}[sel]||'ENT-MPR-01';
+return{stTree:TREE.map(t=>({name:t[0],type:t[1],pad:t[2],cls:t[0]===sel?'on':'',go:()=>this.setState({stSel:t[3]})})),stNew:s.stNew,onStNew:e=>this.setState({stNew:e.target.value}),
+st:{name:sel,type:sel==='Matriz'?'Matriz: administração, supervisão e governança fiscal':'Filial: unidade operacional',resp:sel==='Matriz'?'Angélica (liderança fiscal corporativa)':AN[b.an[0]].n,users:names.join(', '),perfil:pf+' (padrão da unidade)',rules:'EMP-002 (perfil por unidade) e regras de categoria',vol:N0(b.rec)+' documentos de entrada por mês',depts:s.stDepts[sel]||[]},
+stAdd:()=>{const t=this.state.stNew.trim();if(!t){this.toast('Informe o nome do departamento.');return;}this.setState({stDepts:Object.assign({},this.state.stDepts,{[sel]:(this.state.stDepts[sel]||[]).concat([t])}),stNew:''});this.toast('Departamento adicionado a '+sel+'.');}};}
+
+vUsers(){const s=this.state;const U=[['Angélica','Liderança fiscal corporativa','Matriz','Gestão de exceções, regras e desempenho'],['Rafael Mendes','Analista fiscal','Matriz','Revisão e aprovação de lançamentos'],['Camila Rocha','Analista fiscal','Matriz','Revisão e aprovação de lançamentos'],['Juliana Martins','Analista fiscal','Filial 01','Revisão e aprovação de lançamentos'],['Mariana Costa','Analista fiscal','Filial 02','Revisão e aprovação de lançamentos'],['André Oliveira','Analista fiscal','Filial 03','Revisão e aprovação de lançamentos'],['Especialista Recon','Recon (externo)','Corporativo','Validação de regras e situações complexas'],['Diretoria','Diretoria','Matriz','Consulta de indicadores e relatórios']];
+const P=[['Ver dashboard consolidado','Sim','Própria unidade','Consulta','Sim'],['Revisar e aprovar lançamentos','Em exceções','Própria unidade','Não','Não'],['Ajustar recomendação','Sim','Mediante permissão','Não','Não'],['Gerir ocorrências e exceções','Sim','Tratar','Orientar','Não'],['Validar regras fiscais e contábeis','Sim','Não','Sim','Não'],['Publicar regras em produção','Com validação','Não','Não','Não'],['Administrar usuários e permissões','Sim','Não','Não','Não'],['Consultar relatórios executivos','Sim','Não','Não','Sim']];
+const log=this.launches().map(e=>({t:e.date,e:'Aprovação e lançamento '+e.id+' por '+AN[e.an].n})).concat([{t:'04/12 09:03',e:'Bloqueio automático de possível duplicidade na NF 45836'},{t:'04/12 08:55',e:'Ocorrência OC-003 aberta pelo agente fiscal'},{t:'03/12 17:40',e:'Conflito entre FIS-001 e FIS-002 registrado em OC-002'},{t:'03/12 16:42',e:'Lançamento LAN-2026-0045829 aprovado por Rafael Mendes'},{t:'28/11 15:12',e:'Regra FIS-003 enviada para revisão da Recon'},{t:'20/09 10:00',e:'Perfis da Filial 03 incluídos em EMP-002 (v2.1)'}]);
+return{usTabs:[['Usuários',1],['Perfis e permissões',2],['Histórico de atividades',3]].map(t=>({l:t[0],cls:s.usTab===t[1]?'on':'',go:()=>this.setState({usTab:t[1]})})),usT1:s.usTab===1,usT2:s.usTab===2,usT3:s.usTab===3,usRows:U.map(u=>({n:u[0],p:u[1],u:u[2],r:u[3]})),usPerms:P.map(p=>({k:p[0],a:p[1],b:p[2],c:p[3],d:p[4]})),usLog:log};}
+
+vInteg(){const s=this.state;const down=s.erpDown;const C=[['ERP da Nuctramix','Leitura de cadastros e execução de lançamentos autorizados. Identificação do ERP e método de integração serão confirmados no diagnóstico.','A definir no diagnóstico','Simulado','Simulado','n/a'],['Motor oficial de cálculo tributário','Cálculos, classificações e memórias de cálculo dentro da abrangência do motor oficial.','v2026.12.0 (demo)','01/12/2026 06:00','Simulado','120 ms'],['Repositório de documentos','Armazenamento e consulta dos XML importados e das evidências do lançamento.','v1.3 (demo)','04/12/2026 08:00','Simulado','80 ms'],['Base de conhecimento fiscal','Regras tributárias e contábeis validadas com a liderança fiscal e a Recon.','v4.8 (demo)','28/11/2026 18:00','Simulado','60 ms'],['Base de conhecimento empresarial','Perfis de lançamento, procedimentos internos e histórico de decisões validadas.','v1.9 (demo)','30/11/2026 17:30','Simulado','55 ms']];
+return{inCards:C.map((c,i)=>{const bad=i===0&&down;return{n:c[0],cls:bad?'bg-r':'bg-g',st:bad?'Indisponível (simulado)':'Conectado (simulado)',d:c[1],ver:c[2],upd:c[3],mode:c[4],lat:bad?'sem resposta':(i===0?'250 ms':c[5]),res:s.integ[c[0]]||'',test:()=>{const msg=bad?'Falha simulada: sem resposta do ERP':'Conexão simulada OK às '+hms(new Date());this.setState({integ:Object.assign({},this.state.integ,{[c[0]]:msg})});this.toast(c[0]+': '+msg);}};}),
+toggleErp:()=>{const nv=!this.state.erpDown;this.setState({erpDown:nv});this.toast(nv?'ERP simulado indisponível. A próxima execução falhará.':'ERP simulado voltou a responder.');},erpBtn:down?'Restabelecer comunicação simulada com o ERP':'Simular indisponibilidade do ERP',
+reprocess:()=>{const st=this.state;if(st.erpDown){this.toast('ERP indisponível na simulação. Restabeleça a comunicação primeiro.');return;}const d=st.docs.filter(x=>x.nf==='45831')[0];const t=new Date();const e={id:'LAN-2026-0045831',nf:'45831',sup:d.sup,val:d.val,unit:d.unit,an:d.an,date:DAY+' '+hms(t),perfil:'ENT-MNT-01',regs:['EMP-002','FIS-002','FIS-004','OPS-001','OPS-002'],erp:'Confirmado',proto:'SIM-45831-'+P2(t.getMinutes())+P2(t.getSeconds()),eco:0,ans:false};
+this.setState({reproc:true,docs:this.upDocs('45831',{st:'Lançado com sucesso'}),ledger:[e].concat(st.ledger),logs:this.addLog('45831','Lançamento reprocessado e confirmado no ERP (simulado).')});this.toast('6 lançamentos reprocessados com sucesso. Duplicidade verificada em cada um.');},
+failCount:s.reproc?0:6,reprocLbl:'Reprocessar falhas pendentes ('+(s.reproc?0:6)+')',noReproc:s.reproc,erpNote:s.reproc?'Todas as falhas pendentes foram reprocessadas. A prevenção de duplicidade confirmou que nenhum registro foi lançado duas vezes.':'Há 6 lançamentos aprovados aguardando reenvio. Ao reprocessar, cada um passa pela prevenção de duplicidade e pela conferência dos dados registrados.'};}
+
+vSettings(){const s=this.state;const R=[['Aprovação humana obrigatória em todos os lançamentos','Nesta versão nenhum lançamento é executado sem aprovação.',true,true,null],['Bloquear execução em nível vermelho','Conflitos de regras e ausência de orientação validada impedem a execução.',true,true,null],['Prevenção de duplicidade por chave de acesso','Bloqueia o reenvio de documentos já lançados.',true,true,null],['Notificar a liderança fiscal em ocorrências de prioridade alta','Aviso imediato para a Angélica.',s.cf.n3,false,'n3'],['Exibir memória de cálculo por padrão','Abre a memória de cálculo na tela de automação.',s.cf.n4,false,'n4'],['Idioma da plataforma: português do Brasil','Idioma único nesta versão.',true,true,null]];
+return{cfRows:R.map(r=>({k:r[0],d:r[1],on:r[2],locked:r[3],toggle:()=>{if(r[4])this.setState({cf:Object.assign({},this.state.cf,{[r[4]]:!this.state.cf[r[4]]})});}}))};}
+
+vModals(){const s=this.state;const d=s.docs.filter(x=>x.nf===s.mNf)[0];let mc={nf:'',sup:'',valFmt:'',unit:'',perfil:'',cfop:'',cred:'',an:'',note:''};
+if(d){const R=this.getRec(d);const cr=R.cred==null?0:R.cred;const a1=R.a1||12,a2=R.a2||8;mc={nf:d.nf,sup:d.sup,valFmt:R2(d.val),unit:d.unit,perfil:R.perfil||'',cfop:R.cfop||'',cred:R2((d.val*a1/100+d.val*a2/100)*cr),an:AN[d.an].n,note:s.persona==='angelica'?'Você aprova em nome do analista responsável (modo de demonstração).':'Aprovação registrada com o seu perfil.'};}
+const L=['Aprovação registrada','Validação dos campos obrigatórios','Preparação do lançamento','Comunicação simulada com o ERP','Execução do lançamento','Confirmação do registro','Atualização dos indicadores'];
+const rc=s.rc?{id:s.rc.id,nf:s.rc.nf,sup:s.rc.sup,valFmt:R2(s.rc.val),unit:s.rc.unit,anName:AN[s.rc.an].n,date:s.rc.date,perfil:s.rc.perfil,rules:this.rulesOf(s.rc),proto:s.rc.proto}:{id:'',nf:'',sup:'',valFmt:'',unit:'',anName:'',date:'',perfil:'',rules:[],proto:''};
+return{mConfirm:s.mode==='confirm',mRun:s.mode==='run',mDone:s.mode==='done',mc:mc,rc:rc,mPct:Math.round(Math.min(s.mStep,7)/7*100),mFail:s.mFail,
+mSteps:L.map((l,i)=>{const act=i===s.mStep;const fail=s.mFail&&act;return{l:l,cls:i<s.mStep?'ok':(fail?'er':(act?'run':'')),mark:i<s.mStep?'✓':(fail?'!':String(i+1)),tcls:act?'b':''};}),
+mClose:()=>{this.clearAll();this.setState({mode:'',mFail:false});},mStart:()=>this.startRun(),
+mRetry:()=>{if(this.state.erpDown){this.toast('O ERP simulado continua indisponível. Restabeleça a comunicação em Integrações.');return;}this.setState({mFail:false});this.tick();},
+mGoLedger:()=>this.goTo('done',{mode:'',ldSel:s.rc?s.rc.id:''}),mGoDash:()=>this.goTo('dashboard',{mode:''})};}
+
+vTour(){const s=this.state;const T=[['Abrir o dashboard executivo da Angélica','dashboard',{}],['Demonstrar os indicadores consolidados','dashboard',{}],['Acessar a central de documentos','docs',{dq:''}],['Selecionar a nota fiscal do detergente industrial','docs',{dq:'detergente'}],['Demonstrar a interpretação do XML','auto',{selDoc:'45823',xmlOpen:true}],['Apresentar a dúvida identificada pelo agente','auto',{selDoc:'45823'}],['Responder à pergunta sobre a finalidade','auto',{selDoc:'45823'}],['Demonstrar a atualização da recomendação','auto',{selDoc:'45823'}],['Consultar as regras e fontes utilizadas','auto',{selDoc:'45823'}],['Revisar os campos preparados para o ERP','auto',{selDoc:'45823'}],['Aprovar a recomendação','auto',{selDoc:'45823'}],['Demonstrar a execução automática no ERP','auto',{selDoc:'45823'}],['Apresentar a confirmação do lançamento','done',{ldSel:'LAN-2026-0045823'}],['Consultar o histórico da operação','done',{ldSel:'LAN-2026-0045823'}],['Demonstrar a atualização dos indicadores','dashboard',{}],['Abrir uma ocorrência de revisão especializada','exc',{ocSel:'OC-002'}],['Demonstrar a gestão da exceção pela Angélica','exc',{ocSel:'OC-002'}],['Consultar indicadores da filial e do analista','branches',{brSel:'Filial 02'}],['Apresentar Saving e ROI','roi',{brSel:''}]];
+const an=!!s.answers['45823'],la=!!s.launched['45823'],v=s.visited;const D=[v.dashboard,v.dashboard,v.docs,v.docs&&(s.dq==='detergente'||v.auto),v.auto,v.auto,an,an,an,an,la,la,la,la&&v.done,la&&v.dashboard,v.exc,s.ocs.some(o=>o.id==='OC-002'&&o.status!=='Aberta'),v.branches,v.roi];
+return{tourSteps:T.map((t,i)=>({n:String(i+1),l:t[0],mark:D[i]?'✓':'',cls:D[i]?'on':'',go:()=>this.goTo(t[1],t[2])}))};}
+}
+</script>
+</body>
+</html>
