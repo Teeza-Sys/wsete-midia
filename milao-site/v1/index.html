@@ -139,13 +139,14 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 .h-stats span{display:block;margin-top:8px;font-size:14px;color:#ffffffd9}
 @media(max-width:760px){
 .hero{background:#0b1e08}
-.hero .bg{bottom:auto;height:calc(100svh + 140px);overflow:hidden}
+.hero .bg{bottom:auto;height:auto;aspect-ratio:1290/2132;overflow:hidden}
 .hero .bg picture{display:block;height:100%}
-.hero .bg img{object-position:50% 30%;animation-name:zoomM}
-.hero .bg::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(180deg,#0b1e0800 0,#0b1e08cc 55%,#0b1e08 100%)}
+.hero .bg img{object-position:50% 50%;animation-name:zoomM}
+.h-top{min-height:calc(100vw * 2132 / 1290 - 40px);padding-bottom:clamp(36px,8vw,56px)}
+.hero .bg::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(180deg,#0b1e0800 0,#0b1e08cc 55%,#0b1e08 100%)}
 .hero::after{background:linear-gradient(180deg,#00000047 0,#0000 120px)}
 }
-@keyframes zoomM{from{transform:scale(1.04)}to{transform:scale(1)}}
+@keyframes zoomM{from{transform:scale(1.03)}to{transform:scale(1)}}
 @media(max-width:380px){.h-stats div{padding:18px 16px}.h-stats strong{font-size:16px;hyphens:auto;-webkit-hyphens:auto}}
 @media(max-width:760px){.h-mid::before,.h-top::before{left:-20px;width:calc(100% + 40px);background:radial-gradient(ellipse 80% 55% at 45% 50%,#00000099 0,#00000052 50%,#0000 80%)}.h-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mid{padding:72px 0 10vh}}
 @media(max-width:960px){.h-mid{grid-template-columns:minmax(0,1fr)}.h-mid::before{top:24%;height:60vh}}
@@ -158,10 +159,9 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
     </div>
     <div class="h-mid" id="hero-info">
       <div class="h-copy rv">
-        <p class="selo"><span>Pré-lançamento</span>Abertura das vendas em fevereiro de 2027</p>
+        <p class="selo"><span>Pré-lançamento</span></p>
         <h2 class="h-head"><span>O lançamento do ano em Erechim.</span> <span>E a melhor oferta fica com quem chega primeiro.</span></h2>
         <p class="h-sub">Apartamentos de 2&nbsp;dormitórios no José&nbsp;Bonifácio, com Minha Casa Minha&nbsp;Vida. Cadastre-se e receba a tabela e a condição de lançamento antes da abertura das vendas.</p>
-        <span class="end">Rua Vitório Menoncin,&nbsp;118, José&nbsp;Bonifácio, Erechim</span>
       </div>
       <div class="fcard hf rv">
         <h3>Receba a tabela antes da abertura das vendas</h3>
