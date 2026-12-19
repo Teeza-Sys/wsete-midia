@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Residencial Milão</title>
 <meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada, plantas, lazer na cobertura em cartões que se expandem, simulador de parcela e contato por WhatsApp. Visual minimalista de landing page imobiliária em off-white, verde escuro e vinho, com galeria em arcos e animações de rolagem.">
+<link rel="preload" as="image" href="img/fachada-hero.webp" imagesrcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" imagesizes="100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="lib/leaflet.css">
 <style>
 :root{color-scheme:light;--verde:#072f17;--vinho:#85141a;--off:#f2eee7;--areia:#e7ded2;--cinza:#f3f2f0;--ink:#16201a;--mut:#16201a99;--line:#16201a1f;--navy:#011429;--azul:#0d6efd;--ser:"Instrument Serif",Georgia,serif;--ease:cubic-bezier(.2,.7,.1,1)}
 *{box-sizing:border-box;min-width:0}
@@ -20,7 +20,7 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.025em;line-height:1.08}
 h2{font-size:clamp(32px,4.6vw,56px)}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
-section{padding:clamp(96px,13vw,168px) 0}
+section{padding:clamp(76px,13vw,168px) 0}
 .lead{font-size:17px;color:var(--mut);max-width:46ch}
 .btn{display:inline-flex;align-items:center;gap:14px;min-height:50px;padding:6px 6px 6px 24px;border-radius:999px;font:500 15px Archivo,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
 .btn i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;font-style:normal;transition:transform .4s var(--ease)}
@@ -28,7 +28,7 @@ section{padding:clamp(96px,13vw,168px) 0}
 .btn.claro{background:#fff;color:var(--ink)}.btn.claro i{background:var(--ink);color:#fff}
 .btn.linha{border-color:#ffffffb3;color:#fff;background:#ffffff10}.btn.linha i{border:1px solid #ffffffb3}
 .btn.escuro{background:var(--verde);color:#fff}.btn.escuro i{background:#fff;color:var(--verde)}
-.link{display:inline-flex;gap:8px;align-items:center;text-decoration:none;font-weight:500;border-bottom:1px solid currentColor;padding-bottom:2px;background:none;border-top:0;border-left:0;border-right:0;font:500 15px Archivo,sans-serif;color:inherit;cursor:pointer}
+.link{display:inline-flex;gap:8px;align-items:center;min-height:44px;text-decoration:none;font-weight:500;border-bottom:1px solid currentColor;padding-bottom:2px;background:none;border-top:0;border-left:0;border-right:0;font:500 15px Archivo,sans-serif;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--azul);outline-offset:3px}
 .rv{opacity:0;transform:translateY(30px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
 .rv.on{opacity:1;transform:none}
@@ -48,12 +48,13 @@ html.intro{overflow:hidden}
 html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.intro-tela{display:none}}
 </style>
-<div class="intro-tela" id="intro" aria-hidden="true"><div class="in"><img src="img/milao-logo.png" alt="" width="509" height="110"></div></div>
+<div class="intro-tela" id="intro" aria-hidden="true"><div class="in"><img src="img/milao-logo.webp" alt="" width="760" height="164"></div></div>
 
 <style>
 .nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px;transition:height .4s var(--ease)}
 .nav.solid .wrap{height:68px}
+.nav .logo{display:block;padding:4px 0}
 .nav .logo img{height:36px;width:auto}
 .nav .logo .cor{display:none}
 .nav ul{position:relative;display:flex;gap:30px;list-style:none;margin:0;padding:0}
@@ -76,8 +77,8 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="logo" href="#topo" aria-label="Residencial Milão, início">
-      <img class="cl" src="img/milao-logo-claro.png" alt="Residencial Milão" width="509" height="110">
-      <img class="cor" src="img/milao-logo.png" alt="Residencial Milão" width="509" height="110">
+      <img class="cl" src="img/milao-logo-claro.webp" alt="Residencial Milão" width="760" height="164">
+      <img class="cor" src="img/milao-logo.webp" alt="Residencial Milão" width="760" height="164">
     </a>
     <ul id="links">
       <li><a href="#predio">O prédio</a></li>
@@ -125,7 +126,7 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 @media(max-width:760px){.h-mid::before,.h-top::before{left:-20px;width:calc(100% + 40px);background:radial-gradient(ellipse 80% 55% at 45% 50%,#00000099 0,#00000052 50%,#0000 80%)}.h-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mid{padding:36vh 0 18vh}}
 </style>
 <section class="hero" id="topo">
-  <div class="bg"><img src="img/fachada-hero.webp" alt="Fachada do Residencial Milão" fetchpriority="high"></div>
+  <div class="bg"><img src="img/fachada-hero.webp" srcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" sizes="100vw" width="2000" height="2375" alt="Fachada do Residencial Milão" fetchpriority="high" decoding="async"></div>
   <div class="wrap in">
     <div class="h-top">
       <h1><span class="l"><span>Residencial</span></span><span class="l"><span>Milão</span></span><a href="#hero-info" aria-label="Rolar para baixo">&#8595;</a></h1>
@@ -217,7 +218,7 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
       <p class="lead rv">2 dormitórios, sacada com churrasqueira e lazer na cobertura. Escolha um ponto para ver cada espaço.</p>
     </div>
     <div class="tour rv">
-      <div class="pic" id="t-pic"><img id="t-img" src="img/terraco.webp" alt="Terraço na cobertura"></div>
+      <div class="pic" id="t-pic"><img id="t-img" src="img/sm/terraco.webp" alt="Terraço na cobertura" loading="lazy" decoding="async"></div>
       <div>
         <ul class="pts" id="pts" role="tablist" aria-label="Espaços do prédio"></ul>
         <div class="det" id="det" aria-live="polite"></div>
@@ -387,9 +388,6 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 .mapa .leaflet-control-attribution{font-size:11px;background:#ffffffd9}
 .mapa .dica{position:absolute;left:66px;top:18px;z-index:500;background:#16201ad9;color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;pointer-events:none;transition:opacity .4s}
 .mapa .dica.off{opacity:0}
-.loc .foto{border-radius:20px;overflow:hidden;height:200px;margin-top:16px;position:relative}
-.loc .foto img{width:100%;height:150%;object-fit:cover;will-change:transform}
-.loc .foto span{position:absolute;right:12px;bottom:12px;background:#000a;color:#fff;font-size:12px;padding:5px 10px;border-radius:6px}
 @media(max-width:900px){.loc .grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="loc" id="localizacao">
@@ -456,7 +454,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
           <div><strong><b data-count="100" style="font-weight:inherit">100</b><em>%</em></strong><span>no prazo</span></div>
         </div>
       </div>
-      <figure class="cut rv"><img src="img/fachada-2.webp" alt="Fachada do Residencial Milão" loading="lazy"><figcaption>Os sócios Alexandre e Matheus acompanham cada obra de perto.</figcaption></figure>
+      <figure class="cut rv"><img src="img/sm/fachada-2.webp" srcset="img/sm/fachada-2.webp 800w, img/fachada-2.webp 1600w" sizes="(max-width:960px) 100vw, 45vw" alt="Fachada do Residencial Milão" loading="lazy" decoding="async"><figcaption>Os sócios Alexandre e Matheus acompanham cada obra de perto.</figcaption></figure>
     </div>
     <div class="port">
       <div class="hd rv">
@@ -520,7 +518,7 @@ form{display:grid;gap:14px;position:relative}
 form .btn{justify-content:space-between;margin-top:8px;background:#fff;color:var(--verde);min-height:58px;font-size:16px}
 form .btn i{background:var(--verde);color:#fff}
 .priv{font-size:12.5px;color:#ffffffb3}
-.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer;padding:6px 0;min-height:44px}
 .chk input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#fff}
 .chk.priv input{width:18px;height:18px}
 .chk.bad{color:#ffb4b4}
@@ -567,10 +565,11 @@ form .btn i{background:var(--verde);color:#fff}
 footer{background:var(--verde);color:#f2eee7b3;padding:44px 0 24px;font-size:14px}
 footer .row{display:flex;justify-content:space-between;align-items:center;gap:24px 40px;flex-wrap:wrap}
 footer .marca img{height:38px;width:auto}
-footer nav{display:flex;gap:10px 28px;flex-wrap:wrap}
+footer nav{display:flex;gap:0 28px;flex-wrap:wrap}
+footer nav a{padding:11px 0}
 footer a{text-decoration:none;transition:color .2s}
 footer a:hover{color:#fff}
-footer .real{display:flex;align-items:center;gap:12px;font-size:13px}
+footer .real{display:flex;align-items:center;gap:12px;font-size:13px;min-height:44px}
 footer .real img{height:30px;width:auto}
 footer .base{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;border-top:1px solid #f2eee726;margin-top:32px;padding-top:20px;font-size:12px;line-height:1.5}
 footer .base p{max-width:90ch}
@@ -587,7 +586,7 @@ footer .base p{max-width:90ch}
 <footer id="privacidade">
   <div class="wrap">
     <div class="row">
-      <a class="marca" href="#topo" aria-label="Residencial Milão, voltar ao início"><img src="img/milao-logo-claro.png" alt="Residencial Milão" width="509" height="110"></a>
+      <a class="marca" href="#topo" aria-label="Residencial Milão, voltar ao início"><img src="img/milao-logo-claro.webp" alt="Residencial Milão" width="760" height="164"></a>
       <nav aria-label="Rodapé"><a class="wa" href="#" data-evento="whatsapp_rodape">WhatsApp (54) 99674-2603</a><a href="https://instagram.com/erechimengenharia" target="_blank" rel="noopener">Instagram</a><a href="#privacidade">Privacidade</a></nav>
       <a class="real" href="https://erechimengenharia.com.br" target="_blank" rel="noopener"><span>Realização</span><img src="img/erechim-mono.svg" alt="Erechim Engenharia" width="708" height="167"></a>
     </div>
@@ -630,7 +629,7 @@ const arcs = [
   ['fundos', 'Fachada de fundos', 'Sacadas voltadas para os fundos do terreno.'],
   ['fachada-noite', 'À noite', 'Fachada iluminada e entrada com paisagismo.']
 ];
-$('#arcs').innerHTML = arcs.map(([f, t]) => `<figure class="arc"><div class="ph"><img src="img/${f}.webp" alt="${t}" loading="lazy"></div></figure>`).join('');
+$('#arcs').innerHTML = arcs.map(([f, t]) => `<figure class="arc"><div class="ph"><img src="img/sm/${f}.webp" alt="${t}" loading="lazy" decoding="async"></div></figure>`).join('');
 
 // Tipos de apartamento
 const tipos = [
@@ -638,10 +637,10 @@ const tipos = [
   { l: 'B', t: 'Lateral', d: 'Finais 03, 04, 05 e 06. Dormitório de casal maior, com 13,97 m².', a: '63,65 m²', s: 'b-sala', th: [['b-sala','Cozinha e sala'],['b-bwc','Banheiro'],['b-sacada','Sacada'],['planta-b','Planta Tipo B']], p: 'planta-b', inv: true }
 ];
 $('#tipos').innerHTML = tipos.map(x => `<article class="tipo rv${x.inv ? ' inv' : ''}">
-  <div class="foto" data-full="img/${x.s}.webp" data-cap="Tipo ${x.l}, cozinha e sala"><img src="img/${x.s}.webp" alt="Cozinha e sala do apartamento Tipo ${x.l}" loading="lazy"></div>
+  <div class="foto" data-full="img/${x.s}.webp" data-cap="Tipo ${x.l}, cozinha e sala"><img src="img/sm/${x.s}.webp" srcset="img/sm/${x.s}.webp 800w, img/${x.s}.webp 1400w" sizes="(max-width:860px) 100vw, 50vw" alt="Cozinha e sala do apartamento Tipo ${x.l}" loading="lazy" decoding="async"></div>
   <div class="txt"><span class="letra">${x.l}</span><h3>${x.t}</h3><p>${x.d}</p>
   <div class="spec"><div><b>${x.a}</b><span>na planta</span></div><div><b>2</b><span>dormitórios</span></div><div><b>1</b><span>vaga</span></div></div>
-  <div class="th">${x.th.map(([f, c]) => `<button data-full="img/${f}.webp" data-cap="Tipo ${x.l}, ${c.toLowerCase()}" aria-label="Ampliar: ${c}"><img src="img/${f}.webp" alt="${c}" loading="lazy"></button>`).join('')}</div>
+  <div class="th">${x.th.map(([f, c]) => `<button data-full="img/${f}.webp" data-cap="Tipo ${x.l}, ${c.toLowerCase()}" aria-label="Ampliar: ${c}"><img src="img/xs/${f}.webp" alt="${c}" loading="lazy" decoding="async"></button>`).join('')}</div>
   <div><button class="link" data-full="img/${x.p}.webp" data-cap="Planta do apartamento Tipo ${x.l}">Ver planta &#8599;</button></div></div>
 </article>`).join('');
 
@@ -660,7 +659,7 @@ const showP = i => {
   pAt = (i + pontos.length) % pontos.length; const p = pontos[pAt], img = $('#t-img');
   $$('#pts button').forEach((b, k) => b.setAttribute('aria-selected', k === pAt));
   img.classList.add('out');
-  setTimeout(() => { img.src = `img/${p[0]}.webp`; img.alt = p[1]; img.onload = () => img.classList.remove('out'); if (img.complete) img.classList.remove('out'); }, reduce ? 0 : 250);
+  setTimeout(() => { img.src = `img/sm/${p[0]}.webp`; img.alt = p[1]; img.onload = () => img.classList.remove('out'); if (img.complete) img.classList.remove('out'); }, reduce ? 0 : 250);
   $('#t-pic').dataset.full = `img/${p[0]}.webp`; $('#t-pic').dataset.cap = p[1];
   const d = $('#det'); d.classList.remove('fade-in'); void d.offsetWidth; d.classList.add('fade-in');
   d.innerHTML = `<p>${p[2]}</p><ul>${p[3].map(x => `<li>${x}</li>`).join('')}</ul>`;
@@ -672,7 +671,7 @@ showP(0);
 
 // Lazer em cartões que se expandem
 const lazer = [['academia','7h · Academia'],['lounge','12h · Lounge na cobertura'],['playground','17h · Playground e jogos'],['terraco','19h · Terraço'],['gourmet','20h · Espaço gourmet'],['salao','Sábado · Salão de festas']];
-$('#acc').innerHTML = lazer.map(([f, c], i) => `<button class="${i === 2 ? 'on' : ''}" data-img="img/${f}.webp" data-c="${c}" aria-label="${c}"><img src="img/${f}.webp" alt="${c}" loading="lazy"><span>${c}</span></button>`).join('');
+$('#acc').innerHTML = lazer.map(([f, c], i) => `<button class="${i === 2 ? 'on' : ''}" data-img="img/${f}.webp" data-c="${c}" aria-label="${c}"><img src="img/sm/${f}.webp" srcset="img/sm/${f}.webp 800w, img/${f}.webp 1400w" sizes="(max-width:760px) 100vw, 55vw" alt="${c}" loading="lazy" decoding="async"><span>${c}</span></button>`).join('');
 const accB = $$('#acc button');
 const setAcc = b => accB.forEach(x => x.classList.toggle('on', x === b));
 accB.forEach(b => {
@@ -721,7 +720,9 @@ const iniciarMapa = () => {
   el.addEventListener('mouseleave', () => map.scrollWheelZoom.disable());
   map.fitBounds(L.latLngBounds([milao, ...coords]), { paddingTopLeft: [24, 90], paddingBottomRight: [24, 20], maxZoom: 15 });
 };
-if (window.L) iniciarMapa(); else { const sc2 = document.createElement('script'); sc2.src = 'lib/leaflet.js'; sc2.onload = iniciarMapa; document.body.appendChild(sc2); }
+const carregarMapa = () => { if (window.L) return iniciarMapa(); const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'lib/leaflet.css'; document.head.appendChild(css); const sc2 = document.createElement('script'); sc2.src = 'lib/leaflet.js'; sc2.onload = iniciarMapa; document.body.appendChild(sc2); };
+const ioMapa = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { ioMapa.disconnect(); carregarMapa(); } }, { rootMargin: '600px 0px' });
+ioMapa.observe($('#mapa'));
 
 // Dúvidas
 const faqs = [
@@ -769,7 +770,8 @@ const onScroll = () => {
   nav.classList.toggle('solid', y > $('#topo').offsetHeight - 90);
   spy();
   lastY = y;
-  $('#fwa').classList.toggle('on', y > innerHeight);
+  const ctr = $('#contato').getBoundingClientRect();
+  $('#fwa').classList.toggle('on', y > innerHeight && !(ctr.top < innerHeight && ctr.bottom > 0));
   if (!reduce) {
   }
   scrub();
@@ -859,7 +861,8 @@ $('#form').addEventListener('submit', e => {
   $('#ok').classList.add('on'); e.target.reset();
 });
 
-addEventListener('scroll', onScroll, { passive: true });
+let tick = false;
+addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(() => { tick = false; onScroll(); }); } }, { passive: true });
 addEventListener('resize', () => { center(); scrub(); });
 onScroll();
 }
