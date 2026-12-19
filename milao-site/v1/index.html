@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Residencial Milão</title>
 <meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada, plantas, lazer na cobertura em cartões que se expandem, simulador de parcela e contato por WhatsApp. Visual minimalista de landing page imobiliária em off-white, verde escuro e vinho, com galeria em arcos e animações de rolagem.">
+<script>try{history.scrollRestoration="manual"}catch(e){}if(location.hash)try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}scrollTo(0,0)</script>
 <link rel="preload" as="image" href="img/fachada-hero.webp" imagesrcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" imagesizes="100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -615,7 +616,9 @@ $$('a.wa').forEach(a => { a.href = waLink('Olá! Vi o site do Residencial Milão
 // Abertura: marca do Milão por alguns segundos, depois dissolve e libera o site
 {
   const it = document.getElementById('intro'), html = document.documentElement;
-  const abrir = () => { if (!it || it.classList.contains('sai')) return; it.classList.add('sai'); html.classList.remove('intro'); setTimeout(() => it.remove(), 1800); };
+  const topo = () => { try { history.scrollRestoration = 'manual'; } catch (e) {} scrollTo({ top: 0, left: 0, behavior: 'instant' }); };
+  topo(); addEventListener('load', topo);
+  const abrir = () => { if (!it || it.classList.contains('sai')) return; topo(); it.classList.add('sai'); html.classList.remove('intro'); setTimeout(() => it.remove(), 1800); };
   if (reduce || !it) { html.classList.remove('intro'); it && it.remove(); }
   else { setTimeout(abrir, 2000); it.addEventListener('click', abrir); }
 }
