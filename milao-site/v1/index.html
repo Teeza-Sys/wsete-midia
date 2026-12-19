@@ -267,8 +267,8 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 .laz .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
 .laz h2{max-width:20ch}
 .palco{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);gap:clamp(28px,5vw,80px);align-items:center}
-.relogio{display:flex;flex-direction:column}
-.hora-g{position:relative;display:block;overflow:hidden;height:1.02em;font:italic 400 clamp(96px,13vw,210px)/1 var(--ser);color:var(--verde);letter-spacing:-.02em}
+.relogio{display:flex;flex-direction:column;container-type:inline-size}
+.hora-g{position:relative;display:block;overflow:hidden;height:1.02em;font:italic 400 min(clamp(96px,13vw,210px),31cqw)/1 var(--ser);color:var(--verde);letter-spacing:-.02em}
 .hora-g span{display:block;white-space:nowrap}
 .hora-g span.sai{position:absolute;inset:0;animation:hSai .6s var(--ease) forwards}
 .hora-g span.entra{animation:hEntra .8s var(--ease) both}
@@ -293,7 +293,7 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 .rail button.passou .dot{background:var(--verde);border-color:var(--verde)}
 .rail button[aria-current=true]{color:var(--ink);font-weight:500}
 .rail button[aria-current=true] .dot{background:var(--verde);border-color:var(--verde);transform:scale(1.4);box-shadow:0 0 0 7px #072f1714}
-@media(max-width:860px){.palco{grid-template-columns:minmax(0,1fr)}.foto-d{order:-1;aspect-ratio:4/3}.hora-g{font-size:clamp(84px,24vw,130px)}.dia-ctrl{display:none}
+@media(max-width:860px){.palco{grid-template-columns:minmax(0,1fr)}.foto-d{order:-1;aspect-ratio:4/3}.hora-g{font-size:min(clamp(84px,24vw,130px),31cqw)}.dia-ctrl{display:none}
 .rail button span.n{display:none}.rail{margin-bottom:24px}}
 .laz .obs{color:var(--mut);margin-top:28px;font-size:15px}
 @media(max-width:760px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px;gap:12px}.bx{border-radius:18px}.bx .cap{left:16px;right:16px;bottom:14px}.bx.p small{display:none}.bx .hora{font-size:34px}.bx.g .hora{font-size:56px}.bx strong{font-size:16px}}
