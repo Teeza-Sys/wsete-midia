@@ -6,7 +6,8 @@
 <title>Residencial Milão</title>
 <meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada com formulário na abertura, prédio interativo com pontos clicáveis e plantas, lazer numa linha do tempo do dia com o horário escolhido em destaque, simulador de parcela pela renda, mapa e contato por WhatsApp. Visual minimalista em off-white, verde escuro e vinho, com animações de rolagem.">
 <script>try{history.scrollRestoration="manual"}catch(e){}if(location.hash)try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}scrollTo(0,0)</script>
-<link rel="preload" as="image" href="img/fachada-hero.webp" imagesrcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 761px)" href="img/fachada-hero.webp" imagesrcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width: 760px)" href="img/hero-m.webp" imagesrcset="img/sm/hero-m.webp 860w, img/hero-m.webp 1290w" imagesizes="140vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -136,12 +137,21 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 .h-mid .end{display:block;margin-top:18px;font-size:15px;color:#fff;text-shadow:0 1px 10px #000000a6}
 .h-stats strong{display:block;font-weight:500;font-size:clamp(19px,1.7vw,24px);letter-spacing:-.015em;line-height:1.15}
 .h-stats span{display:block;margin-top:8px;font-size:14px;color:#ffffffd9}
+@media(max-width:760px){
+.hero{background:#0b1e08}
+.hero .bg{bottom:auto;height:calc(100svh + 140px);overflow:hidden}
+.hero .bg picture{display:block;height:100%}
+.hero .bg img{object-position:50% 30%;animation-name:zoomM}
+.hero .bg::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(180deg,#0b1e0800 0,#0b1e08cc 55%,#0b1e08 100%)}
+.hero::after{background:linear-gradient(180deg,#00000047 0,#0000 120px)}
+}
+@keyframes zoomM{from{transform:scale(1.04)}to{transform:scale(1)}}
 @media(max-width:380px){.h-stats div{padding:18px 16px}.h-stats strong{font-size:16px;hyphens:auto;-webkit-hyphens:auto}}
-@media(max-width:760px){.h-mid::before,.h-top::before{left:-20px;width:calc(100% + 40px);background:radial-gradient(ellipse 80% 55% at 45% 50%,#00000099 0,#00000052 50%,#0000 80%)}.h-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mid{padding:34vh 0 10vh}}
+@media(max-width:760px){.h-mid::before,.h-top::before{left:-20px;width:calc(100% + 40px);background:radial-gradient(ellipse 80% 55% at 45% 50%,#00000099 0,#00000052 50%,#0000 80%)}.h-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mid{padding:72px 0 10vh}}
 @media(max-width:960px){.h-mid{grid-template-columns:minmax(0,1fr)}.h-mid::before{top:24%;height:60vh}}
 </style>
 <section class="hero" id="topo">
-  <div class="bg"><img src="img/fachada-hero.webp" srcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" sizes="100vw" width="2000" height="2375" alt="Fachada do Residencial Milão" fetchpriority="high" decoding="async"></div>
+  <div class="bg"><picture><source media="(max-width: 760px)" srcset="img/sm/hero-m.webp 860w, img/hero-m.webp 1290w" sizes="140vw" width="1290" height="2132"><img src="img/fachada-hero.webp" srcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" sizes="100vw" width="2000" height="2375" alt="Fachada do Residencial Milão" fetchpriority="high" decoding="async"></picture></div>
   <div class="wrap in">
     <div class="h-top">
       <h1><span class="l"><span>Residencial</span></span><span class="l"><span>Milão</span></span><a href="#hero-info" aria-label="Rolar para baixo">&#8595;</a></h1>
@@ -915,7 +925,7 @@ addEventListener('resize', moveInd);
 const nav = $('#nav'); let lastY = 0;
 const onScroll = () => {
   const y = scrollY;
-  nav.classList.toggle('solid', y > $('#topo').offsetHeight - 90);
+  nav.classList.toggle('solid', y > (innerWidth <= 760 ? $('.h-top').offsetHeight : $('#topo').offsetHeight) - 90);
   spy();
   lastY = y;
   const ctr = $('#contato').getBoundingClientRect();
