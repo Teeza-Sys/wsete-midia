@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Residencial Milão</title>
-<meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada, plantas, lazer na cobertura em cartões que se expandem, simulador de parcela e contato por WhatsApp. Visual minimalista de landing page imobiliária em off-white, verde escuro e vinho, com galeria em arcos e animações de rolagem.">
+<meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada com formulário na abertura, prédio interativo com pontos clicáveis e plantas, lazer em mosaico por horário do dia, simulador de parcela pela renda, mapa e contato por WhatsApp. Visual minimalista em off-white, verde escuro e vinho, com animações de rolagem.">
 <script>try{history.scrollRestoration="manual"}catch(e){}if(location.hash)try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}scrollTo(0,0)</script>
 <link rel="preload" as="image" href="img/fachada-hero.webp" imagesrcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" imagesizes="100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,15 +116,23 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 .hero h1 a:hover{background:#fff;color:var(--ink)}
 @keyframes up{to{transform:none}}
 @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.h-mid{padding:clamp(240px,50vh,500px) 0 clamp(110px,22vh,240px)}
-.h-mid p{max-width:30ch;font-size:clamp(19px,1.7vw,23px);line-height:1.45;font-weight:500;text-shadow:0 1px 16px #00000080,0 1px 2px #00000059}
-.hero .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.h-mid{padding:clamp(220px,44vh,460px) 0 clamp(72px,12vh,140px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:center}
+.h-copy{text-shadow:0 1px 16px #00000080,0 1px 2px #00000059}
+.selo{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:15px;font-weight:500;margin-bottom:22px}
+.selo span{background:#fff;color:var(--ink);text-shadow:none;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.h-head{font-size:clamp(32px,3.6vw,52px);line-height:1.08;letter-spacing:-.03em;max-width:17ch}
+.h-sub{margin-top:20px;max-width:44ch;font-size:clamp(17px,1.35vw,19px);line-height:1.5;color:#fffffff2}
+.hf{padding:clamp(24px,2.6vw,34px)!important}
+.hf h3{font-size:clamp(22px,1.9vw,27px)!important;line-height:1.2}
+.hf>p{margin:8px 0 20px!important;font-size:15px}
+.hf form{gap:12px}
 .h-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-bottom:clamp(40px,6vw,72px)}
 .h-stats div{background:#ffffff26;border:1px solid #ffffff38;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:20px;padding:24px 22px;display:flex;flex-direction:column;justify-content:space-between;min-height:118px}
-.h-mid .end{display:block;margin-top:14px;font-size:15px;color:#fff;text-shadow:0 1px 10px #000000a6}
+.h-mid .end{display:block;margin-top:18px;font-size:15px;color:#fff;text-shadow:0 1px 10px #000000a6}
 .h-stats strong{display:block;font-weight:500;font-size:clamp(19px,1.7vw,24px);letter-spacing:-.015em;line-height:1.15}
 .h-stats span{display:block;margin-top:8px;font-size:14px;color:#ffffffd9}
-@media(max-width:760px){.h-mid::before,.h-top::before{left:-20px;width:calc(100% + 40px);background:radial-gradient(ellipse 80% 55% at 45% 50%,#00000099 0,#00000052 50%,#0000 80%)}.h-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mid{padding:36vh 0 18vh}}
+@media(max-width:760px){.h-mid::before,.h-top::before{left:-20px;width:calc(100% + 40px);background:radial-gradient(ellipse 80% 55% at 45% 50%,#00000099 0,#00000052 50%,#0000 80%)}.h-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mid{padding:34vh 0 10vh}}
+@media(max-width:960px){.h-mid{grid-template-columns:minmax(0,1fr)}.h-mid::before{top:24%;height:60vh}}
 </style>
 <section class="hero" id="topo">
   <div class="bg"><img src="img/fachada-hero.webp" srcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" sizes="100vw" width="2000" height="2375" alt="Fachada do Residencial Milão" fetchpriority="high" decoding="async"></div>
@@ -132,12 +140,23 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
     <div class="h-top">
       <h1><span class="l"><span>Residencial</span></span><span class="l"><span>Milão</span></span><a href="#hero-info" aria-label="Rolar para baixo">&#8595;</a></h1>
     </div>
-    <div class="h-mid rv" id="hero-info">
-      <p>Apartamentos de 2 dormitórios no José Bonifácio, com Minha Casa Minha Vida. Cadastre-se e receba a tabela e a condição de lançamento antes da abertura das vendas, em fevereiro de 2027.</p>
-      <span class="end">Rua Vitório Menoncin, 118, José Bonifácio, Erechim</span>
-      <div class="ctas">
-        <a class="btn claro" href="#contato" data-evento="cta_hero">Quero receber primeiro<i>&#8599;</i></a>
-        <a class="btn linha" href="#simulador">Simule a parcela<i>&#8595;</i></a>
+    <div class="h-mid" id="hero-info">
+      <div class="h-copy rv">
+        <p class="selo"><span>Pré-lançamento</span>Abertura das vendas em fevereiro de 2027</p>
+        <h2 class="h-head">O lançamento do ano em Erechim. E a melhor oferta fica com quem chega primeiro.</h2>
+        <p class="h-sub">Apartamentos de 2 dormitórios no José Bonifácio, com Minha Casa Minha Vida. Cadastre-se e receba a tabela e a condição de lançamento antes da abertura das vendas.</p>
+        <span class="end">Rua Vitório Menoncin, 118, José Bonifácio, Erechim</span>
+      </div>
+      <div class="fcard hf rv">
+        <h3>Receba a tabela antes da abertura das vendas</h3>
+        <p>Quem se cadastra recebe a tabela e a condição de lançamento em primeira mão, pelo WhatsApp.</p>
+        <form id="hform" novalidate>
+          <div class="f"><label for="h-nome">Nome</label><input id="h-nome" name="nome" autocomplete="name" placeholder="Nome e sobrenome" required></div>
+          <div class="f"><label for="h-whats">WhatsApp</label><input id="h-whats" name="whatsapp" inputmode="tel" autocomplete="tel" placeholder="(54) 99999-0000" required></div>
+          <label class="chk priv"><input type="checkbox" id="h-ok" required> Aceito a política de privacidade e o contato da Erechim Engenharia.</label>
+          <button class="btn" type="submit" data-evento="form_hero">Quero receber primeiro<i>&#8599;</i></button>
+          <p class="ok" id="h-okmsg">Pronto. O WhatsApp abriu com a sua mensagem, é só enviar.</p>
+        </form>
       </div>
     </div>
     <div class="h-stats rv">
@@ -150,133 +169,117 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 </section>
 
 <style>
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
-.nums div{padding:clamp(28px,4vw,44px) clamp(16px,2.4vw,32px);border-left:1px solid var(--line)}
-.nums div:first-child{border-left:0;padding-left:0}
-.nums strong{display:block;white-space:nowrap;font-weight:300;font-size:clamp(30px,4vw,56px);letter-spacing:-.04em;line-height:1}
-.nums span{color:var(--mut);font-size:15px}
-@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div:nth-child(3){border-left:0;padding-left:0}.nums div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-</style>
-
-
-<style>
-.intro{text-align:center}
-.scrub{font-size:clamp(26px,3.4vw,44px);line-height:1.22;letter-spacing:-.02em;max-width:24ch;margin:0 auto}
-.scrub .w{color:#16201a26;transition:color .3s}
-.scrub .w.on{color:var(--ink)}
-</style>
-<section class="intro" id="milao">
-  <div class="wrap"><p class="scrub" id="scrub">Feito para quem quer sair do aluguel, com uma parcela que tende a ficar perto do valor que você já paga hoje.</p></div>
-</section>
-
-<style>
-.gal{background:var(--areia);text-align:center;overflow:hidden}
-.arcs{display:flex;gap:clamp(16px,2.4vw,36px);overflow-x:auto;scroll-snap-type:x mandatory;padding:64px calc(50% - min(17vw,160px)) 0;scrollbar-width:none;align-items:center}
-.arcs::-webkit-scrollbar{display:none}
-.arc{flex:none;width:min(34vw,320px);scroll-snap-align:center;margin:0;transition:transform .7s var(--ease),opacity .7s;cursor:pointer}
-.arc .ph{aspect-ratio:3/4;border-radius:999px;overflow:hidden;background:#d7cbb9}
-.arc img{width:100%;height:100%;object-fit:cover}
-.arc:not(.c){transform:scale(.62);opacity:.85}
-.gal h3{font-size:clamp(24px,2.6vw,34px);margin-top:36px;min-height:1.2em}
-.gal .cap{color:var(--mut);max-width:34ch;margin:10px auto 0;min-height:3.2em}
-.ctrl{display:flex;gap:12px;justify-content:center;margin-top:24px}
-.ctrl button{width:50px;height:50px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;font-size:18px;transition:background .3s,color .3s}
-.ctrl button:hover{background:var(--ink);color:#fff}
-@media(max-width:600px){.arc{width:60vw}.arcs{padding-inline:20vw}}
-</style>
-<section class="gal" aria-label="Galeria do empreendimento">
-  <div class="arcs" id="arcs" tabindex="0" aria-label="Imagens do Residencial Milão, use as setas do teclado"></div>
-  <div class="wrap">
-    <h3 id="g-t"></h3>
-    <p class="cap" id="g-c"></p>
-    <div class="ctrl"><button id="prev" aria-label="Imagem anterior">&#8592;</button><button id="next" aria-label="Próxima imagem">&#8594;</button></div>
-  </div>
-</section>
-
-<style>
-.pre .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
-.pre h2{max-width:20ch}
-.tour{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.tour .pic{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:#e6dfd4;cursor:zoom-in}
-.tour .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s var(--ease),transform 1.2s var(--ease)}
-.tour .pic img.out{opacity:0;transform:scale(1.04)}
-.pts{list-style:none;margin:0 0 24px;padding:0}
-.pts button{width:100%;display:flex;align-items:center;gap:16px;padding:14px 0;border:0;border-bottom:1px solid var(--line);background:none;font:400 17px Archivo,sans-serif;color:var(--mut);cursor:pointer;text-align:left;transition:color .3s}
-.pts li:first-child button{border-top:1px solid var(--line)}
-.pts i{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:14px;transition:background .3s,color .3s}
-.pts button[aria-selected=true]{color:var(--ink)}
-.pts button[aria-selected=true] i{background:var(--verde);border-color:var(--verde);color:#fff}
-.det p{color:var(--mut)}
-.det ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.det li{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:6px 14px}
-.det.fade-in{animation:fade .6s var(--ease)}
-@media(max-width:900px){.tour{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="pre" id="predio">
-  <div class="wrap">
-    <div class="head">
-      <h2 class="rv">Conheça o Milão por dentro</h2>
-      <p class="lead rv">2 dormitórios, sacada com churrasqueira e lazer na cobertura. Escolha um ponto para ver cada espaço.</p>
-    </div>
-    <div class="tour rv">
-      <div class="pic" id="t-pic"><img id="t-img" src="img/sm/terraco.webp" alt="Terraço na cobertura" loading="lazy" decoding="async"></div>
-      <div>
-        <ul class="pts" id="pts" role="tablist" aria-label="Espaços do prédio"></ul>
-        <div class="det" id="det" aria-live="polite"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-.apt .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(48px,6vw,80px)}
-.tipo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:560px}
-.tipo+.tipo{margin-top:24px}
-.tipo .foto{overflow:hidden;cursor:zoom-in}
-.tipo .foto img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
-.tipo .foto:hover img{transform:scale(1.04)}
-.tipo .txt{background:var(--cinza);padding:clamp(28px,4.5vw,64px);display:flex;flex-direction:column;justify-content:center}
-.tipo.inv .foto{order:2}
-.tipo .letra{font-weight:300;font-size:clamp(56px,6vw,84px);line-height:.9;letter-spacing:-.04em}
-.tipo h3{font-size:clamp(28px,3vw,42px);margin:18px 0 14px}
-.tipo .txt>p{color:var(--mut);max-width:40ch}
-.spec{display:flex;margin:32px 0 28px}
+.pre .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 40px;flex-wrap:wrap;margin-bottom:clamp(36px,4.5vw,56px)}
+.pre h2{max-width:21ch}
+.modo{position:relative;display:inline-flex;padding:5px;border-radius:999px;background:var(--cinza)}
+.modo .pill{position:absolute;top:5px;bottom:5px;left:0;border-radius:999px;background:var(--verde);transition:transform .55s var(--ease),width .55s var(--ease)}
+.modo button{position:relative;z-index:1;border:0;background:none;font:500 15px Archivo,sans-serif;color:var(--mut);padding:12px 22px;min-height:44px;border-radius:999px;cursor:pointer;transition:color .4s}
+.modo button[aria-selected=true]{color:#fff}
+.painel[hidden]{display:none}
+.painel.entra{animation:painel .7s var(--ease)}
+@keyframes painel{from{opacity:0;transform:translateY(18px)}}
+.exp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.stage{align-self:start;position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;background:#e6dfd4}
+.stage>img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 2.4s var(--ease)}
+.on .stage>img,.stage.on>img{transform:none}
+.hs{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid #fff;background:#ffffffe6;color:var(--ink);font:600 16px Archivo,sans-serif;cursor:pointer;box-shadow:0 6px 18px #0004;transition:transform .4s var(--ease),background .3s,color .3s;opacity:0;animation:hsIn .6s var(--ease) forwards;animation-play-state:paused}
+.on .hs{animation-play-state:running}
+@keyframes hsIn{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.hs::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid #ffffffb3;animation:ping 2.4s ease-out infinite;pointer-events:none}
+@keyframes ping{0%{transform:scale(.7);opacity:1}80%,100%{transform:scale(1.5);opacity:0}}
+.hs:hover{transform:scale(1.1)}
+.hs[aria-pressed=true]{background:var(--verde);color:#fff;transform:scale(1.14)}
+.hs[aria-pressed=true]::after{border-color:#072f1799}
+.side{display:flex;flex-direction:column;gap:14px}
+.shot{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:#e6dfd4;cursor:zoom-in}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s var(--ease),transform 1.2s var(--ease)}
+.shot img.out{opacity:0;transform:scale(1.05)}
+.side .cnt{font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums;margin-top:6px}
+.side h3{font-size:clamp(24px,2.4vw,32px)}
+.side .txt.fade-in{animation:fade .6s var(--ease)}
+.side .txt p{color:var(--mut)}
+.ok-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.ok-list li{display:flex;gap:10px;align-items:center}
+.ok-list li::before{content:"";flex:none;width:18px;height:18px;background:var(--verde);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/contain no-repeat}
+.navp{display:flex;gap:10px;margin-top:auto;padding-top:12px}
+.navp button{flex:1;min-height:50px;border-radius:999px;font:500 15px Archivo,sans-serif;cursor:pointer;transition:background .3s,color .3s}
+.navp .g{border:1px solid var(--ink);background:none;color:var(--ink)}
+.navp .g:hover{background:var(--ink);color:#fff}
+.navp .d{border:1px solid var(--verde);background:var(--verde);color:#fff}
+.navp .d:hover{background:#0b4122}
+.abas{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.abas button{min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid var(--ink);background:none;font:500 15px Archivo,sans-serif;color:var(--ink);cursor:pointer;transition:background .3s,color .3s}
+.abas button[aria-selected=true]{background:var(--ink);color:#fff}
+.pl{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.pl-img{position:relative;border-radius:28px;background:var(--cinza);height:clamp(400px,44vw,600px);overflow:hidden;cursor:zoom-in}
+.pl-img img{position:absolute;inset:clamp(16px,2.4vw,32px);width:calc(100% - 2*clamp(16px,2.4vw,32px));height:calc(100% - 2*clamp(16px,2.4vw,32px));object-fit:contain;transition:opacity .45s var(--ease),transform .9s var(--ease)}
+.pl-img img.out{opacity:0;transform:scale(.97)}
+.pl-txt{display:flex;flex-direction:column;justify-content:center}
+.pl-txt.fade-in{animation:fade .6s var(--ease)}
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--cinza);align-self:flex-start;margin-bottom:24px}
+.seg button{border:0;background:none;min-height:40px;padding:8px 18px;border-radius:999px;font:500 14px Archivo,sans-serif;color:var(--mut);cursor:pointer;transition:background .3s,color .3s}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 2px 8px #0000001a}
+.pl-txt h3{font-size:clamp(26px,2.8vw,38px);margin-bottom:12px}
+.pl-txt>p{color:var(--mut);max-width:40ch}
+.spec{display:flex;margin:28px 0 24px}
 .spec div{padding:0 clamp(14px,2vw,28px);border-left:1px solid var(--line)}
 .spec div:first-child{padding-left:0;border-left:0}
 .spec b{display:block;font-weight:400;font-size:20px}
 .spec span{font-size:14px;color:var(--mut)}
-.th{display:flex;gap:10px;margin-bottom:28px}
-.th button{width:76px;height:76px;padding:0;border:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:#ddd}
+.th{display:flex;gap:10px}
+.th button{width:76px;height:76px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#ddd}
 .th img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .th button:hover img{transform:scale(1.1)}
 .nota{font-size:13px;color:var(--mut);margin-top:20px}
-@media(max-width:860px){.tipo{grid-template-columns:minmax(0,1fr);min-height:0}.tipo .foto{aspect-ratio:4/3}.tipo.inv .foto{order:0}}
-@media(max-width:420px){.th button{width:62px;height:62px}.spec b{font-size:18px}}
+@media(max-width:900px){.exp,.pl{grid-template-columns:minmax(0,1fr)}.pl-img{height:clamp(320px,90vw,520px)}}
+@media(max-width:520px){.hs{width:38px;height:38px;margin:-19px 0 0 -19px;font-size:14px}.modo{width:100%}.modo button{flex:1;padding:12px 10px}.th button{width:62px;height:62px}.spec b{font-size:18px}}
 </style>
-<section class="apt" id="apartamentos">
+<section class="pre" id="predio">
   <div class="wrap">
     <div class="head">
-      <h2 class="rv">As plantas</h2>
-      <p class="lead rv">Duas plantas de 2 dormitórios, com sacada e churrasqueira. Cada apartamento tem uma vaga de garagem.</p>
+      <h2 class="rv">Conheça o Milão por dentro: 63 m² com 2 dormitórios e sacada com churrasqueira</h2>
+      <div class="modo rv" role="tablist" aria-label="Modo de visualização" id="modo"><span class="pill" id="pill" aria-hidden="true"></span><button role="tab" aria-selected="true" aria-controls="m-0" data-m="0">Explorar o prédio</button><button role="tab" aria-selected="false" aria-controls="m-1" data-m="1">Ver plantas</button></div>
     </div>
-    <div id="tipos"></div>
-    <p class="nota">Imagens ilustrativas. Metragens da planta, com as medidas finais no registro da incorporação. <button class="link" data-full="img/planta-tipo.webp" data-cap="Pavimento tipo: 8 apartamentos por andar e 2 elevadores" style="font-size:13px">Ver planta do andar</button></p>
+    <div class="painel" id="m-0" role="tabpanel">
+      <div class="exp rv">
+        <div class="stage" id="stage"><img src="img/sm/vista-superior.webp" srcset="img/sm/vista-superior.webp 800w, img/vista-superior.webp 1600w" sizes="(max-width:900px) 100vw, 58vw" alt="Vista do Residencial Milão com a cobertura à mostra" loading="lazy" decoding="async"></div>
+        <div class="side">
+          <div class="shot" id="x-shot"><img id="x-img" src="img/sm/terraco.webp" alt="" loading="lazy" decoding="async"></div>
+          <span class="cnt" id="x-n" aria-live="polite">Ponto 1 de 6</span>
+          <div class="txt" id="x-txt"></div>
+          <div class="navp"><button class="g" id="x-prev" type="button">Anterior</button><button class="d" id="x-next" type="button">Próximo ponto</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="painel" id="m-1" role="tabpanel" hidden>
+      <div class="abas" role="tablist" aria-label="Plantas" id="abas"><button role="tab" aria-selected="true" data-a="0">Apartamento</button><button role="tab" aria-selected="false" data-a="1">Andar tipo</button><button role="tab" aria-selected="false" data-a="2">Terraço</button></div>
+      <div class="pl">
+        <div class="pl-img" id="pl-box"><img id="pl-img" src="img/planta-a.webp" alt="Planta do apartamento Tipo A" loading="lazy" decoding="async"></div>
+        <div class="pl-txt" id="pl-txt"></div>
+      </div>
+      <p class="nota">Imagens ilustrativas. Metragens da planta, com as medidas finais no registro da incorporação.</p>
+    </div>
   </div>
 </section>
 
 <style>
-.laz{padding-top:0}
-.laz .head{text-align:center;margin-bottom:clamp(40px,5vw,64px)}
-.laz h2{max-width:22ch;margin:0 auto}
-.laz .head p{margin:16px auto 0}
-.acc{display:flex;gap:16px;height:clamp(380px,34vw,460px)}
-.acc button{position:relative;flex:1;border:0;padding:0;border-radius:28px;overflow:hidden;cursor:pointer;background:#ccc;transition:flex .8s var(--ease)}
-.acc button.on{flex:3.4}
-.acc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
-.acc button.on img{transform:scale(1.03)}
-.acc span{position:absolute;top:14px;left:14px;right:14px;width:max-content;max-width:calc(100% - 28px);padding:12px 22px;border-radius:999px;background:#ffffff2e;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:500 15px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
-.laz .obs{text-align:center;color:var(--mut);margin:32px auto 0;max-width:52ch;font-size:15px}
-@media(max-width:760px){.acc{flex-direction:column;height:auto}.acc button{flex:none;height:84px;transition:height .7s var(--ease)}.acc button.on{flex:none;height:340px}}
+.laz{background:var(--cinza)}
+.laz .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(36px,4.5vw,56px)}
+.laz h2{max-width:20ch}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(190px,17vw,240px);grid-auto-flow:dense;gap:16px}
+.bx{grid-column:span var(--c);grid-row:span var(--r);position:relative;border:0;padding:0;border-radius:24px;overflow:hidden;cursor:zoom-in;text-align:left;color:#fff;background:#cfc6b8;font:inherit;opacity:0;transform:translateY(36px) scale(.97);transition:opacity 1s var(--ease) var(--d,0s),transform 1s var(--ease) var(--d,0s)}
+.bento.on .bx{opacity:1;transform:none}
+.bx img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%);transition:transform 1.6s var(--ease)}
+.bx::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 35%,#000000a6 100%);transition:opacity .5s}
+.bx:hover img,.bx:focus-visible img{transform:scale(1.07)}
+.bx .cap{position:absolute;left:22px;right:22px;bottom:20px;z-index:2;display:flex;flex-direction:column;transition:transform .6s var(--ease)}
+.bx:hover .cap{transform:translateY(-4px)}
+.bx .hora{font:italic 400 clamp(36px,3.6vw,52px)/1 var(--ser);text-shadow:0 2px 14px #0006}
+.bx.g .hora{font-size:clamp(60px,7vw,96px)}
+.bx strong{font-weight:500;font-size:19px;margin-top:6px}
+.bx small{font-size:14px;color:#ffffffd9;line-height:1.4}
+.laz .obs{color:var(--mut);margin-top:28px;font-size:15px}
+@media(max-width:760px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px;gap:12px}.bx{border-radius:18px}.bx .cap{left:16px;right:16px;bottom:14px}.bx.p small{display:none}.bx .hora{font-size:34px}.bx.g .hora{font-size:56px}.bx strong{font-size:16px}}
 </style>
 <section class="laz" id="lazer">
   <div class="wrap">
@@ -284,83 +287,79 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
       <h2 class="rv">Um dia no Milão, do treino cedo ao jantar com os amigos</h2>
       <p class="lead rv">Seis espaços de lazer no próprio prédio, sem precisar sair de casa.</p>
     </div>
-    <div class="acc rv" id="acc"></div>
+    <div class="bento rv" id="bento"></div>
     <p class="obs rv">Sem piscina, por escolha: menos manutenção e um condomínio mais leve. <button class="link" data-full="img/planta-cobertura.webp" data-cap="Planta da cobertura" style="font-size:15px">Ver planta da cobertura</button></p>
   </div>
 </section>
 
 <style>
-.compra{background:var(--cinza)}
-.compra .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,6vw,96px);margin-bottom:clamp(64px,8vw,112px)}
-.lista{list-style:none;margin:0;padding:0}
-.lista li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;padding:24px 0;border-top:1px solid var(--line)}
-.lista li:last-child{border-bottom:1px solid var(--line)}
-.lista b{font-weight:500;font-size:18px}
-.lista span{color:var(--mut)}
-.juros{margin-top:24px;font-size:15px;color:var(--mut);background:#fff;border-radius:16px;padding:18px 20px}
-.juros b{color:var(--ink);font-weight:500}
-.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
-.sim h3{font-size:clamp(28px,3vw,40px);margin-bottom:36px}
-.field{margin-bottom:22px}
+.compra .head{margin-bottom:clamp(36px,4.5vw,56px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.step{border:1px solid var(--line);border-radius:24px;padding:clamp(24px,2.6vw,32px);display:flex;flex-direction:column;gap:10px;transition:border-color .4s,transform .6s var(--ease),box-shadow .6s var(--ease)}
+.step:hover{border-color:#16201a40;transform:translateY(-4px);box-shadow:0 24px 50px -30px #16201a55}
+.step i{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--verde);color:#fff;font:500 16px Archivo,sans-serif;font-style:normal;margin-bottom:8px}
+.step b{font-weight:500;font-size:19px}
+.step span{color:var(--mut)}
+.steps .step:nth-child(2){transition-delay:.08s}.steps .step:nth-child(3){transition-delay:.16s}
+.juros{margin-top:16px;background:var(--cinza);border-radius:24px;padding:clamp(22px,2.6vw,30px);display:grid;gap:6px}
+.juros b{font-weight:500;font-size:17px}
+.juros span{color:var(--mut)}
+.sim{margin-top:clamp(48px,6vw,80px);border:1px solid #16201a33;border-radius:32px;padding:clamp(24px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sim h3{font-size:clamp(28px,3vw,40px);margin-bottom:28px}
 .field label{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:4px}
-.field output{font-variant-numeric:tabular-nums;font-weight:500}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:40px;background:transparent;cursor:pointer}
+.field output{font-variant-numeric:tabular-nums;font-weight:500;font-size:18px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer}
 input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--ink) var(--p,50%),#16201a26 var(--p,50%))}
 input[type=range]::-moz-range-track{height:2px;background:#16201a26}
 input[type=range]::-moz-range-progress{height:2px;background:var(--ink)}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--ink);margin-top:-10px;transition:transform .2s}
-input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:2px solid var(--ink)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid var(--ink);margin-top:-11px;transition:transform .2s}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid var(--ink)}
 input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
-.res{background:#fff;border-radius:28px;padding:clamp(28px,4vw,52px)}
+.sim .marcas{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:-6px}
+.sim .chk2{display:flex;gap:10px;align-items:center;margin-top:22px;min-height:44px;font-size:15px;cursor:pointer}
+.sim .chk2 input{width:20px;height:20px;accent-color:var(--verde)}
+.res{background:var(--cinza);border-radius:24px;padding:clamp(24px,3.4vw,40px)}
 .res .k{font-size:14px;color:var(--mut)}
-.big{font-weight:300;font-size:clamp(54px,6.4vw,88px);letter-spacing:-.045em;line-height:1;margin:8px 0 28px;font-variant-numeric:tabular-nums}
-.duo{display:flex;border-top:1px solid var(--line);padding-top:22px;margin-bottom:22px}
-.duo div{flex:1;padding-left:20px;border-left:1px solid var(--line)}
-.duo div:first-child{padding-left:0;border-left:0}
-.duo b{display:block;font-weight:400;font-size:20px;font-variant-numeric:tabular-nums}
-.cmp{font-size:15px;color:var(--mut);margin-bottom:24px}
-.cmp b{color:var(--ink);font-weight:500}
-.disc{font-size:12px;color:var(--mut);line-height:1.5;margin-top:22px}
-@media(max-width:900px){.compra .top,.sim{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.lista li{grid-template-columns:minmax(0,1fr);gap:4px}}
+.big{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em;font-weight:300;font-size:clamp(30px,3.1vw,44px);letter-spacing:-.04em;line-height:1.05;margin:8px 0 14px;font-variant-numeric:tabular-nums}
+.big span{white-space:nowrap}.big .a{font-size:.5em;letter-spacing:0;color:var(--mut)}.big [hidden]{display:none}
+.res .ent{font-size:16px;border-top:1px solid var(--line);padding-top:16px}
+.res .ent b{font-weight:500;font-variant-numeric:tabular-nums}
+.cmp{font-size:14px;color:var(--mut);margin:10px 0 22px;min-height:1.6em}
+.disc{font-size:12px;color:var(--mut);line-height:1.5;margin-top:18px}
+.caixa{display:flex;gap:14px;align-items:center;margin-top:28px;color:var(--mut);font-size:15px}
+.caixa svg{flex:none;color:var(--verde)}
+@media(max-width:900px){.steps,.sim{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="compra" id="comprar">
   <div class="wrap">
-    <div class="top">
-      <h2 class="rv">Sair do aluguel em 3 passos</h2>
-      <div class="rv">
-        <ul class="lista">
-          <li><b>1. Simule sua renda</b><span>Com a renda familiar, o corretor confirma se você financia pelo Minha Casa Minha Vida.</span></li>
-          <li><b>2. Use o FGTS e parcele a entrada</b><span>O FGTS compõe a entrada, e o restante pode ser parcelado direto com a Erechim.</span></li>
-          <li><b>3. Financie pela Caixa</b><span>O saldo é financiado pela Caixa em até 35 anos. O banco acompanha a obra do início à entrega.</span></li>
-        </ul>
-        <p class="juros"><b>Juros de obra:</b> durante a construção, você paga ao banco uma parcela menor, referente à parte já liberada para a obra. A parcela do financiamento começa depois da entrega.</p>
-      </div>
+    <div class="head"><h2 class="rv">Sair do aluguel em 3 passos</h2></div>
+    <div class="steps">
+      <div class="step rv"><i>1</i><b>Simule sua renda</b><span>Com a renda familiar, o consultor confirma se você financia pelo Minha Casa Minha Vida.</span></div>
+      <div class="step rv"><i>2</i><b>Use o FGTS e parcele a entrada</b><span>O FGTS entra na entrada, e o restante pode ser parcelado direto com a Erechim durante a obra.</span></div>
+      <div class="step rv"><i>3</i><b>Financie pela Caixa</b><span>O saldo é financiado pela Caixa em até 35 anos, com acompanhamento do correspondente bancário.</span></div>
     </div>
-    <div class="sim" id="simulador">
-      <div class="rv">
-        <h3>Simule a parcela</h3>
-        <div class="field"><label for="s-valor">Valor do apartamento <output id="o-valor"></output></label><input type="range" id="s-valor" min="380000" max="430000" step="5000" value="400000"></div>
-        <div class="field"><label for="s-entrada">Entrada <output id="o-entrada"></output></label><input type="range" id="s-entrada" min="20" max="50" step="5" value="20"></div>
-        <div class="field"><label for="s-fgts">FGTS na entrada <output id="o-fgts"></output></label><input type="range" id="s-fgts" min="0" max="60000" step="2500" value="0"></div>
-        <div class="field"><label for="s-aluguel">Seu aluguel hoje <output id="o-aluguel"></output></label><input type="range" id="s-aluguel" min="1000" max="4000" step="100" value="2200"></div>
+    <div class="juros rv"><b>O que são os juros de obra</b><span>Durante a construção, você paga ao banco uma parcela menor, referente à parte já liberada para a obra. A parcela do financiamento começa depois da entrega.</span></div>
+    <div class="sim rv" id="simulador">
+      <div>
+        <h3>Simule sua parcela</h3>
+        <div class="field"><label for="s-renda">Renda familiar mensal <output id="o-renda"></output></label><input type="range" id="s-renda" min="4000" max="15000" step="250" value="9000"><div class="marcas" aria-hidden="true"><span>R$ 4 mil</span><span>R$ 15 mil</span></div></div>
+        <label class="chk2"><input type="checkbox" id="s-fgts"> Tenho saldo de FGTS</label>
       </div>
-      <div class="res rv" aria-live="polite">
-        <p class="k">Parcela estimada</p>
-        <p class="big" id="r-parcela">R$ 0</p>
-        <div class="duo">
-          <div><span class="k">Renda sugerida</span><b id="r-renda"></b></div>
-          <div><span class="k">Entrada sem FGTS</span><b id="r-bolso"></b></div>
-        </div>
+      <div class="res" aria-live="polite">
+        <span class="k">Parcela estimada</span>
+        <p class="big"><span id="r-p1">R$ 0</span><span class="a" id="r-a">a</span><span id="r-p2">R$ 0</span></p>
+        <p class="ent" id="r-ent"></p>
         <p class="cmp" id="cmp"></p>
-        <a class="btn escuro wa" href="#contato" data-evento="whatsapp_simulador" id="simwa">Enviar ao corretor<i>&#8599;</i></a>
-        <p class="disc">Simulação ilustrativa: Price, 10% ao ano, 420 meses, parcela em até 30% da renda. Sem seguros, ITBI e registro. Sujeita à análise de crédito.</p>
+        <a class="btn escuro wa" href="#contato" data-evento="whatsapp_simulador" id="simwa">Confirmar com um consultor<i>&#8599;</i></a>
+        <p class="disc">Simulação ilustrativa para apartamentos de R$ 380 mil a R$ 430 mil: Price, 10% ao ano, 420 meses, parcela em até 30% da renda e até 80% financiado. No Minha Casa Minha Vida a taxa pode ser menor. Sem seguros, ITBI e registro. Sujeita à análise de crédito.</p>
       </div>
     </div>
+    <p class="caixa rv"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v9h14v-9M9 19v-5h6v5"/></svg>Financiamento pela Caixa, com Minha Casa Minha Vida. A Caixa acompanha a obra do início à entrega.</p>
   </div>
 </section>
 
 <style>
+.loc{background:var(--cinza)}
 .loc .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(32px,6vw,88px);align-items:start}
 .loc h2{max-width:16ch}
 .loc .addr{margin:20px 0 28px;color:var(--mut);font-size:17px}
@@ -373,7 +372,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 .dist b{font-weight:500;white-space:nowrap;text-align:right}
 .dist b small{font-weight:400}
 .loc .nota2{font-size:12.5px;color:var(--mut);margin:-14px 0 28px}
-.mapa{border-radius:28px;overflow:hidden;position:relative;height:clamp(460px,52vw,720px);background:#f2efe9;z-index:0}
+.mapa{border-radius:28px;overflow:hidden;position:relative;height:clamp(460px,52vw,720px);background:#f2efe9;z-index:0;box-shadow:0 30px 60px -40px #16201a66}
 .mapa .leaflet-container{background:#f2efe9;font-family:Archivo,sans-serif}
 .mk{position:relative;width:30px;height:30px;transform:translate(-15px,-15px)}
 .mk span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--verde);color:#fff;font:600 13px Archivo,sans-serif;border:2px solid #fff;box-shadow:0 4px 12px #0004;transition:transform .3s var(--ease)}
@@ -473,58 +472,59 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 </section>
 
 <style>
-.faq h2{position:sticky;top:100px;align-self:start}
-.faq .grid{align-items:start}
-.faq .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(32px,6vw,96px)}
+.faq .wrap{max-width:880px}
+.faq h2{margin-bottom:clamp(28px,3.5vw,44px)}
 details{border-bottom:1px solid var(--line)}
 details:first-child{border-top:1px solid var(--line)}
-summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;font-size:18px;cursor:pointer}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;font-size:18px;cursor:pointer;transition:color .3s}
+summary:hover{color:var(--verde)}
 summary::-webkit-details-marker{display:none}
-summary i{flex:none;font-style:normal;font-size:24px;font-weight:300;transition:transform .4s var(--ease)}
-details[open] summary i{transform:rotate(45deg)}
-details p{padding:0 0 24px;color:var(--mut);max-width:56ch}
-@media(max-width:860px){.faq .grid{grid-template-columns:minmax(0,1fr)}}
+summary i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);font-style:normal;font-size:20px;font-weight:300;transition:transform .5s var(--ease),background .3s,color .3s,border-color .3s}
+details[open] summary i{transform:rotate(45deg);background:var(--verde);border-color:var(--verde);color:#fff}
+details .resp{overflow:hidden}
+details p{padding:0 0 24px;color:var(--mut);max-width:62ch}
 </style>
-<section class="faq" aria-label="Dúvidas frequentes">
-  <div class="wrap grid">
-    <h2 class="rv">Dúvidas</h2>
+<section class="faq" aria-label="Perguntas frequentes">
+  <div class="wrap">
+    <h2 class="rv">Perguntas frequentes</h2>
     <div class="rv" id="faqs"></div>
   </div>
 </section>
 
 <style>
-.ct{background:var(--areia)}
+.ct{background:var(--verde);color:#fff}
 .ct .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,96px);align-items:center}
 .ct h2{font-size:clamp(38px,5vw,64px)}
-.ct .sub{font-size:18px;color:var(--mut);margin-top:18px;max-width:38ch}
+.ct .sub{font-size:18px;color:#ffffffb3;margin-top:18px;max-width:38ch}
 .passos{list-style:none;margin:40px 0;padding:0;counter-reset:p}
-.passos li{counter-increment:p;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;padding:16px 0;border-top:1px solid #16201a26}
-.passos li:last-child{border-bottom:1px solid #16201a26}
-.passos li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);font-size:16px}
+.passos li{counter-increment:p;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:start;padding:16px 0;border-top:1px solid #ffffff26}
+.passos li:last-child{border-bottom:1px solid #ffffff26}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff80;font-size:16px}
 .passos b{display:block;font-weight:500}
-.passos span{color:var(--mut);font-size:15px}
+.passos span{color:#ffffffa6;font-size:15px}
 .direto{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px}
 .direto a{text-decoration:none}
-.direto small{display:block;color:var(--mut);font-size:13px}
+.direto small{display:block;color:#ffffffa6;font-size:13px}
 .direto b{font-weight:500;font-size:17px}
-.fcard{background:var(--verde);color:#fff;border-radius:28px;padding:clamp(28px,4vw,52px);box-shadow:0 40px 80px -30px #072f1773;position:relative;overflow:hidden}
-.fcard::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:#ffffff0d}
+.fcard{background:#fff;color:var(--ink);border-radius:28px;padding:clamp(28px,4vw,52px);box-shadow:0 40px 80px -30px #0000008c;position:relative;overflow:hidden;text-shadow:none}
+.fcard::before{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:#072f170a}
 .fcard h3{font-size:clamp(26px,2.8vw,36px);position:relative}
-.fcard>p{color:#ffffffb3;margin:8px 0 28px;position:relative}
+.fcard>p{color:var(--mut);margin:8px 0 28px;position:relative}
 form{display:grid;gap:14px;position:relative}
-.f label{display:block;font-size:14px;color:#ffffffcc;margin-bottom:6px}
-.f input,.f select{width:100%;font:16px Archivo,sans-serif;padding:14px 16px;border:1px solid transparent;border-radius:14px;background:#fff;color:var(--ink);min-height:52px;transition:border-color .2s,box-shadow .2s}
-.f input:focus,.f select:focus{outline:0;box-shadow:0 0 0 3px #ffffff80}
+.f label{display:block;font-size:14px;font-weight:500;color:var(--ink);margin-bottom:6px}
+.f input,.f select{width:100%;font:16px Archivo,sans-serif;padding:14px 16px;border:1px solid #16201a33;border-radius:14px;background:#fff;color:var(--ink);min-height:52px;transition:border-color .2s,box-shadow .2s}
+.f input:focus,.f select:focus{outline:0;border-color:var(--verde);box-shadow:0 0 0 3px #072f1726}
 .f input[aria-invalid=true]{border-color:#ff8a8a;box-shadow:0 0 0 3px #ff8a8a55}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-form .btn{justify-content:space-between;margin-top:8px;background:#fff;color:var(--verde);min-height:58px;font-size:16px}
-form .btn i{background:var(--verde);color:#fff}
-.priv{font-size:12.5px;color:#ffffffb3}
+form .btn{justify-content:space-between;margin-top:8px;background:var(--verde);color:#fff;min-height:58px;font-size:16px}
+form .btn:hover{background:#0b4122}
+form .btn i{background:#fff;color:var(--verde)}
+.priv{font-size:12.5px;color:var(--mut)}
 .chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer;padding:6px 0;min-height:44px}
-.chk input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#fff}
+.chk input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--verde)}
 .chk.priv input{width:18px;height:18px}
-.chk.bad{color:#ffb4b4}
-.ok{display:none;font-size:15px;background:#ffffff1a;border-radius:12px;padding:12px 14px}
+.chk.bad{color:var(--vinho)}
+.ok{display:none;font-size:15px;background:var(--cinza);border-radius:12px;padding:12px 14px}
 .ok.on{display:block;animation:fade .6s}
 @media(max-width:900px){.ct .grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
@@ -545,8 +545,6 @@ form .btn i{background:var(--verde);color:#fff}
       </div>
     </div>
     <div class="fcard rv">
-      <h3>Receba a tabela antes da abertura das vendas</h3>
-      <p>Sem compromisso, pelo WhatsApp.</p>
       <form id="form" novalidate>
         <div class="f"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" placeholder="Nome e sobrenome" required></div>
         <div class="two">
@@ -564,7 +562,7 @@ form .btn i{background:var(--verde);color:#fff}
 </section>
 
 <style>
-footer{background:var(--verde);color:#f2eee7b3;padding:44px 0 24px;font-size:14px}
+footer{background:#03170a;color:#f2eee7b3;padding:44px 0 24px;font-size:14px}
 footer .row{display:flex;justify-content:space-between;align-items:center;gap:24px 40px;flex-wrap:wrap}
 footer .marca img{height:38px;width:auto}
 footer nav{display:flex;gap:0 28px;flex-wrap:wrap}
@@ -594,11 +592,11 @@ footer .cred a{color:var(--off);text-decoration:underline;text-underline-offset:
   <div class="wrap">
     <div class="row">
       <a class="marca" href="#topo" aria-label="Residencial Milão, voltar ao início"><img src="img/milao-logo-claro.webp" alt="Residencial Milão" width="760" height="164"></a>
-      <nav aria-label="Rodapé"><a class="wa ico" href="#" data-evento="whatsapp_rodape" aria-label="WhatsApp (54) 99674-2603" title="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.4h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5c0-5.2 4.23-9.42 9.43-9.42 2.52 0 4.88.98 6.66 2.76a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.42-9.44 9.42m8.02-17.44A11.27 11.27 0 0 0 12.05.64C5.8.64.71 5.73.71 11.98c0 2 .52 3.95 1.52 5.66L.62 23.36l5.86-1.54a11.3 11.3 0 0 0 5.57 1.42h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.33-8.02"/></svg></a><a class="ico" href="https://instagram.com/erechimengenharia" target="_blank" rel="noopener" aria-label="Instagram da Erechim Engenharia" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="#privacidade">Privacidade</a></nav>
+      <nav aria-label="Rodapé"><a class="wa ico" href="#" data-evento="whatsapp_rodape" aria-label="WhatsApp (54) 99674-2603" title="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.4h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5c0-5.2 4.23-9.42 9.43-9.42 2.52 0 4.88.98 6.66 2.76a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.42-9.44 9.42m8.02-17.44A11.27 11.27 0 0 0 12.05.64C5.8.64.71 5.73.71 11.98c0 2 .52 3.95 1.52 5.66L.62 23.36l5.86-1.54a11.3 11.3 0 0 0 5.57 1.42h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.33-8.02"/></svg></a><a class="ico" href="https://instagram.com/erechimengenharia" target="_blank" rel="noopener" aria-label="Instagram da Erechim Engenharia" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a><a href="#privacidade">Política de privacidade</a><a href="https://erechimengenharia.com.br" target="_blank" rel="noopener">Site da Erechim Engenharia</a></nav>
       <a class="real" href="https://erechimengenharia.com.br" target="_blank" rel="noopener"><span>Realização</span><img src="img/erechim-mono.svg" alt="Erechim Engenharia" width="708" height="167"></a>
     </div>
     <div class="base">
-      <p>Imagens e plantas ilustrativas. Registro da incorporação previsto para dezembro de 2026. Preço sujeito a alteração até o lançamento e financiamento sujeito à análise de crédito.</p>
+      <p>Imagens e plantas ilustrativas. Medidas, acabamentos e paisagismo podem sofrer ajustes no projeto final. Registro da incorporação previsto para dezembro de 2026. Preço sujeito a alteração até o lançamento e financiamento sujeito à análise de crédito.</p>
       <span>© 2026 Erechim Engenharia</span>
       <span class="cred">Feito por humanos, com uma pitada de IA: <a href="https://wsete.com.br" target="_blank" rel="noopener">WSete</a></span>
     </div>
@@ -630,65 +628,88 @@ $$('a.wa').forEach(a => { a.href = waLink('Olá! Vi o site do Residencial Milão
   else { setTimeout(abrir, 2000); it.addEventListener('click', abrir); }
 }
 
-// Galeria em arcos
-const arcs = [
-  ['fachada-superior', 'Fachada', 'Tijolinho aparente e varandas em todos os andares.'],
-  ['vista-superior', 'Vista aérea', 'Cinco andares de apartamentos e o terraço na cobertura.'],
-  ['terraco', 'Terraço', 'O salão de festas se abre para o terraço.'],
-  ['lounge', 'Lounge', 'Área aberta na cobertura, com vista do bairro.'],
-  ['fundos', 'Fachada de fundos', 'Sacadas voltadas para os fundos do terreno.'],
-  ['fachada-noite', 'À noite', 'Fachada iluminada e entrada com paisagismo.']
-];
-$('#arcs').innerHTML = arcs.map(([f, t]) => `<figure class="arc"><div class="ph"><img src="img/sm/${f}.webp" alt="${t}" loading="lazy" decoding="async"></div></figure>`).join('');
-
-// Tipos de apartamento
-const tipos = [
-  { l: 'A', t: 'Frente e fundos', d: 'Finais 01, 02, 07 e 08. Sala ampla, dois dormitórios e sacada de 5,28 m².', a: '63,00 m²', s: 'a-sala', th: [['a-sala','Cozinha e sala'],['a-dorm','Dormitório'],['a-sacada','Sacada'],['planta-a','Planta Tipo A']], p: 'planta-a' },
-  { l: 'B', t: 'Lateral', d: 'Finais 03, 04, 05 e 06. Dormitório de casal maior, com 13,97 m².', a: '63,65 m²', s: 'b-sala', th: [['b-sala','Cozinha e sala'],['b-bwc','Banheiro'],['b-sacada','Sacada'],['planta-b','Planta Tipo B']], p: 'planta-b', inv: true }
-];
-$('#tipos').innerHTML = tipos.map(x => `<article class="tipo rv${x.inv ? ' inv' : ''}">
-  <div class="foto" data-full="img/${x.s}.webp" data-cap="Tipo ${x.l}, cozinha e sala"><img src="img/sm/${x.s}.webp" srcset="img/sm/${x.s}.webp 800w, img/${x.s}.webp 1400w" sizes="(max-width:860px) 100vw, 50vw" alt="Cozinha e sala do apartamento Tipo ${x.l}" loading="lazy" decoding="async"></div>
-  <div class="txt"><span class="letra">${x.l}</span><h3>${x.t}</h3><p>${x.d}</p>
-  <div class="spec"><div><b>${x.a}</b><span>na planta</span></div><div><b>2</b><span>dormitórios</span></div><div><b>1</b><span>vaga</span></div></div>
-  <div class="th">${x.th.map(([f, c]) => `<button data-full="img/${f}.webp" data-cap="Tipo ${x.l}, ${c.toLowerCase()}" aria-label="Ampliar: ${c}"><img src="img/xs/${f}.webp" alt="${c}" loading="lazy" decoding="async"></button>`).join('')}</div>
-  <div><button class="link" data-full="img/${x.p}.webp" data-cap="Planta do apartamento Tipo ${x.l}">Ver planta &#8599;</button></div></div>
-</article>`).join('');
-
-// Tour pelo prédio
+// O prédio: explorar com pontos clicáveis
 const pontos = [
-  ['terraco', 'Terraço na cobertura', 'Um terraço de uso comum no último andar, para receber amigos e ver a cidade do alto.', ['Lounge', 'Espaço gourmet', 'Salão de festas']],
-  ['a-sala', 'Sala e cozinha integradas', 'Ambientes integrados que cabem sofá, mesa de jantar e uma cozinha completa.', ['Sala para estar e jantar', 'Cozinha integrada', 'Até 21,80 m²']],
-  ['a-dorm2', 'Dois dormitórios', 'Dois quartos, com espaço para cama de casal e para um escritório ou quarto de criança.', ['Dormitório de casal', 'Segundo quarto', 'Banheiro social']],
-  ['a-sacada', 'Sacada com churrasqueira', 'A sacada já vem com churrasqueira, para o almoço de domingo sem sair do apartamento.', ['Churrasqueira', 'Até 5,28 m²']],
-  ['lavanderia', 'Lavanderia separada', 'Área de serviço fechada, separada da cozinha.', ['Espaço para máquina', 'Tanque']],
-  ['fachada-2', 'Garagem e elevadores', 'Uma vaga por apartamento, já definida na compra, e dois elevadores.', ['1 vaga por apartamento', '2 elevadores']]
+  { f: 'terraco', t: 'Terraço na cobertura', x: 41, y: 31, p: 'Um terraço de uso comum no último andar, para receber amigos e ver a cidade do alto.', i: ['Lounge', 'Espaço gourmet', 'Salão de festas'] },
+  { f: 'a-sala', t: 'Sala e cozinha integradas', x: 36, y: 44, p: 'Ambientes integrados que cabem sofá, mesa de jantar e uma cozinha completa.', i: ['Sala para estar e jantar', 'Cozinha integrada', 'Até 21,80 m²'] },
+  { f: 'a-dorm2', t: 'Dois dormitórios', x: 59, y: 41, p: 'Dois quartos, com espaço para cama de casal e para um escritório ou quarto de criança.', i: ['Dormitório de casal', 'Segundo quarto', 'Banheiro social'] },
+  { f: 'a-sacada', t: 'Sacada com churrasqueira', x: 29, y: 58, p: 'A sacada já vem com churrasqueira, para o almoço de domingo sem sair do apartamento.', i: ['Churrasqueira', 'Até 5,28 m²', 'Em todos os apartamentos'] },
+  { f: 'lavanderia', t: 'Lavanderia separada', x: 79, y: 47, p: 'Área de serviço fechada, separada da cozinha.', i: ['Espaço para máquina', 'Tanque', 'Ventilação natural'] },
+  { f: 'fachada-2', t: 'Garagem e elevadores', x: 24, y: 88, p: 'Uma vaga por apartamento, já definida na compra, e dois elevadores.', i: ['1 vaga por apartamento', '2 elevadores', '40 apartamentos em 5 andares'] }
 ];
+const stage = $('#stage');
+stage.insertAdjacentHTML('beforeend', pontos.map((p, k) => `<button class="hs" type="button" style="left:${p.x}%;top:${p.y}%;animation-delay:${.5 + k * .1}s" data-i="${k}" aria-label="Ponto ${k + 1}: ${p.t}" aria-pressed="${k === 0}">${k + 1}</button>`).join(''));
 let pAt = 0;
-$('#pts').innerHTML = pontos.map((p, i) => `<li><button role="tab" aria-selected="${i === 0}" data-i="${i}"><i>${i + 1}</i>${p[1]}</button></li>`).join('');
-const showP = i => {
-  pAt = (i + pontos.length) % pontos.length; const p = pontos[pAt], img = $('#t-img');
-  $$('#pts button').forEach((b, k) => b.setAttribute('aria-selected', k === pAt));
+const showP = (k, user) => {
+  pAt = (k + pontos.length) % pontos.length; const p = pontos[pAt], img = $('#x-img');
+  $$('.hs').forEach((b, j) => b.setAttribute('aria-pressed', j === pAt));
   img.classList.add('out');
-  setTimeout(() => { img.src = `img/sm/${p[0]}.webp`; img.alt = p[1]; img.onload = () => img.classList.remove('out'); if (img.complete) img.classList.remove('out'); }, reduce ? 0 : 250);
-  $('#t-pic').dataset.full = `img/${p[0]}.webp`; $('#t-pic').dataset.cap = p[1];
-  const d = $('#det'); d.classList.remove('fade-in'); void d.offsetWidth; d.classList.add('fade-in');
-  d.innerHTML = `<p>${p[2]}</p><ul>${p[3].map(x => `<li>${x}</li>`).join('')}</ul>`;
-  track('tour_ponto', { ponto: p[1] });
+  setTimeout(() => { img.src = `img/sm/${p.f}.webp`; img.alt = p.t; const done = () => img.classList.remove('out'); img.onload = done; if (img.complete) done(); }, reduce ? 0 : 220);
+  $('#x-shot').dataset.full = `img/${p.f}.webp`; $('#x-shot').dataset.cap = p.t;
+  $('#x-n').textContent = `Ponto ${pAt + 1} de ${pontos.length}`;
+  const d = $('#x-txt'); d.classList.remove('fade-in'); void d.offsetWidth; d.classList.add('fade-in');
+  d.innerHTML = `<h3>${p.t}</h3><p>${p.p}</p><ul class="ok-list">${p.i.map(x => `<li>${x}</li>`).join('')}</ul>`;
+  if (user) track('tour_ponto', { ponto: p.t });
 };
-$$('#pts button').forEach(b => b.addEventListener('click', () => showP(+b.dataset.i)));
-$('#pts').addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); showP(pAt + 1); $$('#pts button')[pAt].focus(); } if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); showP(pAt - 1); $$('#pts button')[pAt].focus(); } });
+$$('.hs').forEach(b => b.addEventListener('click', () => showP(+b.dataset.i, true)));
+$('#x-prev').addEventListener('click', () => showP(pAt - 1, true));
+$('#x-next').addEventListener('click', () => showP(pAt + 1, true));
+stage.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); showP(pAt + 1, true); $$('.hs')[pAt].focus(); } if (e.key === 'ArrowLeft') { e.preventDefault(); showP(pAt - 1, true); $$('.hs')[pAt].focus(); } });
 showP(0);
+new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { stage.classList.add('on'); o.disconnect(); } }), { threshold: .3 }).observe(stage);
 
-// Lazer em cartões que se expandem
-const lazer = [['academia','7h · Academia'],['lounge','12h · Lounge na cobertura'],['playground','17h · Playground e jogos'],['terraco','19h · Terraço'],['gourmet','20h · Espaço gourmet'],['salao','Sábado · Salão de festas']];
-$('#acc').innerHTML = lazer.map(([f, c], i) => `<button class="${i === 2 ? 'on' : ''}" data-img="img/${f}.webp" data-c="${c}" aria-label="${c}"><img src="img/sm/${f}.webp" srcset="img/sm/${f}.webp 800w, img/${f}.webp 1400w" sizes="(max-width:760px) 100vw, 55vw" alt="${c}" loading="lazy" decoding="async"><span>${c}</span></button>`).join('');
-const accB = $$('#acc button');
-const setAcc = b => accB.forEach(x => x.classList.toggle('on', x === b));
-accB.forEach(b => {
-  b.addEventListener('mouseenter', () => matchMedia('(hover:hover)').matches && setAcc(b));
-  b.addEventListener('focus', () => setAcc(b));
-  b.addEventListener('click', () => { if (b.classList.contains('on')) openLb(b.dataset.img, b.dataset.c); else setAcc(b); });
-});
+// O prédio: alternar entre explorar e plantas
+const modoBtns = $$('#modo button'), pill = $('#pill');
+const movePill = () => { const b = modoBtns.find(x => x.getAttribute('aria-selected') === 'true'); pill.style.width = b.offsetWidth + 'px'; pill.style.transform = `translateX(${b.offsetLeft}px)`; };
+modoBtns.forEach(b => b.addEventListener('click', () => {
+  const m = +b.dataset.m;
+  modoBtns.forEach(x => x.setAttribute('aria-selected', x === b));
+  [0, 1].forEach(k => { const el = $('#m-' + k); el.hidden = k !== m; if (k === m) { el.classList.remove('entra'); void el.offsetWidth; el.classList.add('entra'); } });
+  movePill(); requestAnimationFrame(onScroll); track('predio_modo', { modo: b.textContent });
+}));
+requestAnimationFrame(movePill); addEventListener('resize', movePill);
+if (document.fonts) document.fonts.ready.then(movePill);
+
+// Plantas
+const tipos = {
+  A: { t: 'Tipo A, frente e fundos', d: 'Finais 01, 02, 07 e 08. Sala ampla, dois dormitórios e sacada de 5,28 m².', a: '63,00 m²', p: 'planta-a', th: [['a-sala', 'Cozinha e sala'], ['a-dorm', 'Dormitório'], ['a-sacada', 'Sacada']] },
+  B: { t: 'Tipo B, lateral', d: 'Finais 03, 04, 05 e 06. Dormitório de casal maior, com 13,97 m².', a: '63,65 m²', p: 'planta-b', th: [['b-sala', 'Cozinha e sala'], ['b-bwc', 'Banheiro'], ['b-sacada', 'Sacada']] }
+};
+let aba = 0, tipo = 'A';
+const trocaImg = (src, alt) => { const img = $('#pl-img'); img.classList.add('out'); setTimeout(() => { img.src = src; img.alt = alt; const done = () => img.classList.remove('out'); img.onload = done; if (img.complete) done(); }, reduce ? 0 : 200); $('#pl-box').dataset.full = src; $('#pl-box').dataset.cap = alt; };
+const renderPl = () => {
+  const box = $('#pl-txt'); box.classList.remove('fade-in'); void box.offsetWidth; box.classList.add('fade-in');
+  if (aba === 0) {
+    const x = tipos[tipo];
+    trocaImg(`img/${x.p}.webp`, `Planta do apartamento ${x.t}`);
+    box.innerHTML = `<div class="seg" role="group" aria-label="Tipo de apartamento">${['A', 'B'].map(k => `<button type="button" data-t="${k}" aria-pressed="${k === tipo}">Tipo ${k}</button>`).join('')}</div>
+      <h3>${x.t}</h3><p>${x.d}</p>
+      <div class="spec"><div><b>${x.a}</b><span>na planta</span></div><div><b>2</b><span>dormitórios</span></div><div><b>1</b><span>vaga</span></div></div>
+      <div class="th">${x.th.map(([f, c]) => `<button type="button" data-full="img/${f}.webp" data-cap="${x.t}, ${c.toLowerCase()}" aria-label="Ampliar: ${c}"><img src="img/xs/${f}.webp" alt="${c}" loading="lazy" decoding="async"></button>`).join('')}</div>`;
+    box.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { tipo = b.dataset.t; renderPl(); track('planta_tipo', { tipo }); }));
+  } else if (aba === 1) {
+    trocaImg('img/planta-tipo.webp', 'Planta do andar tipo');
+    box.innerHTML = `<h3>Andar tipo</h3><p>Oito apartamentos por andar e dois elevadores. Os finais 01, 02, 07 e 08 são do Tipo A, e os finais 03 a 06 são do Tipo B.</p>
+      <div class="spec"><div><b>8</b><span>por andar</span></div><div><b>5</b><span>andares</span></div><div><b>2</b><span>elevadores</span></div></div>`;
+  } else {
+    trocaImg('img/planta-cobertura.webp', 'Planta do terraço na cobertura');
+    box.innerHTML = `<h3>Terraço</h3><p>A cobertura reúne os espaços de lazer do prédio: terraço com lounge, espaço gourmet e salão de festas.</p>
+      <ul class="ok-list"><li>Terraço com lounge</li><li>Espaço gourmet</li><li>Salão de festas</li></ul>`;
+  }
+};
+$$('#abas button').forEach(b => b.addEventListener('click', () => { aba = +b.dataset.a; $$('#abas button').forEach(x => x.setAttribute('aria-selected', x === b)); renderPl(); track('planta_aba', { aba: b.textContent }); }));
+renderPl();
+
+// Lazer em mosaico, pelo momento do dia
+const lazer = [
+  { f: 'academia', h: '7h', n: 'Academia', l: 'Treino antes do trabalho, sem pagar mensalidade', c: 2, r: 2, g: 1 },
+  { f: 'terraco', h: '12h', n: 'Terraço com lounge', l: 'Sol na cobertura no fim de semana', c: 2, r: 1 },
+  { f: 'playground', h: '17h', n: 'Playground', l: 'Um canto seguro para as crianças', c: 1, r: 1, op: '0% 60%', p: 1 },
+  { f: 'playground', h: '19h', n: 'Sala de jogos', l: 'Sinuca e dardos para reunir a turma', c: 1, r: 1, op: '100% 60%', p: 1 },
+  { f: 'gourmet', h: '20h', n: 'Espaço gourmet', l: 'Jantar com os amigos', c: 2, r: 1 },
+  { f: 'salao', h: 'Sábado', n: 'Salão de festas', l: 'Aniversários e encontros de família', c: 2, r: 1 }
+];
+$('#bento').innerHTML = lazer.map((x, k) => `<button type="button" class="bx${x.g ? ' g' : ''}${x.p ? ' p' : ''}" style="--c:${x.c};--r:${x.r};--d:${(k * .08).toFixed(2)}s${x.op ? ';--op:' + x.op : ''}" data-full="img/${x.f}.webp" data-cap="${x.h}, ${x.n}" aria-label="${x.h}, ${x.n}: ${x.l}"><img src="img/sm/${x.f}.webp" srcset="img/sm/${x.f}.webp 800w, img/${x.f}.webp 1400w" sizes="(max-width:760px) ${x.c === 2 ? '100vw' : '50vw'}, ${x.c * 25}vw" alt="" loading="lazy" decoding="async"><span class="cap"><span class="hora">${x.h}</span><strong>${x.n}</strong><small>${x.l}</small></span></button>`).join('');
 
 // Localização: pontos próximos (distâncias calculadas a partir das coordenadas)
 const lugares = [
@@ -745,10 +766,19 @@ const faqs = [
   ['Posso comprar se já tenho outro imóvel?', 'Pode. Nesse caso a compra segue pelo financiamento da Caixa fora do Minha Casa Minha Vida, sujeito à análise de crédito.'],
   ['Os apartamentos têm suíte?', 'São 2 dormitórios e um banheiro social. Assim a planta ganha lavanderia separada e uma sala maior.']
 ];
-$('#faqs').innerHTML = faqs.map(([q, a]) => `<details><summary>${q}<i>+</i></summary><p>${a}</p></details>`).join('');
+$('#faqs').innerHTML = faqs.map(([q, a]) => `<details><summary>${q}<i aria-hidden="true">+</i></summary><div class="resp"><p>${a}</p></div></details>`).join('');
+$$('#faqs details').forEach(d => {
+  const sm = d.querySelector('summary'), r = d.querySelector('.resp');
+  sm.addEventListener('click', e => {
+    if (reduce || !r.animate) return;
+    e.preventDefault();
+    if (d.open) { const h = r.offsetHeight; r.animate([{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }], { duration: 380, easing: 'cubic-bezier(.4,0,.2,1)' }).onfinish = () => { d.open = false; }; }
+    else { d.open = true; const h = r.offsetHeight; r.animate([{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }], { duration: 480, easing: 'cubic-bezier(.2,.7,.1,1)' }); track('faq_abrir', { pergunta: sm.textContent.replace('+', '').trim() }); }
+  });
+});
 
 // Menu: indicador da seção atual
-const secoes = [['predio', ['predio', 'apartamentos']], ['lazer', ['lazer']], ['comprar', ['comprar']], ['localizacao', ['localizacao']], ['construtora', ['construtora']]];
+const secoes = [['predio', ['predio']], ['lazer', ['lazer']], ['comprar', ['comprar']], ['localizacao', ['localizacao']], ['construtora', ['construtora']]];
 const ind = $('#ind'); let atual = '';
 const moveInd = () => {
   const a = atual && $(`#links a[href="#${atual}"]`);
@@ -765,26 +795,14 @@ addEventListener('resize', moveInd);
 
 // Rolagem
 const nav = $('#nav'); let lastY = 0;
-const sc = $('#scrub');
-sc.innerHTML = sc.textContent.trim().split(/\s+/).map(w => `<span class="w">${w}</span>`).join(' ');
-const words = $$('#scrub .w');
-const scrub = () => {
-  if (reduce) { words.forEach(w => w.classList.add('on')); return; }
-  const r = sc.getBoundingClientRect();
-  const p = Math.min(1, Math.max(0, (innerHeight * .8 - r.top) / (r.height + innerHeight * .3)));
-  const n = Math.round(p * words.length);
-  words.forEach((w, i) => w.classList.toggle('on', i < n));
-};
 const onScroll = () => {
   const y = scrollY;
   nav.classList.toggle('solid', y > $('#topo').offsetHeight - 90);
   spy();
   lastY = y;
   const ctr = $('#contato').getBoundingClientRect();
-  $('#fwa').classList.toggle('on', y > innerHeight && !(ctr.top < innerHeight && ctr.bottom > 0));
-  if (!reduce) {
-  }
-  scrub();
+  const hf = $('#hform').getBoundingClientRect();
+  $('#fwa').classList.toggle('on', y > innerHeight * .5 && !(ctr.top < innerHeight && ctr.bottom > 0) && !(hf.top < innerHeight && hf.bottom > 0));
 };
 $('#menu').addEventListener('click', () => { const o = nav.classList.toggle('open'); $('#menu').setAttribute('aria-expanded', o); });
 $$('#links a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); $('#menu').setAttribute('aria-expanded', false); }));
@@ -805,24 +823,6 @@ const io = new IntersectionObserver(es => es.forEach(e => {
 }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
 $$('.rv').forEach(el => io.observe(el)); 
 
-// Carrossel
-const tr = $('#arcs'), items = () => $$('#arcs .arc');
-let cur = -1;
-const center = () => {
-  const mid = tr.scrollLeft + tr.clientWidth / 2; let best = 0, bd = 1e9;
-  items().forEach((a, i) => { const d = Math.abs(a.offsetLeft + a.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = i; } });
-  items().forEach((a, i) => a.classList.toggle('c', i === best));
-  if (best !== cur) { cur = best; $('#g-t').textContent = arcs[best][1]; $('#g-c').textContent = arcs[best][2]; }
-  return best;
-};
-const goTo = i => { const l = items(), t = l[Math.max(0, Math.min(l.length - 1, i))]; tr.scrollTo({ left: t.offsetLeft - (tr.clientWidth - t.offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' }); };
-tr.addEventListener('scroll', () => requestAnimationFrame(center), { passive: true });
-$('#prev').addEventListener('click', () => goTo(center() - 1));
-$('#next').addEventListener('click', () => goTo(center() + 1));
-tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); goTo(center() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(center() - 1); } });
-items().forEach((a, i) => a.addEventListener('click', () => a.classList.contains('c') ? openLb(`img/${arcs[i][0]}.webp`, arcs[i][1]) : goTo(i)));
-requestAnimationFrame(() => { const t = items()[1]; tr.scrollLeft = t.offsetLeft - (tr.clientWidth - t.offsetWidth) / 2; center(); });
-
 // Ampliar imagens
 const lb = $('#lb'), lbi = $('#lbi'), lbc = $('#lbc'); let lastFocus = null;
 function openLb(src, cap) { lastFocus = document.activeElement; lbi.src = src; lbi.alt = cap || ''; lbc.textContent = cap || ''; lb.classList.add('on'); $('#lbx').focus(); track('ampliar_imagem', { imagem: cap }); }
@@ -842,38 +842,43 @@ const anim = (id, v) => {
   requestAnimationFrame(step);
 };
 let simT;
+const fator = (1 - Math.pow(1 + i, -n)) / i, pmt = f => f / fator;
 const sim = () => {
-  const V = +$('#s-valor').value, E = +$('#s-entrada').value / 100, F = +$('#s-fgts').value, A = +$('#s-aluguel').value;
-  const ent = V * E, fin = V - ent, parc = fin * i / (1 - Math.pow(1 + i, -n));
-  $('#o-valor').textContent = brl(V); $('#o-entrada').textContent = Math.round(E * 100) + '%';
-  $('#o-fgts').textContent = brl(F); $('#o-aluguel').textContent = brl(A);
-  $$('.sim input').forEach(r => r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'));
-  anim('#r-parcela', parc); anim('#r-renda', parc / .3); anim('#r-bolso', ent - Math.min(F, ent));
-  const dif = parc - A;
-  $('#cmp').innerHTML = Math.abs(dif) < 150 ? 'A parcela fica <b>praticamente igual</b> ao seu aluguel.' : `A parcela fica <b>${brl(Math.abs(dif))} ${dif > 0 ? 'acima' : 'abaixo'}</b> do seu aluguel.`;
-  $('#simwa').href = waLink(`Olá! Simulei no site do Residencial Milão: apartamento de ${brl(V)}, entrada de ${Math.round(E * 100)}%${F ? ', com ' + brl(F) + ' de FGTS' : ''}. Parcela estimada de ${brl(parc)}. Quero confirmar com um corretor.`);
-  clearTimeout(simT); simT = setTimeout(() => track('simulador_uso', { valor: V, entrada: E, parcela: Math.round(parc) }), 1200);
+  const R = +$('#s-renda').value, fg = $('#s-fgts').checked, P = R * .3, Fmax = P * fator;
+  const calc = V => { const fin = Math.min(V * .8, Fmax); return { parc: pmt(fin), ent: V - fin }; };
+  const a = calc(380000), b = calc(430000);
+  $('#o-renda').textContent = brl(R);
+  const r = $('#s-renda'); r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%');
+  anim('#r-p1', a.parc); anim('#r-p2', b.parc);
+  const igual = Math.abs(b.parc - a.parc) < 5; $('#r-a').hidden = igual; $('#r-p2').hidden = igual;
+  $('#r-ent').innerHTML = fg ? `Entrada a partir de <b>${brl(a.ent)}</b>. O seu FGTS abate parte desse valor, e o restante pode ser parcelado direto com a Erechim durante a obra.` : `Entrada a partir de <b>${brl(a.ent)}</b>, que pode ser parcelada direto com a Erechim durante a obra.`;
+  $('#cmp').textContent = a.ent > 380000 * .4 ? 'Com essa renda a entrada fica alta. O consultor mostra outras composições, como somar a renda de outra pessoa da família.' : 'A parcela cabe em até 30% da sua renda.';
+  $('#simwa').href = waLink(`Olá! Simulei no site do Residencial Milão com renda familiar de ${brl(R)}${fg ? ' e saldo de FGTS' : ''}. Parcela estimada de ${brl(a.parc)}${igual ? '' : ' a ' + brl(b.parc)} e entrada a partir de ${brl(a.ent)}. Quero confirmar com um consultor.`);
+  clearTimeout(simT); simT = setTimeout(() => track('simulador_uso', { renda: R, fgts: fg, parcela: Math.round(a.parc) }), 1200);
 };
-$$('.sim input').forEach(r => r.addEventListener('input', sim));
+$('#s-renda').addEventListener('input', sim); $('#s-fgts').addEventListener('change', sim);
 sim();
 
-// Formulário
-$('#form').addEventListener('submit', e => {
+// Formulários (abertura e contato)
+const ligaForm = (id, c) => $(id).addEventListener('submit', e => {
   e.preventDefault();
-  const nome = $('#f-nome'), wh = $('#f-whats'); let bad = false;
-  [nome, wh].forEach(f => { const v = f.value.trim(), err = !v || (f === wh && v.replace(/\D/g, '').length < 10); f.style.borderBottomColor = err ? '#85141a' : ''; f.setAttribute('aria-invalid', err); if (err && !bad) { f.focus(); bad = true; } });
-  const okc = $('#f-ok'); okc.closest('label').classList.toggle('bad', !okc.checked);
+  const nome = $(c.nome), wh = $(c.wh); let bad = false;
+  [nome, wh].forEach(f => { const v = f.value.trim(), err = !v || (f === wh && v.replace(/\D/g, '').length < 10); f.setAttribute('aria-invalid', err); if (err && !bad) { f.focus(); bad = true; } });
+  const okc = $(c.ok); okc.closest('label').classList.toggle('bad', !okc.checked);
   if (!okc.checked && !bad) { okc.focus(); bad = true; }
   if (bad) return;
-  const msg = `Olá! Meu nome é ${nome.value.trim()} e quero receber a tabela do Residencial Milão.\nWhatsApp: ${wh.value.trim()}\nRenda familiar: ${$('#f-renda').value || 'não informada'}\nSaldo de FGTS: ${$('#f-fgts').checked ? 'sim' : 'não'}`;
-  track('lead_formulario', { renda: $('#f-renda').value, fgts: $('#f-fgts').checked, utm: $('#f-utm').value });
+  const renda = c.renda ? $(c.renda).value : '', fgts = c.fgts ? $(c.fgts).checked : null;
+  let msg = `Olá! Meu nome é ${nome.value.trim()} e quero receber a tabela do Residencial Milão.\nWhatsApp: ${wh.value.trim()}`;
+  if (c.renda) msg += `\nRenda familiar: ${renda || 'não informada'}\nSaldo de FGTS: ${fgts ? 'sim' : 'não'}`;
+  track('lead_formulario', { local: c.local, renda, fgts, utm: $('#f-utm').value });
   window.open(waLink(msg), '_blank', 'noopener');
-  $('#ok').classList.add('on'); e.target.reset();
+  $(c.msg).classList.add('on'); e.target.reset();
 });
+ligaForm('#hform', { nome: '#h-nome', wh: '#h-whats', ok: '#h-ok', msg: '#h-okmsg', local: 'abertura' });
+ligaForm('#form', { nome: '#f-nome', wh: '#f-whats', ok: '#f-ok', renda: '#f-renda', fgts: '#f-fgts', msg: '#ok', local: 'contato' });
 
 let tick = false;
 addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(() => { tick = false; onScroll(); }); } }, { passive: true });
-addEventListener('resize', () => { center(); scrub(); });
 onScroll();
 }
 </script>
