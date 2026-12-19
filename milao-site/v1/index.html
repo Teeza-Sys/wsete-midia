@@ -51,23 +51,27 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 <div class="intro-tela" id="intro" aria-hidden="true"><div class="in"><img src="img/milao-logo.png" alt="" width="509" height="110"></div></div>
 
 <style>
-.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,transform .5s var(--ease)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px;transition:height .4s var(--ease)}
+.nav.solid .wrap{height:68px}
 .nav .logo img{height:36px;width:auto}
 .nav .logo .cor{display:none}
-.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}
-.nav ul a{color:#fff;text-decoration:none;font-size:15px}
-.nav.solid{background:#ffffffeb;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.nav.solid ul a{color:var(--ink)}
+.nav ul{position:relative;display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:8px 0;color:#ffffffb3;text-decoration:none;font-size:15px;transition:color .3s}
+.nav ul a:hover,.nav ul a.at{color:#fff}
+.nav .ind{position:absolute;left:0;bottom:0;height:2px;width:0;border-radius:2px;background:#fff;opacity:0;transition:transform .5s var(--ease),width .5s var(--ease),opacity .3s,background .3s;pointer-events:none}
+.nav.solid{background:#ffffffd9;backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 1px 0 #16201a14}
+.nav.solid ul a{color:#16201a8c}
+.nav.solid ul a:hover,.nav.solid ul a.at{color:var(--ink)}
+.nav.solid .ind{background:var(--verde)}
 .nav.solid .logo .cor{display:block}.nav.solid .logo .cl{display:none}
 .nav.solid .btn.claro{background:var(--ink);color:#fff}.nav.solid .btn.claro i{background:#fff;color:var(--ink)}
-.nav.hide{transform:translateY(-100%)}
 .menu{display:none;background:none;border:0;width:44px;height:44px;color:#fff;cursor:pointer}
 .nav.solid .menu{color:var(--ink)}
 @media(max-width:980px){.nav ul{display:none}.menu{display:grid;place-items:center}.nav .btn span{display:none}.nav .btn{padding:5px}
 .nav.open{background:#fff}.nav.open .menu{color:var(--ink)}.nav.open .logo .cor{display:block}.nav.open .logo .cl{display:none}
-.nav.open ul{display:flex;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:4px 20px 20px}
-.nav.open ul a{color:var(--ink);display:block;padding:14px 0;border-bottom:1px solid var(--line)}}
+.nav.open ul{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;padding:4px 20px 20px}
+.nav.open ul a{color:var(--ink);display:block;padding:14px 0;border-bottom:1px solid var(--line)}.nav.open ul a.at{color:var(--verde);font-weight:600}.nav .ind{display:none}}
 </style>
 <header class="nav" id="nav">
   <div class="wrap">
@@ -81,6 +85,7 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
       <li><a href="#comprar">Como comprar</a></li>
       <li><a href="#localizacao">Localização</a></li>
       <li><a href="#construtora">Construtora</a></li>
+      <span class="ind" id="ind" aria-hidden="true"></span>
     </ul>
     <div style="display:flex;gap:6px;align-items:center">
       <a class="btn claro wa" href="#contato" data-evento="whatsapp_topo"><span>Falar no WhatsApp</span><i>&#8599;</i></a>
@@ -731,6 +736,22 @@ const faqs = [
 ];
 $('#faqs').innerHTML = faqs.map(([q, a]) => `<details><summary>${q}<i>+</i></summary><p>${a}</p></details>`).join('');
 
+// Menu: indicador da seção atual
+const secoes = [['predio', ['predio', 'apartamentos']], ['lazer', ['lazer']], ['comprar', ['comprar']], ['localizacao', ['localizacao']], ['construtora', ['construtora']]];
+const ind = $('#ind'); let atual = '';
+const moveInd = () => {
+  const a = atual && $(`#links a[href="#${atual}"]`);
+  $$('#links a').forEach(x => { x.classList.toggle('at', x === a); a === x ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current'); });
+  if (!a) { ind.style.opacity = 0; return; }
+  ind.style.opacity = 1; ind.style.width = a.offsetWidth + 'px'; ind.style.transform = `translateX(${a.offsetLeft}px)`;
+};
+function spy() {
+  const linha = innerHeight * .4; let ach = '';
+  secoes.forEach(([id, ids]) => ids.forEach(k => { const el = document.getElementById(k); if (el) { const r = el.getBoundingClientRect(); if (r.top <= linha && r.bottom > linha) ach = id; } }));
+  if (ach !== atual) { atual = ach; moveInd(); }
+}
+addEventListener('resize', moveInd);
+
 // Rolagem
 const nav = $('#nav'); let lastY = 0;
 const sc = $('#scrub');
@@ -746,7 +767,7 @@ const scrub = () => {
 const onScroll = () => {
   const y = scrollY;
   nav.classList.toggle('solid', y > $('#topo').offsetHeight - 90);
-  nav.classList.toggle('hide', y > lastY && y > innerHeight && !nav.classList.contains('open'));
+  spy();
   lastY = y;
   $('#fwa').classList.toggle('on', y > innerHeight);
   if (!reduce) {
