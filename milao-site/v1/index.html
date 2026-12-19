@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Residencial Milão</title>
-<meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada com formulário na abertura, prédio interativo com pontos clicáveis e plantas, lazer numa linha do tempo do dia com carrossel de imagens, simulador de parcela pela renda, mapa e contato por WhatsApp. Visual minimalista em off-white, verde escuro e vinho, com animações de rolagem.">
+<meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada com formulário na abertura, prédio interativo com pontos clicáveis e plantas, lazer numa linha do tempo do dia com o horário escolhido em destaque, simulador de parcela pela renda, mapa e contato por WhatsApp. Visual minimalista em off-white, verde escuro e vinho, com animações de rolagem.">
 <script>try{history.scrollRestoration="manual"}catch(e){}if(location.hash)try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}scrollTo(0,0)</script>
 <link rel="preload" as="image" href="img/fachada-hero.webp" imagesrcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" imagesizes="100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -264,38 +264,37 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 
 <style>
 .laz{background:var(--cinza)}
-.laz .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(36px,4.5vw,56px)}
+.laz .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,64px)}
 .laz h2{max-width:20ch}
-.dia-ctrl{display:flex;gap:10px}
-.dia-ctrl button{width:50px;height:50px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);font-size:18px;cursor:pointer;transition:background .3s,color .3s,opacity .3s}
-.dia-ctrl button:hover:not(:disabled){background:var(--ink);color:#fff}
-.dia-ctrl button:disabled{opacity:.3;cursor:default}
-.rail{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:clamp(28px,3.5vw,44px)}
-.rail::before,.rail .fill{content:"";position:absolute;left:calc(100%/12);right:calc(100%/12);bottom:7px;height:1px;background:#16201a26}
-.rail .fill{right:auto;width:0;height:2px;bottom:6.5px;background:var(--verde);transition:width .7s var(--ease)}
-.rail button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;border:0;background:none;padding:0;cursor:pointer;color:var(--mut);font:inherit;transition:color .4s}
-.rail .h{font:italic 400 clamp(20px,2vw,28px)/1 var(--ser);transition:transform .5s var(--ease)}
-.rail .dot{width:15px;height:15px;border-radius:50%;background:var(--cinza);border:1.5px solid #16201a40;transition:background .4s,border-color .4s,transform .5s var(--ease)}
+.palco{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);gap:clamp(28px,5vw,80px);align-items:center}
+.relogio{display:flex;flex-direction:column}
+.hora-g{position:relative;display:block;overflow:hidden;height:1.02em;font:italic 400 clamp(96px,13vw,210px)/1 var(--ser);color:var(--verde);letter-spacing:-.02em}
+.hora-g span{display:block;white-space:nowrap}
+.hora-g span.sai{position:absolute;inset:0;animation:hSai .6s var(--ease) forwards}
+.hora-g span.entra{animation:hEntra .8s var(--ease) both}
+@keyframes hSai{to{transform:translateY(-100%);opacity:0}}
+@keyframes hEntra{from{transform:translateY(100%);opacity:0}}
+.relogio h3{font-size:clamp(26px,2.6vw,36px);margin-top:clamp(8px,1.2vw,16px)}
+.relogio p{color:var(--mut);margin-top:10px;max-width:34ch;min-height:3.2em}
+.relogio .txt.troca{animation:fade .7s var(--ease)}
+.dia-ctrl{display:flex;gap:10px;margin-top:clamp(24px,3vw,36px)}
+.dia-ctrl button{width:50px;height:50px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);font-size:18px;cursor:pointer;transition:background .3s,color .3s}
+.dia-ctrl button:hover{background:var(--ink);color:#fff}
+.foto-d{position:relative;aspect-ratio:5/4;border-radius:28px;overflow:hidden;background:#d9d0c3;cursor:zoom-in}
+.foto-d img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%);opacity:0;transform:scale(1.06);transition:opacity 1s var(--ease),transform 2.2s var(--ease)}
+.foto-d img{transform-origin:var(--op,50% 50%)}
+.foto-d img.on{opacity:1;transform:scale(var(--z,1))}
+.rail{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:clamp(36px,4.5vw,56px)}
+.rail::before,.rail .fill{content:"";position:absolute;left:calc(100%/12);right:calc(100%/12);top:7px;height:1px;background:#16201a26}
+.rail .fill{right:auto;width:0;height:2px;top:6.5px;background:var(--verde)}
+.rail button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:12px;border:0;background:none;padding:0 0 6px;min-height:44px;cursor:pointer;color:#16201a80;font:400 14px Archivo,sans-serif;transition:color .4s}
+.rail button:hover{color:var(--ink)}
+.rail .dot{width:15px;height:15px;border-radius:50%;background:var(--cinza);border:1.5px solid #16201a40;transition:background .4s,border-color .4s,transform .5s var(--ease),box-shadow .5s}
 .rail button.passou .dot{background:var(--verde);border-color:var(--verde)}
-.rail button[aria-current=true]{color:var(--ink)}
-.rail button[aria-current=true] .h{transform:translateY(-3px)}
-.rail button[aria-current=true] .dot{background:var(--verde);border-color:var(--verde);transform:scale(1.35);box-shadow:0 0 0 6px #072f1714}
-.dia{display:flex;gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;--bl:max(clamp(20px,4vw,48px),calc(50vw - 620px + clamp(20px,4vw,48px)));scroll-padding-left:var(--bl);padding:0 var(--bl) 8px;margin:0 calc(50% - 50vw);scrollbar-width:none;cursor:grab}
-.dia::-webkit-scrollbar{display:none}
-.dia.drag{cursor:grabbing;scroll-snap-type:none}
-.mom{flex:none;width:min(400px,78vw);scroll-snap-align:start;margin:0}
-.mom .ph{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:#d9d0c3;cursor:zoom-in}
-.mom img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%);transform:scale(1.08);transition:transform 1.6s var(--ease),filter .8s}
-.mom.ativo img{transform:scale(1)}
-.mom:not(.ativo) img{filter:saturate(.7) brightness(.96)}
-.mom .ph:hover img{transform:scale(1.04)}
-.mom figcaption{padding:20px 4px 0;opacity:.55;transform:translateY(8px);transition:opacity .6s,transform .6s var(--ease)}
-.mom.ativo figcaption{opacity:1;transform:none}
-.mom .hr{display:flex;align-items:baseline;gap:12px}
-.mom .hr span{font:italic 400 clamp(34px,3.4vw,46px)/1 var(--ser);color:var(--verde)}
-.mom .hr b{font-weight:500;font-size:19px}
-.mom p{color:var(--mut);margin-top:8px;max-width:34ch}
-@media(max-width:760px){.dia-ctrl{display:none}.rail .h{font-size:17px}.rail .dot{width:12px;height:12px}.rail::before{bottom:5.5px}.rail .fill{bottom:5px}}
+.rail button[aria-current=true]{color:var(--ink);font-weight:500}
+.rail button[aria-current=true] .dot{background:var(--verde);border-color:var(--verde);transform:scale(1.4);box-shadow:0 0 0 7px #072f1714}
+@media(max-width:860px){.palco{grid-template-columns:minmax(0,1fr)}.foto-d{order:-1;aspect-ratio:4/3}.hora-g{font-size:clamp(84px,24vw,130px)}.dia-ctrl{display:none}
+.rail button span.n{display:none}.rail{margin-bottom:24px}}
 .laz .obs{color:var(--mut);margin-top:28px;font-size:15px}
 @media(max-width:760px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px;gap:12px}.bx{border-radius:18px}.bx .cap{left:16px;right:16px;bottom:14px}.bx.p small{display:none}.bx .hora{font-size:34px}.bx.g .hora{font-size:56px}.bx strong{font-size:16px}}
 </style>
@@ -303,10 +302,17 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
   <div class="wrap">
     <div class="head">
       <h2 class="rv">Um dia no Milão, do treino cedo ao jantar com os amigos</h2>
-      <div class="rv"><p class="lead">Seis espaços de lazer no próprio prédio, sem precisar sair de casa.</p><div class="dia-ctrl" style="margin-top:22px"><button type="button" id="d-prev" aria-label="Momento anterior">&#8592;</button><button type="button" id="d-next" aria-label="Próximo momento">&#8594;</button></div></div>
+      <p class="lead rv">Seis espaços de lazer no próprio prédio, sem precisar sair de casa.</p>
     </div>
-    <div class="rail rv" id="rail" aria-label="Horários do dia"><span class="fill" id="fill"></span></div>
-    <div class="dia rv" id="dia" tabindex="0" aria-label="Um dia no Milão, use as setas do teclado"></div>
+    <div class="rail rv" id="rail" aria-label="Momentos do dia"><span class="fill" id="fill"></span></div>
+    <div class="palco rv" id="palco">
+      <div class="relogio">
+        <span class="hora-g" id="hora-g" aria-live="polite"><span>7h</span></span>
+        <div class="txt" id="d-txt"><h3></h3><p></p></div>
+        <div class="dia-ctrl"><button type="button" id="d-prev" aria-label="Momento anterior">&#8592;</button><button type="button" id="d-next" aria-label="Próximo momento">&#8594;</button></div>
+      </div>
+      <div class="foto-d" id="foto-d"></div>
+    </div>
     <p class="obs rv">Sem piscina, por escolha: menos manutenção e um condomínio mais leve. <button class="link" data-full="img/planta-cobertura.webp" data-cap="Planta da cobertura" style="font-size:15px">Ver planta da cobertura</button></p>
   </div>
 </section>
@@ -723,45 +729,44 @@ renderPl();
 const lazer = [
   { f: 'academia', h: '7h', n: 'Academia', l: 'Treino antes do trabalho, sem pagar mensalidade e sem sair do prédio.' },
   { f: 'terraco', h: '12h', n: 'Terraço com lounge', l: 'Sol na cobertura no fim de semana, com vista do bairro.' },
-  { f: 'playground', h: '17h', n: 'Playground', l: 'Um canto seguro para as crianças brincarem depois da escola.', op: '0% 60%' },
-  { f: 'playground', h: '19h', n: 'Sala de jogos', l: 'Sinuca e dardos para reunir a turma no fim do dia.', op: '100% 60%' },
+  { f: 'playground', h: '17h', n: 'Playground', l: 'Um canto seguro para as crianças brincarem depois da escola.', op: '8% 62%', z: 1.6 },
+  { f: 'playground', h: '19h', n: 'Sala de jogos', l: 'Sinuca e dardos para reunir a turma no fim do dia.', op: '96% 62%', z: 1.5 },
   { f: 'gourmet', h: '20h', n: 'Espaço gourmet', l: 'Cozinha equipada e bancada para o jantar com os amigos.' },
   { f: 'salao', h: 'Sábado', n: 'Salão de festas', l: 'Aniversários e encontros de família, com o terraço logo ao lado.' }
 ];
-const dia = $('#dia'), rail = $('#rail');
-dia.innerHTML = lazer.map((x, k) => `<figure class="mom${k === 0 ? ' ativo' : ''}" data-i="${k}"><div class="ph" data-full="img/${x.f}.webp" data-cap="${x.h}, ${x.n}"><img src="img/sm/${x.f}.webp" srcset="img/sm/${x.f}.webp 800w, img/${x.f}.webp 1400w" sizes="(max-width:760px) 78vw, 400px" alt="${x.n}" loading="lazy" decoding="async"${x.op ? ` style="--op:${x.op}"` : ''}></div><figcaption><div class="hr"><span>${x.h}</span><b>${x.n}</b></div><p>${x.l}</p></figcaption></figure>`).join('');
-rail.insertAdjacentHTML('beforeend', lazer.map((x, k) => `<button type="button" data-i="${k}" aria-current="${k === 0}" aria-label="${x.h}, ${x.n}"><span class="h">${x.h}</span><span class="dot"></span></button>`).join(''));
-const moms = $$('#dia .mom'), stops = $$('#rail button');
-let dAt = -1;
-const marca = k => {
-  if (k === dAt) return; dAt = k;
-  moms.forEach((m, j) => m.classList.toggle('ativo', j === k));
+const rail = $('#rail'), foto = $('#foto-d');
+foto.innerHTML = lazer.map((x, k) => `<img src="img/sm/${x.f}.webp" srcset="img/sm/${x.f}.webp 800w, img/${x.f}.webp 1400w" sizes="(max-width:860px) 100vw, 58vw" alt="${x.n}" ${k ? 'loading="lazy" ' : ''}decoding="async"${x.op ? ` style="--op:${x.op};--z:${x.z}"` : ''}>`).join('');
+rail.insertAdjacentHTML('beforeend', lazer.map((x, k) => `<button type="button" data-i="${k}" aria-current="false" aria-label="${x.h}, ${x.n}"><span class="dot"></span><span class="n">${x.n}</span></button>`).join(''));
+const fotos = $$('#foto-d img'), stops = $$('#rail button'), fill = $('#fill');
+const passo = 5200; let dAt = -1, auto = !reduce, timer = 0, visivel = false;
+const larg = k => `calc((100% - 100%/6) * ${k / (lazer.length - 1)})`;
+const marca = (k, user) => {
+  k = (k + lazer.length) % lazer.length; if (k === dAt) return; const x = lazer[k];
+  fotos.forEach((f, j) => f.classList.toggle('on', j === k));
   stops.forEach((b, j) => { b.setAttribute('aria-current', j === k); b.classList.toggle('passou', j < k); });
-  $('#fill').style.width = `calc((100% - 100%/6) * ${k / (lazer.length - 1)})`;
-  $('#d-prev').disabled = k === 0; $('#d-next').disabled = k === lazer.length - 1;
+  const hg = $('#hora-g'), velho = hg.querySelector('span:not(.sai)');
+  if (dAt >= 0 && !reduce) { velho.className = 'sai'; setTimeout(() => velho.remove(), 650); hg.insertAdjacentHTML('beforeend', `<span class="entra">${x.h}</span>`); } else velho.textContent = x.h;
+  const t = $('#d-txt'); t.classList.remove('troca'); void t.offsetWidth; t.classList.add('troca');
+  t.querySelector('h3').textContent = x.n; t.querySelector('p').textContent = x.l;
+  foto.dataset.full = `img/${x.f}.webp`; foto.dataset.cap = `${x.h}, ${x.n}`;
+  fill.style.transition = 'width .8s cubic-bezier(.2,.7,.1,1)'; fill.style.width = larg(k);
+  dAt = k; if (user) { track('lazer_momento', { momento: x.n }); parar(); }
+  agenda();
 };
-const irPara = k => { k = Math.max(0, Math.min(lazer.length - 1, k)); const m = moms[k]; dia.scrollTo({ left: m.offsetLeft - moms[0].offsetLeft, behavior: reduce ? 'auto' : 'smooth' }); marca(k); track('lazer_momento', { momento: lazer[k].n }); };
-const lerDia = () => {
-  const max = dia.scrollWidth - dia.clientWidth;
-  if (dia.scrollLeft >= max - 4) return marca(lazer.length - 1);
-  const x = dia.scrollLeft + moms[0].offsetLeft; let best = 0, bd = 1e9;
-  moms.forEach((m, j) => { const d = Math.abs(m.offsetLeft - x); if (d < bd) { bd = d; best = j; } });
-  marca(best);
-};
-let dTick = false;
-dia.addEventListener('scroll', () => { if (!dTick) { dTick = true; requestAnimationFrame(() => { dTick = false; lerDia(); }); } }, { passive: true });
-stops.forEach(b => b.addEventListener('click', () => irPara(+b.dataset.i)));
-moms.forEach((m, j) => m.addEventListener('click', e => { if (!m.classList.contains('ativo')) { e.stopPropagation(); e.preventDefault(); irPara(j); } }, true));
-$('#d-prev').addEventListener('click', () => irPara(dAt - 1));
-$('#d-next').addEventListener('click', () => irPara(dAt + 1));
-dia.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); irPara(dAt + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); irPara(dAt - 1); } });
-// arrastar com o mouse
-{ let x0 = 0, s0 = 0, moveu = false, down = false;
-  dia.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moveu = false; x0 = e.clientX; s0 = dia.scrollLeft; });
-  addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - x0; if (Math.abs(dx) > 5) { moveu = true; dia.classList.add('drag'); } if (moveu) dia.scrollLeft = s0 - dx; });
-  addEventListener('pointerup', () => { if (!down) return; down = false; if (moveu) { dia.classList.remove('drag'); lerDia(); irPara(dAt); } });
-  dia.addEventListener('click', e => { if (moveu) { e.stopPropagation(); e.preventDefault(); moveu = false; } }, true);
+// o dia passa sozinho enquanto a seção está na tela; para quando a pessoa interage
+function agenda() {
+  clearTimeout(timer); if (!auto || !visivel) return;
+  timer = setTimeout(() => marca(dAt + 1), passo);
 }
+function parar() { auto = false; clearTimeout(timer); }
+stops.forEach(b => b.addEventListener('click', () => marca(+b.dataset.i, true)));
+$('#d-prev').addEventListener('click', () => marca(dAt - 1, true));
+$('#d-next').addEventListener('click', () => marca(dAt + 1, true));
+rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); marca(dAt + 1, true); stops[dAt].focus(); } if (e.key === 'ArrowLeft') { e.preventDefault(); marca(dAt - 1, true); stops[dAt].focus(); } });
+$('#palco').addEventListener('mouseenter', () => clearTimeout(timer)); $('#palco').addEventListener('mouseleave', agenda);
+{ let x0 = null; foto.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  foto.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) { e.preventDefault(); marca(dAt + (dx < 0 ? 1 : -1), true); } }); }
+new IntersectionObserver(es => es.forEach(e => { visivel = e.isIntersecting; visivel ? agenda() : clearTimeout(timer); }), { threshold: .45 }).observe($('#palco'));
 marca(0);
 
 // Localização: pontos próximos (distâncias calculadas a partir das coordenadas)
