@@ -6,8 +6,7 @@
 <title>Residencial Milão</title>
 <meta name="claude:search" content="Site de lançamento do Residencial Milão, da Erechim Engenharia: apartamentos de 2 dormitórios em Erechim. Mostra fachada com formulário na abertura, prédio interativo com pontos clicáveis e plantas, lazer numa linha do tempo do dia com o horário escolhido em destaque, simulador de parcela pela renda, mapa e contato por WhatsApp. Visual minimalista em off-white, verde escuro e vinho, com animações de rolagem.">
 <script>try{history.scrollRestoration="manual"}catch(e){}if(location.hash)try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}scrollTo(0,0)</script>
-<link rel="preload" as="image" media="(min-width: 761px)" href="img/fachada-hero.webp" imagesrcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" imagesizes="100vw" fetchpriority="high">
-<link rel="preload" as="image" media="(max-width: 760px)" href="img/hero-m.webp" imagesrcset="img/sm/hero-m.webp 860w, img/hero-m.webp 1290w" imagesizes="140vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/sm/hero.webp 1200w, img/hero.webp 2400w" imagesizes="(max-width:760px) 140vw, 100vw" fetchpriority="high">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
@@ -107,93 +106,86 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 </header>
 
 <style>
-.hero{position:relative;padding:0;color:#fff;overflow:hidden;background:#33689c}
+.hero{position:relative;padding:0;color:#fff;overflow:hidden;background:#1d2b1f;min-height:clamp(620px,100svh,940px);display:flex;align-items:flex-end}
 .hero .bg{position:absolute;inset:0}
-.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 0;animation:zoom 18s ease-out both;transform-origin:50% 30%}
-@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#00000040 0,#0000 140px,#0000 55%,#0000008c 82%,#000000b3 100%),linear-gradient(90deg,#0000005c 0,#0000 60%)}
-.hero .in{position:relative;z-index:2}
-.h-top,.h-mid{position:relative}
-.h-top::before,.h-mid::before{content:"";position:absolute;z-index:-1;pointer-events:none}
-.h-top::before{left:-30vw;width:min(110vw,1300px);bottom:-6vh;height:min(70vh,620px);background:radial-gradient(ellipse 60% 55% at 42% 62%,#00000080 0,#00000040 45%,#0000 75%)}
-.h-mid::before{left:-30vw;width:min(95vw,1050px);top:50%;height:min(80vh,760px);transform:translateY(-50%);background:radial-gradient(ellipse 55% 50% at 40% 50%,#0000008c 0,#00000047 45%,#0000 75%)}
-.h-top{min-height:100svh;display:flex;align-items:flex-end;padding-bottom:clamp(40px,9vh,96px)}
-.hero h1{text-shadow:0 2px 28px #00000073,0 1px 3px #00000040;font-weight:400;text-transform:uppercase;font-size:clamp(36px,10.4vw,150px);line-height:.92;letter-spacing:-.035em;display:flex;flex-wrap:wrap;align-items:flex-end;gap:0 .25em}
-.hero h1 .l{display:block;overflow:hidden;padding:.16em 0 .04em;margin-top:-.16em}
-.hero h1 .l span{display:inline-block;transform:translateY(105%);animation:up 1.3s var(--ease) forwards}
-.hero h1 .l:nth-child(2) span{animation-delay:.12s}
-.hero h1 a{flex:none;display:grid;place-items:center;width:clamp(54px,6vw,86px);height:clamp(54px,6vw,86px);border:1.5px solid #fff;border-radius:50%;text-decoration:none;font-size:clamp(20px,2vw,30px);margin-bottom:.12em;opacity:0;animation:fade 1s .6s forwards;transition:background .3s,color .3s}
-.hero h1 a:hover{background:#fff;color:var(--ink)}
-@keyframes up{to{transform:none}}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;animation:zoom 16s ease-out both}
+@keyframes zoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000000a6 0,#00000066 34%,#0000 62%),linear-gradient(180deg,#00000052 0,#0000 22%,#0000 60%,#00000080 100%)}
+.hero .in{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:clamp(110px,15vh,160px);display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,380px);gap:clamp(32px,6vw,96px);align-items:end}
+.h-copy{max-width:600px;text-shadow:0 1px 18px #00000066}
+.selo{margin-bottom:20px}
+.selo span{display:inline-block;background:#fff;color:var(--ink);text-shadow:none;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.hero h1{font-weight:400;font-size:clamp(28px,2.7vw,40px);line-height:1.12;letter-spacing:-.025em;max-width:22ch}
+.hero h1 span{display:block;text-wrap:balance}
+.hero h1 .nome{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.h-sub{margin-top:18px;max-width:42ch;font-size:clamp(16px,1.2vw,18px);line-height:1.55;color:#ffffffeb}
+.hf{padding:26px 26px 24px!important;border-radius:24px!important}
+.hf h2{font-size:21px;line-height:1.25;letter-spacing:-.01em;margin-bottom:16px}
+.hf form{gap:10px}
+.hf .f input{min-height:50px}
+.hf form .btn{min-height:54px}
+.faixa{position:relative;z-index:3;padding:0;background:transparent}
+.faixa .wrap{padding-top:1px}
+.banner{margin-top:-66px;position:relative;background:#fff;border-radius:28px;box-shadow:0 30px 70px -38px #16201a73,0 0 0 1px #16201a0f;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fx{display:flex;align-items:center;gap:16px;padding:26px clamp(18px,2vw,28px);position:relative}
+.fx+.fx::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:1px;background:var(--line)}
+.fx .si{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--cinza);color:var(--verde);transition:background .4s,color .4s,transform .5s var(--ease)}
+.fx .si svg{width:26px;height:26px}
+.fx:hover .si{background:var(--verde);color:#fff;transform:rotate(-6deg)}
+.fx .mcmv{flex:none;width:58px;height:auto;transition:transform .5s var(--ease)}
+.fx:hover .mcmv{transform:scale(1.06)}
+.fx strong{display:block;font-weight:500;font-size:17px;line-height:1.2;letter-spacing:-.01em}
+.fx span{display:block;margin-top:4px;font-size:14px;color:var(--mut)}
+.banner.on .fx{animation:stIn .8s var(--ease) both}
+.banner.on .fx:nth-child(2){animation-delay:.08s}.banner.on .fx:nth-child(3){animation-delay:.16s}.banner.on .fx:nth-child(4){animation-delay:.24s}
+@keyframes stIn{from{opacity:0;transform:translateY(14px)}}
 @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.h-mid{padding:clamp(220px,44vh,460px) 0 clamp(72px,12vh,140px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:center}
-.h-copy{text-shadow:0 1px 16px #00000080,0 1px 2px #00000059}
-.selo{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:15px;font-weight:500;margin-bottom:22px}
-.selo span{background:#fff;color:var(--ink);text-shadow:none;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
-.h-head{font-size:clamp(32px,3.6vw,52px);line-height:1.08;letter-spacing:-.03em;max-width:17ch}
-.h-head span{display:block;text-wrap:balance}
-.h-sub{margin-top:20px;max-width:44ch;font-size:clamp(17px,1.35vw,19px);line-height:1.5;color:#fffffff2}
-.hf{padding:clamp(24px,2.6vw,34px)!important}
-.hf h3{font-size:clamp(22px,1.9vw,27px)!important;line-height:1.2}
-.hf>p{margin:8px 0 20px!important;font-size:15px}
-.hf form{gap:12px}
-.h-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-bottom:clamp(40px,6vw,72px)}
-.h-stats div{position:relative;overflow:hidden;background:#ffffff1f;border:1px solid #ffffff33;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:22px;padding:22px 22px 24px;display:flex;flex-direction:column;min-height:168px;transition:background .5s var(--ease),border-color .5s,transform .6s var(--ease)}
-.h-stats div:hover{background:#ffffff33;border-color:#ffffff66;transform:translateY(-4px)}
-.h-stats .si{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#ffffff1f;border:1px solid #ffffff2e;color:#fff;margin-bottom:auto;transition:background .5s,color .5s,transform .6s var(--ease)}
-.h-stats .si{margin-top:0}
-.h-stats .si svg{width:26px;height:26px}
-.h-stats div:hover .si{background:#fff;color:var(--verde);transform:rotate(-6deg)}
-.h-stats.on div{animation:stIn .9s var(--ease) both}
-.h-stats.on div:nth-child(2){animation-delay:.08s}.h-stats.on div:nth-child(3){animation-delay:.16s}.h-stats.on div:nth-child(4){animation-delay:.24s}
-@keyframes stIn{from{opacity:0;transform:translateY(18px)}}
-.h-mid .end{display:block;margin-top:18px;font-size:15px;color:#fff;text-shadow:0 1px 10px #000000a6}
-.h-stats strong{display:block;margin-top:22px;font-weight:500;font-size:clamp(18px,1.55vw,22px);letter-spacing:-.015em;line-height:1.18;text-wrap:balance}
-.h-stats span{display:block;margin-top:8px;font-size:14px;color:#ffffffd9}
+@media(max-width:1080px){.banner{grid-template-columns:repeat(2,minmax(0,1fr))}.fx:nth-child(3)::before{display:none}.fx:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:960px){.hero .in{grid-template-columns:minmax(0,1fr);align-items:start}.hf{max-width:460px}}
 @media(max-width:760px){
-.hero{background:#0b1e08}
-.hero .bg{bottom:auto;height:auto;aspect-ratio:1290/2132;overflow:hidden}
-.hero .bg picture{display:block;height:100%}
-.hero .bg img{object-position:50% 50%;animation-name:zoomM}
-.h-top{min-height:calc(100vw * 2132 / 1290 - 40px);padding-bottom:clamp(36px,8vw,56px)}
-.hero .bg::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(180deg,#0b1e0800 0,#0b1e08cc 55%,#0b1e08 100%)}
-.hero::after{background:linear-gradient(180deg,#00000047 0,#0000 120px)}
+.hero{display:block;min-height:0;background:#102313}
+.hero .bg{position:relative;height:min(62svh,520px)}
+.hero .bg img{object-position:50% 40%}
+.hero .bg::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(180deg,#10231300,#102313)}
+.hero::after{background:linear-gradient(180deg,#00000047 0,#0000 110px);height:min(62svh,520px)}
+.hero .in{margin-top:-120px;padding-top:0;padding-bottom:48px;gap:28px}
+.hero h1{font-size:clamp(26px,7vw,32px)}
+.faixa{background:var(--cinza)}
+.banner{margin-top:0;border-radius:0;box-shadow:none;background:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:20px 0}
+.fx{flex-direction:column;align-items:flex-start;gap:12px;padding:18px;background:#fff;border-radius:18px;border:0!important}
+.fx::before{display:none}
+.fx .si{width:44px;height:44px;border-radius:13px}.fx .si svg{width:22px;height:22px}
+.fx .mcmv{width:48px}
+.fx strong{font-size:16px}.fx span{font-size:13px}
 }
-@keyframes zoomM{from{transform:scale(1.03)}to{transform:scale(1)}}
-@media(max-width:760px){.h-stats div{min-height:0;padding:18px 18px 20px}.h-stats .si{width:40px;height:40px;border-radius:12px}.h-stats .si svg{width:23px;height:23px}.h-stats strong{margin-top:16px}}
-@media(max-width:380px){.h-stats div{padding:16px 14px 18px}.h-stats strong{font-size:16px;hyphens:auto;-webkit-hyphens:auto}}
-@media(max-width:760px){.h-mid::before,.h-top::before{left:-20px;width:calc(100% + 40px);background:radial-gradient(ellipse 80% 55% at 45% 50%,#00000099 0,#00000052 50%,#0000 80%)}.h-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mid{padding:72px 0 10vh}}
-@media(max-width:960px){.h-mid{grid-template-columns:minmax(0,1fr)}.h-mid::before{top:24%;height:60vh}}
 </style>
 <section class="hero" id="topo">
-  <div class="bg"><picture><source media="(max-width: 760px)" srcset="img/sm/hero-m.webp 860w, img/hero-m.webp 1290w" sizes="140vw" width="1290" height="2132"><img src="img/fachada-hero.webp" srcset="img/sm/fachada-hero.webp 1000w, img/fachada-hero.webp 2000w" sizes="100vw" width="2000" height="2375" alt="Fachada do Residencial Milão" fetchpriority="high" decoding="async"></picture></div>
-  <div class="wrap in">
-    <div class="h-top">
-      <h1><span class="l"><span>Residencial</span></span><span class="l"><span>Milão</span></span><a href="#hero-info" aria-label="Rolar para baixo">&#8595;</a></h1>
+  <div class="bg"><img src="img/hero.webp" srcset="img/sm/hero.webp 1200w, img/hero.webp 2400w" sizes="(max-width:760px) 140vw, 100vw" width="2400" height="1800" alt="Fachada do Residencial Milão" fetchpriority="high" decoding="async"></div>
+  <div class="wrap in" id="hero-info">
+    <div class="h-copy rv">
+      <p class="selo"><span>Pré-lançamento</span></p>
+      <h1><span class="nome">Residencial Milão: </span><span>O lançamento do ano em Erechim.</span> <span>E a melhor oferta fica com quem chega primeiro.</span></h1>
+      <p class="h-sub">Apartamentos de 2&nbsp;dormitórios no José&nbsp;Bonifácio, com Minha Casa Minha&nbsp;Vida. Cadastre-se e receba a tabela antes da abertura das&nbsp;vendas.</p>
     </div>
-    <div class="h-mid" id="hero-info">
-      <div class="h-copy rv">
-        <p class="selo"><span>Pré-lançamento</span></p>
-        <h2 class="h-head"><span>O lançamento do ano em Erechim.</span> <span>E a melhor oferta fica com quem chega primeiro.</span></h2>
-        <p class="h-sub">Apartamentos de 2&nbsp;dormitórios no José&nbsp;Bonifácio, com Minha Casa Minha&nbsp;Vida. Cadastre-se e receba a tabela e a condição de lançamento antes da abertura das vendas.</p>
-      </div>
-      <div class="fcard hf rv">
-        <h3>Receba a tabela antes da abertura das vendas</h3>
-        <p>Quem se cadastra recebe a tabela e a condição de lançamento em primeira mão, pelo WhatsApp.</p>
-        <form id="hform" novalidate>
+    <div class="fcard hf rv">
+      <h2>Receba a tabela antes da abertura das vendas</h2>
+      <form id="hform" novalidate>
           <div class="f"><label for="h-nome">Nome</label><input id="h-nome" name="nome" autocomplete="name" placeholder="Nome e sobrenome" required></div>
           <div class="f"><label for="h-whats">WhatsApp</label><input id="h-whats" name="whatsapp" inputmode="tel" autocomplete="tel" placeholder="(54) 99999-0000" required></div>
           <label class="chk priv"><input type="checkbox" id="h-ok" required> Aceito a política de privacidade e o contato da Erechim Engenharia.</label>
           <button class="btn" type="submit" data-evento="form_hero">Quero receber primeiro<i>&#8599;</i></button>
           <p class="ok" id="h-okmsg">Pronto. O WhatsApp abriu com a sua mensagem, é só enviar.</p>
         </form>
-      </div>
     </div>
-    <div class="h-stats rv">
-      <div><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="m9.5 14.5 2 2 3.5-4"/></svg></span><strong>Minha Casa Minha&nbsp;Vida</strong><span>Financie com juros&nbsp;menores</span></div>
-      <div><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M7.5 13.5h2M11 13.5h2M14.5 13.5h2M7.5 16.5h2M11 16.5h2"/></svg></span><strong>Entrada parcelada</strong><span>Direto com a&nbsp;Erechim</span></div>
-      <div><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2.5 2.5 0 0 1 2.5-2.5H17v3.5"/><rect x="4" y="8.5" width="16" height="11" rx="2.5"/><path d="M15.5 14h.01"/></svg></span><strong>Use seu FGTS</strong><span>Para compor a&nbsp;entrada</span></div>
-      <div><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V5.5A1.5 1.5 0 0 1 6.5 4h7A1.5 1.5 0 0 1 15 5.5V20M15 10h3.5a1.5 1.5 0 0 1 1.5 1.5V20M3 20h18M8.5 8h3M8.5 11.5h3M8.5 15h3"/></svg></span><strong>Só <b data-count="40" style="font-weight:inherit">40</b> apartamentos</strong><span>2&nbsp;dormitórios, 1&nbsp;vaga</span></div>
+  </div>
+</section>
+<section class="faixa" aria-label="Destaques do Residencial Milão">
+  <div class="wrap">
+    <div class="banner rv">
+      <div class="fx"><img class="mcmv" src="img/mcmv.webp" width="360" height="357" alt="Programa Minha Casa Minha Vida" loading="lazy" decoding="async"><p><strong>Financie pelo programa</strong><span>Juros menores conforme a&nbsp;renda</span></p></div>
+      <div class="fx"><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M7.5 13.5h2M11 13.5h2M14.5 13.5h2M7.5 16.5h2M11 16.5h2"/></svg></span><p><strong>Entrada parcelada</strong><span>Direto com a&nbsp;Erechim</span></p></div>
+      <div class="fx"><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2.5 2.5 0 0 1 2.5-2.5H17v3.5"/><rect x="4" y="8.5" width="16" height="11" rx="2.5"/><path d="M15.5 14h.01"/></svg></span><p><strong>Use seu FGTS</strong><span>Para compor a&nbsp;entrada</span></p></div>
+      <div class="fx"><span class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V5.5A1.5 1.5 0 0 1 6.5 4h7A1.5 1.5 0 0 1 15 5.5V20M15 10h3.5a1.5 1.5 0 0 1 1.5 1.5V20M3 20h18M8.5 8h3M8.5 11.5h3M8.5 15h3"/></svg></span><p><strong>Só <b data-count="40" style="font-weight:inherit">40</b> apartamentos</strong><span>2&nbsp;dormitórios, 1&nbsp;vaga</span></p></div>
     </div>
   </div>
 </section>
@@ -364,6 +356,9 @@ html.intro .hero *,html.intro .hero .bg img{animation-play-state:paused!importan
 .step .num{position:absolute;right:22px;top:6px;font:italic 400 clamp(96px,9vw,132px)/1 var(--ser);color:#16201a0f;letter-spacing:-.04em;transition:color .5s,transform .8s var(--ease);pointer-events:none}
 .step .ico{display:grid;place-items:center;width:56px;height:56px;border-radius:18px;background:var(--cinza);color:var(--verde);transition:background .5s,color .5s,transform .6s var(--ease)}
 .step .ico svg{width:26px;height:26px}
+.step .ico.logo{background:#fff;box-shadow:0 0 0 1px var(--line)}
+.step .ico.logo img{width:40px;height:auto}
+.step:hover .ico.logo,.step:focus-within .ico.logo,.step.vivo .ico.logo{background:#fff}
 .step b{display:block;font-weight:500;font-size:clamp(20px,1.7vw,23px);line-height:1.2;margin-top:auto;padding-top:36px}
 .step p{color:var(--mut);margin-top:10px;transition:color .5s}
 .step .acao{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:44px;font:500 15px Archivo,sans-serif;color:var(--verde);text-decoration:none;border:0;background:none;padding:0;cursor:pointer;transition:color .5s}
@@ -406,6 +401,8 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 .res .ent{font-size:16px;border-top:1px solid var(--line);padding-top:16px}
 .res .ent b{font-weight:500;font-variant-numeric:tabular-nums}
 .cmp{font-size:14px;color:var(--mut);margin:10px 0 22px;min-height:1.6em}
+.prog{display:flex;align-items:center;gap:12px;margin-top:20px;font-size:13px;color:var(--mut);line-height:1.45}
+.prog img{flex:none;width:44px;height:auto}
 .disc{font-size:12px;color:var(--mut);line-height:1.5;margin-top:18px}
 @media(max-width:900px){.steps,.sim{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:400px){.sim{padding:20px 16px;border-radius:24px}.res{padding:22px 18px}}
@@ -417,7 +414,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
       <div class="trilho" aria-hidden="true"><i></i></div>
       <div class="marcos" aria-hidden="true"><span></span><span></span><span></span></div>
       <ol class="steps" style="list-style:none;margin:0;padding:0">
-        <li class="step rv"><span class="num" aria-hidden="true">1</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h1M12 12h1M15.5 12h0M8.5 15.5h1M12 15.5h1M15.5 15.5v.01"/></svg></span><b>Simule sua renda</b><p>Com a renda familiar, o corretor confirma se você financia pelo Minha Casa Minha Vida.</p><a class="acao" href="#simulador">Simular agora<em>&#8595;</em></a></li>
+        <li class="step rv"><span class="num" aria-hidden="true">1</span><span class="ico logo"><img src="img/xs/mcmv.webp" width="180" height="178" alt="Minha Casa Minha Vida" loading="lazy" decoding="async"></span><b>Simule sua renda</b><p>Com a renda familiar, o corretor confirma se você financia pelo Minha Casa Minha Vida.</p><a class="acao" href="#simulador">Simular agora<em>&#8595;</em></a></li>
         <li class="step rv"><span class="num" aria-hidden="true">2</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H18v4"/><rect x="4" y="9" width="16" height="10" rx="2.5"/><path d="M16 14h.01"/></svg></span><b>Use o FGTS e parcele a entrada</b><p>O FGTS entra na entrada, e o restante pode ser parcelado direto com a Erechim durante a obra.</p><button type="button" class="acao" data-faq="2">Como usar o FGTS<em>&#8595;</em></button></li>
         <li class="step rv"><span class="num" aria-hidden="true">3</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-6 8 6"/><path d="M6 9.5V19h12V9.5"/><path d="M10 19v-4.5h4V19"/></svg></span><b>Financie pela Caixa</b><p>O saldo é financiado pela Caixa em até 35 anos, com acompanhamento do correspondente bancário.</p><a class="acao wa" href="#contato" data-evento="whatsapp_passos">Falar com um corretor<em>&#8599;</em></a></li>
       </ol>
@@ -435,6 +432,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
         <p class="ent" id="r-ent"></p>
         <p class="cmp" id="cmp"></p>
         <a class="btn escuro wa" href="#contato" data-evento="whatsapp_simulador" id="simwa">Confirmar com um corretor<i>&#8599;</i></a>
+        <p class="prog"><img src="img/xs/mcmv.webp" width="180" height="178" alt="" loading="lazy" decoding="async"><span>Elegível ao programa Minha Casa Minha Vida, do Governo Federal, conforme renda e análise de crédito.</span></p>
         <p class="disc">Simulação ilustrativa para apartamentos de R$ 380 mil a R$ 430 mil: Price, 10% ao ano, 420 meses, parcela em até 30% da renda e até 80% financiado. No Minha Casa Minha Vida a taxa pode ser menor. Sem seguros, ITBI e registro. Sujeita à análise de crédito.</p>
       </div>
     </div>
@@ -936,7 +934,7 @@ addEventListener('resize', moveInd);
 const nav = $('#nav'); let lastY = 0;
 const onScroll = () => {
   const y = scrollY;
-  nav.classList.toggle('solid', y > (innerWidth <= 760 ? $('.h-top').offsetHeight : $('#topo').offsetHeight) - 90);
+  nav.classList.toggle('solid', y > (innerWidth <= 760 ? $('#topo .bg').offsetHeight : $('#topo').offsetHeight) - 90);
   spy();
   lastY = y;
   const ctr = $('#contato').getBoundingClientRect();
